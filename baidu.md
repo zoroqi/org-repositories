@@ -173,7 +173,7 @@
 - [baidu/pymochow](https://github.com/baidu/pymochow) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
 - [baidu/QCompute](https://github.com/baidu/QCompute) topic: pushed_at:2023-12 star:0.1k fork:0.0k QCompute is a Python-based quantum software development kit (SDK). It provides a full-stack programming experience for advanced users via hybrid quantum programming language features and a high-performance simulator.
 - [baidu/Senta](https://github.com/baidu/Senta) topic:aspect-level-sentiment,natural-language-processing,opinion-target-extraction,paddlepaddle,sentiment-analysis,sentiment-classification pushed_at:2024-08 star:2.0k fork:0.4k Baidu's open-source Sentiment Analysis System.
-- [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) topic: pushed_at:2026-11 star:31.3k fork:3.4k Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.
+- [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) topic: pushed_at:2026-11 star:33.0k fork:3.6k Unlimited OCR Works: Welcome the Era of One-shot Long-horizon Parsing.
 - [baidu/vLLM-ERNIE](https://github.com/baidu/vLLM-ERNIE) topic: pushed_at:2026-11 star:0.0k fork:0.0k vLLM-based inference plugin for the open-source ERNIE models.
 - [baidu/vLLM-Kunlun](https://github.com/baidu/vLLM-Kunlun) topic: pushed_at:2026-11 star:0.5k fork:0.1k vLLM Kunlun (vllm-kunlun) is a community-maintained hardware plugin designed to seamlessly run vLLM on the Kunlun XPU.
 - [baidu/Youtube-8M](https://github.com/baidu/Youtube-8M) topic: pushed_at:2017-11 star:0.1k fork:0.0k PaddlePaddle models for Youtube-8M Video Understanding Challenge
@@ -192,8 +192,8 @@
 
 ## TypeScript
 
-- [baidu/amis](https://github.com/baidu/amis) topic:admin,frontend,frontend-framework,json,low-code,low-code-development-platform,lowcode,no-code pushed_at:2026-03 star:18.9k fork:2.7k 前端低代码框架，通过 JSON 配置就能生成各种页面。
-- [baidu/cosui](https://github.com/baidu/cosui) topic:agent,ai,ai-ui,chatbot,frontend,generative-ui,json,markdown,protocol,ui-library,uikit pushed_at:2026-06 star:0.1k fork:0.0k A frontend UI solution for the AI era. Includes UI protocols, rendering SDKs, and component libraries for Generative UI, AI Agents, and LLM-powered applications.
+- [baidu/amis](https://github.com/baidu/amis) topic:admin,frontend,frontend-framework,json,low-code,low-code-development-platform,lowcode,no-code pushed_at:2026-11 star:18.9k fork:2.7k 前端低代码框架，通过 JSON 配置就能生成各种页面。
+- [baidu/cosui](https://github.com/baidu/cosui) topic:agent,ai,ai-ui,chatbot,frontend,generative-ui,json,markdown,protocol,ui-library,uikit pushed_at:2026-11 star:0.1k fork:0.0k A frontend UI solution for the AI era. Includes UI protocols, rendering SDKs, and component libraries for Generative UI, AI Agents, and LLM-powered applications.
 - [baidu/mochow-sdk-node](https://github.com/baidu/mochow-sdk-node) topic: pushed_at:2025-01 star:0.0k fork:0.0k Node.js SDK for mochow
 - [baidu/san-devtools](https://github.com/baidu/san-devtools) topic:chrome,chromium,debug,devtools,extension,san pushed_at:2026-04 star:0.1k fork:0.0k Browser developer tools extension for debugging San.
 - [baidu/san-ssr](https://github.com/baidu/san-ssr) topic:san,ssr,ssr-target-js pushed_at:2025-12 star:0.0k fork:0.0k San SSR framework and utils

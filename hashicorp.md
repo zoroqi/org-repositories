@@ -37,7 +37,7 @@
 ## C#
 
 - [hashicorp/hello-vault-dotnet](https://github.com/hashicorp/hello-vault-dotnet) topic: pushed_at:2026-05 star:0.0k fork:0.0k Runnable C# examples of how to integrate an application with HashiCorp Vault.
-- [hashicorp/vault-client-dotnet](https://github.com/hashicorp/vault-client-dotnet) topic: pushed_at:2026-05 star:0.0k fork:0.0k HashiCorp Vault client library in C#
+- [hashicorp/vault-client-dotnet](https://github.com/hashicorp/vault-client-dotnet) topic: pushed_at:2026-11 star:0.0k fork:0.0k HashiCorp Vault client library in C#
 
 ## Clojure
 
@@ -46,7 +46,7 @@
 ## Dockerfile
 
 - [hashicorp/docker-consul](https://github.com/hashicorp/docker-consul) topic: pushed_at:2023-06 star:0.4k fork:0.2k Official Docker images for Consul.
-- [hashicorp/docker-sentinel](https://github.com/hashicorp/docker-sentinel) topic: pushed_at:2023-01 star:0.0k fork:0.0k Official Docker images for the Sentinel CLI.
+- [hashicorp/docker-sentinel](https://github.com/hashicorp/docker-sentinel) topic: pushed_at:2026-11 star:0.0k fork:0.0k Official Docker images for the Sentinel CLI.
 - [hashicorp/packet-custom-image-tbw](https://github.com/hashicorp/packet-custom-image-tbw) topic: pushed_at:2026-05 star:0.0k fork:0.0k 
 - [hashicorp/terraform-getting-started-gcp-cloud-shell](https://github.com/hashicorp/terraform-getting-started-gcp-cloud-shell) topic: pushed_at:2026-05 star:0.0k fork:0.0k Getting Started Guide for Terraform and Google Cloud Platform using a Google Cloud Shell tutorial
 
@@ -79,8 +79,8 @@
 - [hashicorp/colorstring](https://github.com/hashicorp/colorstring) topic: pushed_at:2026-02 star:0.0k fork:0.0k Go (golang) library for colorizing strings for terminal output.
 - [hashicorp/composite-action-framework-go](https://github.com/hashicorp/composite-action-framework-go) topic:crt pushed_at:2026-09 star:0.0k fork:0.0k 
 - [hashicorp/consul](https://github.com/hashicorp/consul) topic:api-gateway,consul,ecs,kubernetes,service-discovery,service-mesh,vault pushed_at:2026-11 star:30.1k fork:4.6k Consul is a distributed, highly available, and data center aware solution to connect and configure applications across dynamic, distributed infrastructure.
-- [hashicorp/consul-api-gateway](https://github.com/hashicorp/consul-api-gateway) topic:consul,gateway,ingress,kubernetes pushed_at:2024-03 star:0.1k fork:0.0k The Consul API Gateway is a dedicated ingress solution for intelligently routing traffic to applications running on a Consul Service Mesh.
-- [hashicorp/consul-aws](https://github.com/hashicorp/consul-aws) topic: pushed_at:2026-10 star:0.1k fork:0.0k 
+- [hashicorp/consul-api-gateway](https://github.com/hashicorp/consul-api-gateway) topic:consul,gateway,ingress,kubernetes pushed_at:2026-11 star:0.1k fork:0.0k The Consul API Gateway is a dedicated ingress solution for intelligently routing traffic to applications running on a Consul Service Mesh.
+- [hashicorp/consul-aws](https://github.com/hashicorp/consul-aws) topic: pushed_at:2026-11 star:0.1k fork:0.0k 
 - [hashicorp/consul-awsauth](https://github.com/hashicorp/consul-awsauth) topic: pushed_at:2026-10 star:0.0k fork:0.0k AWS auth method implementation for use by Consul
 - [hashicorp/consul-dataplane](https://github.com/hashicorp/consul-dataplane) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [hashicorp/consul-ecs](https://github.com/hashicorp/consul-ecs) topic:ecs,servicemesh pushed_at:2026-11 star:0.0k fork:0.0k Support for Consul Service Mesh on AWS ECS
@@ -94,7 +94,7 @@
 - [hashicorp/consul-server-connection-manager](https://github.com/hashicorp/consul-server-connection-manager) topic: pushed_at:2026-11 star:0.0k fork:0.0k Library for discovering and connecting to Consul servers
 - [hashicorp/consul-service-mesh-for-developers](https://github.com/hashicorp/consul-service-mesh-for-developers) topic: pushed_at:2023-07 star:0.0k fork:0.0k Respository containing configuration for KubeCon 2019 workshop
 - [hashicorp/consul-smi-controller](https://github.com/hashicorp/consul-smi-controller) topic: pushed_at:2023-03 star:0.0k fork:0.0k Experimental repository containing a Kubernetes controller for the Service Mesh Interface spec (SMI)
-- [hashicorp/consul-telemetry-collector](https://github.com/hashicorp/consul-telemetry-collector) topic: pushed_at:2025-08 star:0.0k fork:0.0k consul-telemetry-collector receives metrics from Envoy proxies in a Consul service mesh and exports them to HCP and other OTLP compliant endpoint
+- [hashicorp/consul-telemetry-collector](https://github.com/hashicorp/consul-telemetry-collector) topic: pushed_at:2026-11 star:0.0k fork:0.0k consul-telemetry-collector receives metrics from Envoy proxies in a Consul service mesh and exports them to HCP and other OTLP compliant endpoint
 - [hashicorp/consul-template](https://github.com/hashicorp/consul-template) topic:consul,golang,vault pushed_at:2026-11 star:4.8k fork:0.8k Template rendering, notifier, and supervisor for @HashiCorp Consul and Vault data.
 - [hashicorp/consul-terraform-sync](https://github.com/hashicorp/consul-terraform-sync) topic:consul pushed_at:2026-11 star:0.1k fork:0.0k Consul Terraform Sync is a service-oriented tool for managing network infrastructure near real-time.
 - [hashicorp/copywrite](https://github.com/hashicorp/copywrite) topic:compliance,copyright,licensing,oss,spdx pushed_at:2026-11 star:0.1k fork:0.0k Automate copyright headers and license files at scale
@@ -107,7 +107,7 @@
 - [hashicorp/docker-basetool](https://github.com/hashicorp/docker-basetool) topic: pushed_at:2017-02 star:0.0k fork:0.0k Simple Go tool to help bootstrap base images that have limited functionality.
 - [hashicorp/enos](https://github.com/hashicorp/enos) topic:quality-assurance,software-quality-tool,terraform pushed_at:2026-11 star:0.0k fork:0.0k A tool for powering Software Quality as Code by writing Terraform-based quality requirement scenarios using a composable, modular, and declarative language
 - [hashicorp/envconsul](https://github.com/hashicorp/envconsul) topic:consul,golang,vault pushed_at:2026-11 star:2.1k fork:0.2k Launch a subprocess with environment variables using data from @HashiCorp Consul and Vault.
-- [hashicorp/errwrap](https://github.com/hashicorp/errwrap) topic: pushed_at:2026-10 star:0.5k fork:0.0k Errwrap is a Go (golang) library for wrapping and querying errors.
+- [hashicorp/errwrap](https://github.com/hashicorp/errwrap) topic: pushed_at:2026-11 star:0.5k fork:0.0k Errwrap is a Go (golang) library for wrapping and querying errors.
 - [hashicorp/faas-nomad](https://github.com/hashicorp/faas-nomad) topic:go,nomad,openfaas,serverless pushed_at:2021-03 star:0.3k fork:0.0k OpenFaaS plugin for Nomad
 - [hashicorp/gateway-api](https://github.com/hashicorp/gateway-api) topic: pushed_at:2026-08 star:0.0k fork:0.0k Repository for the next iteration of composite service (e.g. Ingress) and load balancing APIs.
 - [hashicorp/gaudit](https://github.com/hashicorp/gaudit) topic:cli,github,golang pushed_at:2026-05 star:0.0k fork:0.0k Github Audit Tool for Organizations
@@ -116,21 +116,21 @@
 - [hashicorp/gh-action-jira-create](https://github.com/hashicorp/gh-action-jira-create) topic: pushed_at:2025-12 star:0.0k fork:0.0k GitHub action to create Jira tickets with customisable fields
 - [hashicorp/gh-action-jira-search](https://github.com/hashicorp/gh-action-jira-search) topic: pushed_at:2025-12 star:0.0k fork:0.0k GitHub Action to search for a specific Jira issue with JQL
 - [hashicorp/go-argmapper](https://github.com/hashicorp/go-argmapper) topic:dependency-injection,go,golang,reflection pushed_at:2026-06 star:0.1k fork:0.0k A runtime dependency-injection library for Go that supports automatically chaining conversion functions to reach desired input and output types.
-- [hashicorp/go-azure-helpers](https://github.com/hashicorp/go-azure-helpers) topic: pushed_at:2026-09 star:0.1k fork:0.0k This repository contains various helpers and wrappers for working with Azure and the Azure SDK for Go.
+- [hashicorp/go-azure-helpers](https://github.com/hashicorp/go-azure-helpers) topic: pushed_at:2026-11 star:0.1k fork:0.0k This repository contains various helpers and wrappers for working with Azure and the Azure SDK for Go.
 - [hashicorp/go-azure-sdk](https://github.com/hashicorp/go-azure-sdk) topic:azure,azure-resource-manager,golang,sdk pushed_at:2026-11 star:0.1k fork:0.1k An opinionated Go SDK for Azure Resource Manager
-- [hashicorp/go-bexpr](https://github.com/hashicorp/go-bexpr) topic: pushed_at:2026-10 star:0.1k fork:0.0k Generic boolean expression evaluation in Go
+- [hashicorp/go-bexpr](https://github.com/hashicorp/go-bexpr) topic: pushed_at:2026-11 star:0.1k fork:0.0k Generic boolean expression evaluation in Go
 - [hashicorp/go-bindata](https://github.com/hashicorp/go-bindata) topic: pushed_at:2018-02 star:0.0k fork:0.0k Hard fork of jteeuwen/go-bindata because it disappeared. Diffed against a Dec 1, 2015 copy of the original repo as a cross-check.
-- [hashicorp/go-changelog](https://github.com/hashicorp/go-changelog) topic: pushed_at:2026-09 star:0.1k fork:0.0k Changelog generation based on files in a directory.
-- [hashicorp/go-checkpoint](https://github.com/hashicorp/go-checkpoint) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
-- [hashicorp/go-cleanhttp](https://github.com/hashicorp/go-cleanhttp) topic: pushed_at:2026-10 star:0.4k fork:0.0k 
-- [hashicorp/go-connlimit](https://github.com/hashicorp/go-connlimit) topic: pushed_at:2026-10 star:0.1k fork:0.0k A simple library that allows a network server to limit how may concurrent connections it supports from each client IP.
+- [hashicorp/go-changelog](https://github.com/hashicorp/go-changelog) topic: pushed_at:2026-11 star:0.1k fork:0.0k Changelog generation based on files in a directory.
+- [hashicorp/go-checkpoint](https://github.com/hashicorp/go-checkpoint) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
+- [hashicorp/go-cleanhttp](https://github.com/hashicorp/go-cleanhttp) topic: pushed_at:2026-11 star:0.4k fork:0.0k 
+- [hashicorp/go-connlimit](https://github.com/hashicorp/go-connlimit) topic: pushed_at:2026-11 star:0.1k fork:0.0k A simple library that allows a network server to limit how may concurrent connections it supports from each client IP.
 - [hashicorp/go-cty](https://github.com/hashicorp/go-cty) topic: pushed_at:2026-08 star:0.0k fork:0.0k Fork of upstream zclconf/go-cty for use in the terraform-plugin-sdk
 - [hashicorp/go-cty-funcs](https://github.com/hashicorp/go-cty-funcs) topic: pushed_at:2026-11 star:0.0k fork:0.0k go-cty specific functions; mainly used in HCL2 templates
 - [hashicorp/go-darwin-dns](https://github.com/hashicorp/go-darwin-dns) topic: pushed_at:2026-03 star:0.0k fork:0.0k This is a collection of my Go utilities in one easy-to-import place
 - [hashicorp/go-dbw](https://github.com/hashicorp/go-dbw) topic:database,go,golang,gorm,orm,sql,web pushed_at:2026-07 star:0.0k fork:0.0k A simple package that encapsulates database operations.
 - [hashicorp/go-diff](https://github.com/hashicorp/go-diff) topic: pushed_at:2026-04 star:0.0k fork:0.0k Unified diff parser and printer for Go
 - [hashicorp/go-discover](https://github.com/hashicorp/go-discover) topic: pushed_at:2026-11 star:0.6k fork:0.1k Discover nodes in cloud environments
-- [hashicorp/go-envparse](https://github.com/hashicorp/go-envparse) topic: pushed_at:2026-08 star:0.1k fork:0.0k Minimal environment variable parser for Go
+- [hashicorp/go-envparse](https://github.com/hashicorp/go-envparse) topic: pushed_at:2026-11 star:0.1k fork:0.0k Minimal environment variable parser for Go
 - [hashicorp/go-eventlogger](https://github.com/hashicorp/go-eventlogger) topic: pushed_at:2026-10 star:0.0k fork:0.0k a flexible event system library implemented as a pub/sub model supporting middleware.
 - [hashicorp/go-extract](https://github.com/hashicorp/go-extract) topic: pushed_at:2026-11 star:0.0k fork:0.0k Secure extraction library for various archive and compression formats. 
 - [hashicorp/go-gatedio](https://github.com/hashicorp/go-gatedio) topic: pushed_at:2026-05 star:0.0k fork:0.0k Provides a unified interface for wrapping io objects in a mutex
@@ -138,37 +138,37 @@
 - [hashicorp/go-getter](https://github.com/hashicorp/go-getter) topic: pushed_at:2026-11 star:1.8k fork:0.3k Package for downloading things from a string URL using a variety of protocols.
 - [hashicorp/go-gin-gorm-opencensus](https://github.com/hashicorp/go-gin-gorm-opencensus) topic: pushed_at:2026-10 star:0.0k fork:0.0k OpenCensus instrumentation for Gin and Gorm
 - [hashicorp/go-grpc-net-conn](https://github.com/hashicorp/go-grpc-net-conn) topic: pushed_at:2023-07 star:0.0k fork:0.0k Turn any gRPC stream into a Go `net.Conn` implementation.
-- [hashicorp/go-hclog](https://github.com/hashicorp/go-hclog) topic: pushed_at:2026-10 star:0.3k fork:0.0k A common logging package for HashiCorp tools
+- [hashicorp/go-hclog](https://github.com/hashicorp/go-hclog) topic: pushed_at:2026-11 star:0.3k fork:0.0k A common logging package for HashiCorp tools
 - [hashicorp/go-hmac-drbg](https://github.com/hashicorp/go-hmac-drbg) topic: pushed_at:2026-03 star:0.0k fork:0.0k Deterministic random bit generator using hmac/sha256 as per NIST 800-90A
-- [hashicorp/go-immutable-radix](https://github.com/hashicorp/go-immutable-radix) topic: pushed_at:2026-10 star:1.1k fork:0.1k An immutable radix tree implementation in Golang
+- [hashicorp/go-immutable-radix](https://github.com/hashicorp/go-immutable-radix) topic: pushed_at:2026-11 star:1.1k fork:0.1k An immutable radix tree implementation in Golang
 - [hashicorp/go-kms-wrapping](https://github.com/hashicorp/go-kms-wrapping) topic: pushed_at:2026-11 star:0.1k fork:0.1k KMS wrapping libraries split out from Vault
 - [hashicorp/go-memdb](https://github.com/hashicorp/go-memdb) topic: pushed_at:2026-11 star:3.5k fork:0.2k Golang in-memory database built on immutable radix trees
 - [hashicorp/go-metrics](https://github.com/hashicorp/go-metrics) topic: pushed_at:2026-11 star:1.6k fork:0.2k A Golang library for exporting performance and runtime metrics to external metrics systems (i.e. statsite, statsd)
 - [hashicorp/go-msgpack](https://github.com/hashicorp/go-msgpack) topic: pushed_at:2026-10 star:0.1k fork:0.0k Open-Source Go Code. msgpack.org[Go]
-- [hashicorp/go-multierror](https://github.com/hashicorp/go-multierror) topic: pushed_at:2026-10 star:2.6k fork:0.1k A Go (golang) package for representing a list of errors as a single error.
+- [hashicorp/go-multierror](https://github.com/hashicorp/go-multierror) topic: pushed_at:2026-11 star:2.6k fork:0.1k A Go (golang) package for representing a list of errors as a single error.
 - [hashicorp/go-netaddrs](https://github.com/hashicorp/go-netaddrs) topic: pushed_at:2026-04 star:0.0k fork:0.0k 
 - [hashicorp/go-oracle-terraform](https://github.com/hashicorp/go-oracle-terraform) topic: pushed_at:2026-05 star:0.0k fork:0.0k Terraform-Only Go SDK for Oracle Cloud Infrastructure Classic
 - [hashicorp/go-pgmultiauth](https://github.com/hashicorp/go-pgmultiauth) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [hashicorp/go-plugin](https://github.com/hashicorp/go-plugin) topic: pushed_at:2026-11 star:6.1k fork:0.5k Golang plugin system over RPC.
 - [hashicorp/go-proxyproto](https://github.com/hashicorp/go-proxyproto) topic: pushed_at:2026-02 star:0.0k fork:0.0k Golang package to handle HAProxy Proxy Protocol
 - [hashicorp/go-raftchunking](https://github.com/hashicorp/go-raftchunking) topic: pushed_at:2026-11 star:0.0k fork:0.0k Chunking middleware for use by Raft clients
-- [hashicorp/go-rate](https://github.com/hashicorp/go-rate) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
+- [hashicorp/go-rate](https://github.com/hashicorp/go-rate) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [hashicorp/go-reap](https://github.com/hashicorp/go-reap) topic: pushed_at:2026-05 star:0.1k fork:0.0k Child process reaping utilities for Go
 - [hashicorp/go-retryablehttp](https://github.com/hashicorp/go-retryablehttp) topic: pushed_at:2026-11 star:2.4k fork:0.3k Retryable HTTP client in Go
 - [hashicorp/go-rootcerts](https://github.com/hashicorp/go-rootcerts) topic: pushed_at:2026-11 star:0.1k fork:0.0k Functions for loading root certificates for TLS connections.
 - [hashicorp/go-safetemp](https://github.com/hashicorp/go-safetemp) topic: pushed_at:2026-07 star:0.0k fork:0.0k Functions for working safely with temporary files and directories.
 - [hashicorp/go-secure-stdlib](https://github.com/hashicorp/go-secure-stdlib) topic: pushed_at:2026-11 star:0.1k fork:0.0k 
-- [hashicorp/go-set](https://github.com/hashicorp/go-set) topic:generics,go,golang,golang-library,hashset,red-black-tree,set,treeset pushed_at:2026-08 star:0.2k fork:0.0k The go-set package provides generic Set implementations for Go, including HashSet for types with a Hash() function and TreeSet for orderable data
+- [hashicorp/go-set](https://github.com/hashicorp/go-set) topic:generics,go,golang,golang-library,hashset,red-black-tree,set,treeset pushed_at:2026-11 star:0.2k fork:0.0k The go-set package provides generic Set implementations for Go, including HashSet for types with a Hash() function and TreeSet for orderable data
 - [hashicorp/go-slug](https://github.com/hashicorp/go-slug) topic: pushed_at:2026-11 star:0.0k fork:0.0k The slug package provides functions to create slug archives
-- [hashicorp/go-sockaddr](https://github.com/hashicorp/go-sockaddr) topic: pushed_at:2026-10 star:0.3k fork:0.1k IP Address/UNIX Socket convenience functions for Go
-- [hashicorp/go-syslog](https://github.com/hashicorp/go-syslog) topic: pushed_at:2026-10 star:0.1k fork:0.0k Golang syslog wrapper, cross-compile friendly
+- [hashicorp/go-sockaddr](https://github.com/hashicorp/go-sockaddr) topic: pushed_at:2026-11 star:0.3k fork:0.1k IP Address/UNIX Socket convenience functions for Go
+- [hashicorp/go-syslog](https://github.com/hashicorp/go-syslog) topic: pushed_at:2026-11 star:0.1k fork:0.0k Golang syslog wrapper, cross-compile friendly
 - [hashicorp/go-terraform-address](https://github.com/hashicorp/go-terraform-address) topic: pushed_at:2025-07 star:0.0k fork:0.0k Library for parsing tf addresses
 - [hashicorp/go-tfe](https://github.com/hashicorp/go-tfe) topic:cloud,sdk,terraform-cloud,terraform-enterprise,tfe pushed_at:2026-11 star:0.2k fork:0.1k HCP Terraform/Enterprise API Client/SDK in Golang
 - [hashicorp/go-uuid](https://github.com/hashicorp/go-uuid) topic: pushed_at:2026-11 star:0.2k fork:0.0k Generates UUID-format strings using purely high quality random bytes
-- [hashicorp/go-version](https://github.com/hashicorp/go-version) topic: pushed_at:2026-10 star:1.8k fork:0.2k A Go (golang) library for parsing and verifying versions and version constraints.
+- [hashicorp/go-version](https://github.com/hashicorp/go-version) topic: pushed_at:2026-11 star:1.8k fork:0.2k A Go (golang) library for parsing and verifying versions and version constraints.
 - [hashicorp/go.net](https://github.com/hashicorp/go.net) topic: pushed_at:2026-05 star:0.0k fork:0.0k Fork of code.google.com/p/go.net
 - [hashicorp/gokrb5](https://github.com/hashicorp/gokrb5) topic: pushed_at:2023-01 star:0.0k fork:0.0k You shouldn't use this fork, it's just meant for HashiCorp. Please submit issues and PRs to https://github.com/jcmturner/gokrb5.
-- [hashicorp/golang-lru](https://github.com/hashicorp/golang-lru) topic: pushed_at:2026-10 star:5.1k fork:0.5k Golang LRU cache
+- [hashicorp/golang-lru](https://github.com/hashicorp/golang-lru) topic: pushed_at:2026-11 star:5.1k fork:0.5k Golang LRU cache
 - [hashicorp/golang-math-big](https://github.com/hashicorp/golang-math-big) topic: pushed_at:2026-05 star:0.0k fork:0.0k Temporary fork of Go 1.10's math/big and cpu/internal packages until Vault can standardize on Go 1.10.
 - [hashicorp/gomemcache](https://github.com/hashicorp/gomemcache) topic: pushed_at:2026-07 star:0.0k fork:0.0k Go Memcached client library #golang
 - [hashicorp/gopsutil](https://github.com/hashicorp/gopsutil) topic: pushed_at:2026-03 star:0.0k fork:0.0k psutil for golang
@@ -186,27 +186,27 @@
 - [hashicorp/hcp-link](https://github.com/hashicorp/hcp-link) topic:golang pushed_at:2024-07 star:0.0k fork:0.0k HCP Link
 - [hashicorp/hcp-scada-provider](https://github.com/hashicorp/hcp-scada-provider) topic:golang pushed_at:2026-11 star:0.0k fork:0.0k HCP SCADA Provider
 - [hashicorp/hcp-sdk-go](https://github.com/hashicorp/hcp-sdk-go) topic:golang pushed_at:2026-10 star:0.0k fork:0.0k Go SDK for HCP API.
-- [hashicorp/hcp-terraform-operator](https://github.com/hashicorp/hcp-terraform-operator) topic: pushed_at:2026-09 star:0.2k fork:0.0k Kubernetes Operator allows managing HCP Terraform resources via Kubernetes Custom Resources.
+- [hashicorp/hcp-terraform-operator](https://github.com/hashicorp/hcp-terraform-operator) topic: pushed_at:2026-09 star:0.2k fork:0.1k Kubernetes Operator allows managing HCP Terraform resources via Kubernetes Custom Resources.
 - [hashicorp/hello-vault-go](https://github.com/hashicorp/hello-vault-go) topic: pushed_at:2026-05 star:0.1k fork:0.0k Runnable examples in Go of how to integrate an application with HashiCorp Vault.
-- [hashicorp/hil](https://github.com/hashicorp/hil) topic: pushed_at:2026-10 star:0.4k fork:0.0k HIL is a small embedded language for string interpolations.
+- [hashicorp/hil](https://github.com/hashicorp/hil) topic: pushed_at:2026-11 star:0.4k fork:0.0k HIL is a small embedded language for string interpolations.
 - [hashicorp/horizon](https://github.com/hashicorp/horizon) topic: pushed_at:2024-08 star:0.1k fork:0.0k Location Independent Routing Mesh
 - [hashicorp/http-echo](https://github.com/hashicorp/http-echo) topic: pushed_at:2026-05 star:0.4k fork:0.2k A tiny go web server that echos what you start it with!
 - [hashicorp/hyparview](https://github.com/hashicorp/hyparview) topic: pushed_at:2026-05 star:0.0k fork:0.0k Partial view gossip membership
 - [hashicorp/hyparview-example](https://github.com/hashicorp/hyparview-example) topic: pushed_at:2026-05 star:0.0k fork:0.0k Example gossip client using hyparview for membership
-- [hashicorp/inclusify](https://github.com/hashicorp/inclusify) topic:deprecated,hacktoberfest pushed_at:2022-08 star:0.0k fork:0.0k DEPRECATED  - Go CLI which can be used to update the default branch name on any GitHub repo
+- [hashicorp/inclusify](https://github.com/hashicorp/inclusify) topic:deprecated,hacktoberfest pushed_at:2026-11 star:0.0k fork:0.0k DEPRECATED  - Go CLI which can be used to update the default branch name on any GitHub repo
 - [hashicorp/is-consul-health-agent](https://github.com/hashicorp/is-consul-health-agent) topic: pushed_at:2023-09 star:0.0k fork:0.0k Lightweight agent to monitor the status of Consul Enterprise autopilot upgrades
 - [hashicorp/jsonapi](https://github.com/hashicorp/jsonapi) topic: pushed_at:2025-12 star:0.0k fork:0.0k jsonapi.org style payload serializer and deserializer
 - [hashicorp/ldap](https://github.com/hashicorp/ldap) topic: pushed_at:2026-03 star:0.0k fork:0.0k Basic LDAP v3 functionality for the GO programming language.
-- [hashicorp/levant](https://github.com/hashicorp/levant) topic:continuous-deployment,go,golang,hashicorp,hashicorp-nomad,nomad,nomad-job,templating pushed_at:2025-06 star:0.8k fork:0.1k An open source templating and deployment tool for HashiCorp Nomad jobs
+- [hashicorp/levant](https://github.com/hashicorp/levant) topic:continuous-deployment,go,golang,hashicorp,hashicorp-nomad,nomad,nomad-job,templating pushed_at:2026-11 star:0.8k fork:0.1k An open source templating and deployment tool for HashiCorp Nomad jobs
 - [hashicorp/lint-consul-retry](https://github.com/hashicorp/lint-consul-retry) topic: pushed_at:2026-05 star:0.0k fork:0.0k Checks if consul/sdk/testutil/retry.Run uses testing.T
 - [hashicorp/logutils](https://github.com/hashicorp/logutils) topic: pushed_at:2026-05 star:0.4k fork:0.0k Utilities for slightly better logging in Go (Golang).
 - [hashicorp/magic-modules](https://github.com/hashicorp/magic-modules) topic: pushed_at:2024-12 star:0.0k fork:0.0k Automatically generate Google Cloud Platform support for OSS IaaC Projects
 - [hashicorp/mdns](https://github.com/hashicorp/mdns) topic: pushed_at:2026-11 star:1.4k fork:0.2k Simple mDNS client/server library in Golang
-- [hashicorp/memberlist](https://github.com/hashicorp/memberlist) topic: pushed_at:2026-10 star:4.1k fork:0.5k Golang package for gossip based membership and failure detection
+- [hashicorp/memberlist](https://github.com/hashicorp/memberlist) topic: pushed_at:2026-11 star:4.1k fork:0.5k Golang package for gossip based membership and failure detection
 - [hashicorp/mock-proxy](https://github.com/hashicorp/mock-proxy) topic:team-tf-developer-productivity pushed_at:2022-05 star:0.0k fork:0.0k API Mocking using Squid proxy & ICAP rules
 - [hashicorp/mog](https://github.com/hashicorp/mog) topic: pushed_at:2026-05 star:0.0k fork:0.0k Code generation tool used internally by Consul for converting api types into core types
 - [hashicorp/mql](https://github.com/hashicorp/mql) topic: pushed_at:2026-05 star:0.1k fork:0.0k Model Query Language (mql) is a query language for your database models.
-- [hashicorp/net-rpc-msgpackrpc](https://github.com/hashicorp/net-rpc-msgpackrpc) topic: pushed_at:2026-10 star:0.1k fork:0.0k Library for creating Go RPC client/server.
+- [hashicorp/net-rpc-msgpackrpc](https://github.com/hashicorp/net-rpc-msgpackrpc) topic: pushed_at:2026-11 star:0.1k fork:0.0k Library for creating Go RPC client/server.
 - [hashicorp/ngx_http_consul_backend_module](https://github.com/hashicorp/ngx_http_consul_backend_module) topic:consul,nginx,nginx-consul-template pushed_at:2026-05 star:0.2k fork:0.0k An nginx module for setting backends from Consul services.
 - [hashicorp/nodeenrollment](https://github.com/hashicorp/nodeenrollment) topic: pushed_at:2026-11 star:0.0k fork:0.0k Package to support enrollment of nodes for authentication
 - [hashicorp/nomad](https://github.com/hashicorp/nomad) topic: pushed_at:2026-11 star:17.1k fork:2.2k Nomad is an easy-to-use, flexible, and performant workload orchestrator that can deploy a mix of microservice, batch, containerized, and non-containerized applications. Nomad is easy to operate and scale and has native Consul and Vault integrations.
@@ -224,11 +224,11 @@
 - [hashicorp/nomad-skeleton-driver-plugin](https://github.com/hashicorp/nomad-skeleton-driver-plugin) topic: pushed_at:2026-11 star:0.0k fork:0.0k  A template for writing a Nomad driver plugin.
 - [hashicorp/opaqueany](https://github.com/hashicorp/opaqueany) topic: pushed_at:2024-03 star:0.0k fork:0.0k A go package for using protobuf Anys with proper information hiding
 - [hashicorp/otto-example-app-plugin](https://github.com/hashicorp/otto-example-app-plugin) topic: pushed_at:2016-01 star:0.0k fork:0.0k Example app type plugin for Otto (ottoproject.io)
-- [hashicorp/packer](https://github.com/hashicorp/packer) topic: pushed_at:2026-11 star:15.8k fork:3.4k Packer is a tool for creating identical machine images for multiple platforms from a single source configuration.
+- [hashicorp/packer](https://github.com/hashicorp/packer) topic: pushed_at:2026-12 star:15.8k fork:3.4k Packer is a tool for creating identical machine images for multiple platforms from a single source configuration.
 - [hashicorp/packer-plugin-alicloud](https://github.com/hashicorp/packer-plugin-alicloud) topic:alicloud,packer,packer-plugin pushed_at:2026-10 star:0.0k fork:0.0k Packer plugin for Alibaba Cloud Image Builder
 - [hashicorp/packer-plugin-amazon](https://github.com/hashicorp/packer-plugin-amazon) topic:aws,packer,packer-plugin pushed_at:2026-11 star:0.1k fork:0.1k Packer plugin for Amazon AMI Builder
-- [hashicorp/packer-plugin-ansible](https://github.com/hashicorp/packer-plugin-ansible) topic:ansible,packer,packer-plugin pushed_at:2026-10 star:0.1k fork:0.0k Packer plugin for Ansible Provisioner
-- [hashicorp/packer-plugin-azure](https://github.com/hashicorp/packer-plugin-azure) topic:azure,azure-resource-manager,packer,packer-plugin pushed_at:2026-10 star:0.1k fork:0.1k Packer plugin for Azure Virtual Machine Image Builders
+- [hashicorp/packer-plugin-ansible](https://github.com/hashicorp/packer-plugin-ansible) topic:ansible,packer,packer-plugin pushed_at:2026-11 star:0.1k fork:0.0k Packer plugin for Ansible Provisioner
+- [hashicorp/packer-plugin-azure](https://github.com/hashicorp/packer-plugin-azure) topic:azure,azure-resource-manager,packer,packer-plugin pushed_at:2026-11 star:0.1k fork:0.1k Packer plugin for Azure Virtual Machine Image Builders
 - [hashicorp/packer-plugin-chef](https://github.com/hashicorp/packer-plugin-chef) topic:chef,chef-client,chef-solo,packer,packer-plugin pushed_at:2021-11 star:0.0k fork:0.0k This Packer provisioner is no longer being maintained and has been archived. Users are encouraged to use the shell or shell-local provisioner to run the provisioning tools made available by this plugin. If interested in maintaining this plugin please reach out to us at packer@hashicorp.com. 
 - [hashicorp/packer-plugin-cloudstack](https://github.com/hashicorp/packer-plugin-cloudstack) topic:cloudstack,packer,packer-plugin pushed_at:2026-05 star:0.0k fork:0.0k packer plugin for CloudStack Builder
 - [hashicorp/packer-plugin-converge](https://github.com/hashicorp/packer-plugin-converge) topic:converge,packer,packer-plugin pushed_at:2021-11 star:0.0k fork:0.0k This Packer provisioner has been archived due to it no longer being maintained. Users are encouraged to use the shell or shell-local provisioner to run the provisioning tools made available by this plugin. If interested in maintaining this plugin please reach out to us at packer@hashicorp.com. 
@@ -244,7 +244,7 @@
 - [hashicorp/packer-plugin-lxd](https://github.com/hashicorp/packer-plugin-lxd) topic:linux-containers,lxd,packer,packer-plugin pushed_at:2026-09 star:0.0k fork:0.0k Packer plugin for LXD Builder
 - [hashicorp/packer-plugin-ncloud](https://github.com/hashicorp/packer-plugin-ncloud) topic:ncloud,packer,packer-plugin pushed_at:2026-05 star:0.0k fork:0.0k Packer plugin for Naver Cloud Platform Builder
 - [hashicorp/packer-plugin-oneandone](https://github.com/hashicorp/packer-plugin-oneandone) topic:ionos-cloud,oneandone,packer,packer-plugin pushed_at:2024-08 star:0.0k fork:0.0k Packer plugin for 1&1 on IONOS-Cloud
-- [hashicorp/packer-plugin-openstack](https://github.com/hashicorp/packer-plugin-openstack) topic:openstack,packer,packer-plugin pushed_at:2026-10 star:0.0k fork:0.0k Packer plugin for OpenStack Builder
+- [hashicorp/packer-plugin-openstack](https://github.com/hashicorp/packer-plugin-openstack) topic:openstack,packer,packer-plugin pushed_at:2026-11 star:0.0k fork:0.0k Packer plugin for OpenStack Builder
 - [hashicorp/packer-plugin-oracle](https://github.com/hashicorp/packer-plugin-oracle) topic:oracle,packer,packer-plugin pushed_at:2026-05 star:0.0k fork:0.0k Packer plugin for Oracle Builder
 - [hashicorp/packer-plugin-profitbricks](https://github.com/hashicorp/packer-plugin-profitbricks) topic:ionos-cloud,packer,packer-plugin,profitbricks pushed_at:2025-04 star:0.0k fork:0.0k Packer plugin for ProfitBricks on IONOS-Cloud
 - [hashicorp/packer-plugin-proxmox](https://github.com/hashicorp/packer-plugin-proxmox) topic:packer,packer-plugin,proxmox pushed_at:2026-09 star:0.2k fork:0.1k Packer plugin for Proxmox Builder
@@ -263,27 +263,27 @@
 - [hashicorp/playground](https://github.com/hashicorp/playground) topic: pushed_at:2026-03 star:0.0k fork:0.0k GORM Playground (Please Create PR for this project to report issues)
 - [hashicorp/protoc-gen-go-binary](https://github.com/hashicorp/protoc-gen-go-binary) topic: pushed_at:2026-05 star:0.0k fork:0.0k 
 - [hashicorp/protostructure](https://github.com/hashicorp/protostructure) topic: pushed_at:2024-03 star:0.0k fork:0.0k Encode and decode Go (golang) struct types via protocol buffers.
-- [hashicorp/raft](https://github.com/hashicorp/raft) topic: pushed_at:2026-10 star:9.2k fork:1.1k Golang implementation of the Raft consensus protocol
+- [hashicorp/raft](https://github.com/hashicorp/raft) topic: pushed_at:2026-11 star:9.2k fork:1.1k Golang implementation of the Raft consensus protocol
 - [hashicorp/raft-autopilot](https://github.com/hashicorp/raft-autopilot) topic: pushed_at:2026-11 star:0.0k fork:0.0k Raft Autopilot
 - [hashicorp/raft-boltdb](https://github.com/hashicorp/raft-boltdb) topic: pushed_at:2026-11 star:0.7k fork:0.1k Raft backend implementation using BoltDB
 - [hashicorp/raft-fuzzy](https://github.com/hashicorp/raft-fuzzy) topic: pushed_at:2026-05 star:0.0k fork:0.0k Fuzz Testing for the github.com/hashicorp/raft library
 - [hashicorp/raft-mdb](https://github.com/hashicorp/raft-mdb) topic: pushed_at:2026-07 star:0.1k fork:0.0k LMDB backend for Raft
 - [hashicorp/raft-snapshot](https://github.com/hashicorp/raft-snapshot) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
-- [hashicorp/raft-wal](https://github.com/hashicorp/raft-wal) topic: pushed_at:2026-10 star:0.1k fork:0.0k experimental raft storage
+- [hashicorp/raft-wal](https://github.com/hashicorp/raft-wal) topic: pushed_at:2026-11 star:0.1k fork:0.0k a smarter way to do raft storage
 - [hashicorp/rollouts-plugin-trafficrouter-consul](https://github.com/hashicorp/rollouts-plugin-trafficrouter-consul) topic: pushed_at:2026-09 star:0.0k fork:0.0k Fork of Argo Rollouts Plugin for Consul Service Mesh. See official repo in link.
 - [hashicorp/runc](https://github.com/hashicorp/runc) topic: pushed_at:2026-03 star:0.0k fork:0.0k CLI tool for spawning and running containers according to the OCI specification
 - [hashicorp/scada-client](https://github.com/hashicorp/scada-client) topic: pushed_at:2026-05 star:0.0k fork:0.0k Implements a Golang client to the HashiCorp SCADA system
 - [hashicorp/schedbench](https://github.com/hashicorp/schedbench) topic: pushed_at:2026-05 star:0.0k fork:0.0k A scheduler performance benchmarking framework
-- [hashicorp/sentinel-sdk](https://github.com/hashicorp/sentinel-sdk) topic: pushed_at:2026-10 star:0.1k fork:0.0k This SDK allows developers to extend Sentinel to source external information for use in their policies.
-- [hashicorp/serf](https://github.com/hashicorp/serf) topic: pushed_at:2026-10 star:6.1k fork:0.6k Service orchestration and management tool.
-- [hashicorp/terraform](https://github.com/hashicorp/terraform) topic:cloud,cloud-management,graph,infrastructure-as-code,terraform pushed_at:2026-11 star:50.3k fork:10.6k Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.
-- [hashicorp/terraform-aws-consul-lambda](https://github.com/hashicorp/terraform-aws-consul-lambda) topic: pushed_at:2026-07 star:0.0k fork:0.0k This repository holds the Go code and Terraform module used for deploying Lambda registrator.
-- [hashicorp/terraform-azure-consul-ent-k8s](https://github.com/hashicorp/terraform-azure-consul-ent-k8s) topic: pushed_at:2022-06 star:0.0k fork:0.0k A Terraform Module for provisioning an Enterprise Consul cluster on AKS as described by HashiCorp reference architecture.
+- [hashicorp/sentinel-sdk](https://github.com/hashicorp/sentinel-sdk) topic: pushed_at:2026-11 star:0.1k fork:0.0k This SDK allows developers to extend Sentinel to source external information for use in their policies.
+- [hashicorp/serf](https://github.com/hashicorp/serf) topic: pushed_at:2026-11 star:6.1k fork:0.6k Service orchestration and management tool.
+- [hashicorp/terraform](https://github.com/hashicorp/terraform) topic:cloud,cloud-management,graph,infrastructure-as-code,terraform pushed_at:2026-11 star:50.4k fork:10.6k Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.
+- [hashicorp/terraform-aws-consul-lambda](https://github.com/hashicorp/terraform-aws-consul-lambda) topic: pushed_at:2026-11 star:0.0k fork:0.0k This repository holds the Go code and Terraform module used for deploying Lambda registrator.
+- [hashicorp/terraform-azure-consul-ent-k8s](https://github.com/hashicorp/terraform-azure-consul-ent-k8s) topic: pushed_at:2026-11 star:0.0k fork:0.0k A Terraform Module for provisioning an Enterprise Consul cluster on AKS as described by HashiCorp reference architecture.
 - [hashicorp/terraform-cdk-go](https://github.com/hashicorp/terraform-cdk-go) topic:cdk,cdk-go,cdktf,terraform pushed_at:2025-12 star:0.0k fork:0.0k CDK for Terraform bindings for Go
 - [hashicorp/terraform-config-inspect](https://github.com/hashicorp/terraform-config-inspect) topic: pushed_at:2026-09 star:0.4k fork:0.1k A helper library for shallow inspection of Terraform configurations
 - [hashicorp/terraform-equivalence-testing](https://github.com/hashicorp/terraform-equivalence-testing) topic:hashicorp-terraform,terraform,testing-tools pushed_at:2026-11 star:0.0k fork:0.0k Terraform Equivalence Testing - Used to test and monitor changes to Terraform execution and output.
 - [hashicorp/terraform-exec](https://github.com/hashicorp/terraform-exec) topic:go,terraform,terraform-sdk pushed_at:2026-11 star:0.8k fork:0.1k Terraform CLI commands via Go.
-- [hashicorp/terraform-gcp-consul-ent-k8s](https://github.com/hashicorp/terraform-gcp-consul-ent-k8s) topic: pushed_at:2022-06 star:0.0k fork:0.0k A Terraform Module for provisioning an Enterprise Consul cluster on GKE as described by HashiCorp reference architecture.
+- [hashicorp/terraform-gcp-consul-ent-k8s](https://github.com/hashicorp/terraform-gcp-consul-ent-k8s) topic: pushed_at:2026-11 star:0.0k fork:0.0k A Terraform Module for provisioning an Enterprise Consul cluster on GKE as described by HashiCorp reference architecture.
 - [hashicorp/terraform-json](https://github.com/hashicorp/terraform-json) topic: pushed_at:2026-11 star:0.2k fork:0.0k Helper types for the Terraform external data representation
 - [hashicorp/terraform-k8s](https://github.com/hashicorp/terraform-k8s) topic:kubernetes,operator,terraform,terraform-cloud pushed_at:2024-11 star:0.4k fork:0.1k Terraform Cloud Operator for Kubernetes
 - [hashicorp/terraform-ls](https://github.com/hashicorp/terraform-ls) topic:hcl,language-server,lsp,terraform pushed_at:2026-11 star:1.2k fork:0.2k Terraform Language Server
@@ -294,71 +294,71 @@
 - [hashicorp/terraform-plugin-codegen-openapi](https://github.com/hashicorp/terraform-plugin-codegen-openapi) topic:terraform pushed_at:2026-08 star:0.1k fork:0.0k OpenAPI to Terraform Provider Code Generation Specification
 - [hashicorp/terraform-plugin-codegen-spec](https://github.com/hashicorp/terraform-plugin-codegen-spec) topic:terraform pushed_at:2026-08 star:0.0k fork:0.0k Terraform Provider Code Generation Specification and Go Bindings
 - [hashicorp/terraform-plugin-docs](https://github.com/hashicorp/terraform-plugin-docs) topic:terraform,terraform-providers pushed_at:2026-11 star:0.3k fork:0.1k Generate and validate Terraform plugin/provider documentation.
-- [hashicorp/terraform-plugin-framework](https://github.com/hashicorp/terraform-plugin-framework) topic:terraform pushed_at:2026-10 star:0.4k fork:0.1k A next-generation framework for building Terraform providers.
-- [hashicorp/terraform-plugin-framework-jsontypes](https://github.com/hashicorp/terraform-plugin-framework-jsontypes) topic: pushed_at:2026-10 star:0.0k fork:0.0k JSON String Custom Types for Terraform Plugin Framework
-- [hashicorp/terraform-plugin-framework-nettypes](https://github.com/hashicorp/terraform-plugin-framework-nettypes) topic: pushed_at:2026-10 star:0.0k fork:0.0k Networking Custom Types for Terraform Plugin Framework
-- [hashicorp/terraform-plugin-framework-timeouts](https://github.com/hashicorp/terraform-plugin-framework-timeouts) topic: pushed_at:2026-10 star:0.0k fork:0.0k Convenience functions and types for timeouts, for use with terraform-plugin-framework
-- [hashicorp/terraform-plugin-framework-timetypes](https://github.com/hashicorp/terraform-plugin-framework-timetypes) topic: pushed_at:2026-10 star:0.0k fork:0.0k Timestamp Custom Types for Terraform Plugin Framework
-- [hashicorp/terraform-plugin-framework-validators](https://github.com/hashicorp/terraform-plugin-framework-validators) topic: pushed_at:2026-10 star:0.0k fork:0.0k Common Use Case Validators for terraform-plugin-framework
+- [hashicorp/terraform-plugin-framework](https://github.com/hashicorp/terraform-plugin-framework) topic:terraform pushed_at:2026-11 star:0.4k fork:0.1k A next-generation framework for building Terraform providers.
+- [hashicorp/terraform-plugin-framework-jsontypes](https://github.com/hashicorp/terraform-plugin-framework-jsontypes) topic: pushed_at:2026-11 star:0.0k fork:0.0k JSON String Custom Types for Terraform Plugin Framework
+- [hashicorp/terraform-plugin-framework-nettypes](https://github.com/hashicorp/terraform-plugin-framework-nettypes) topic: pushed_at:2026-11 star:0.0k fork:0.0k Networking Custom Types for Terraform Plugin Framework
+- [hashicorp/terraform-plugin-framework-timeouts](https://github.com/hashicorp/terraform-plugin-framework-timeouts) topic: pushed_at:2026-11 star:0.0k fork:0.0k Convenience functions and types for timeouts, for use with terraform-plugin-framework
+- [hashicorp/terraform-plugin-framework-timetypes](https://github.com/hashicorp/terraform-plugin-framework-timetypes) topic: pushed_at:2026-11 star:0.0k fork:0.0k Timestamp Custom Types for Terraform Plugin Framework
+- [hashicorp/terraform-plugin-framework-validators](https://github.com/hashicorp/terraform-plugin-framework-validators) topic: pushed_at:2026-11 star:0.0k fork:0.0k Common Use Case Validators for terraform-plugin-framework
 - [hashicorp/terraform-plugin-go](https://github.com/hashicorp/terraform-plugin-go) topic: pushed_at:2026-11 star:0.2k fork:0.0k A low-level Go binding for the Terraform protocol for integrations to be built on top of.
 - [hashicorp/terraform-plugin-go-contrib](https://github.com/hashicorp/terraform-plugin-go-contrib) topic: pushed_at:2023-01 star:0.0k fork:0.0k A set of common patterns that can be used with terraform-plugin-go.
-- [hashicorp/terraform-plugin-log](https://github.com/hashicorp/terraform-plugin-log) topic: pushed_at:2026-10 star:0.0k fork:0.0k Module for logging from Terraform plugins.
-- [hashicorp/terraform-plugin-mux](https://github.com/hashicorp/terraform-plugin-mux) topic: pushed_at:2026-10 star:0.0k fork:0.0k A router for Terraform's RPC protocol.
+- [hashicorp/terraform-plugin-log](https://github.com/hashicorp/terraform-plugin-log) topic: pushed_at:2026-11 star:0.0k fork:0.0k Module for logging from Terraform plugins.
+- [hashicorp/terraform-plugin-mux](https://github.com/hashicorp/terraform-plugin-mux) topic: pushed_at:2026-11 star:0.0k fork:0.0k A router for Terraform's RPC protocol.
 - [hashicorp/terraform-plugin-sdk](https://github.com/hashicorp/terraform-plugin-sdk) topic:grpc,grpc-go,sdk,terraform,terraform-provider pushed_at:2026-11 star:0.5k fork:0.2k Terraform Plugin SDK enables building plugins (providers) to manage any service providers or custom in-house solutions
 - [hashicorp/terraform-plugin-test](https://github.com/hashicorp/terraform-plugin-test) topic: pushed_at:2021-04 star:0.0k fork:0.0k Experimental helper library for testing Terraform plugins
 - [hashicorp/terraform-plugin-testing](https://github.com/hashicorp/terraform-plugin-testing) topic: pushed_at:2026-11 star:0.1k fork:0.0k Module for testing Terraform providers
 - [hashicorp/terraform-policy-plugin-framework](https://github.com/hashicorp/terraform-policy-plugin-framework) topic: pushed_at:2026-11 star:0.0k fork:0.0k terraform-policy-plugin-framework is a module for building Terraform Policy plugins.
-- [hashicorp/terraform-provider-ad](https://github.com/hashicorp/terraform-provider-ad) topic:active-directory,terraform pushed_at:2025-06 star:0.2k fork:0.1k Active Directory provider for HashiCorp Terraform (experimental)
+- [hashicorp/terraform-provider-ad](https://github.com/hashicorp/terraform-provider-ad) topic:active-directory,terraform pushed_at:2026-11 star:0.2k fork:0.1k Active Directory provider for HashiCorp Terraform (experimental)
 - [hashicorp/terraform-provider-alicloud](https://github.com/hashicorp/terraform-provider-alicloud) topic: pushed_at:2020-08 star:0.0k fork:0.0k This has moved to https://github.com/aliyun/terraform-provider-alicloud
-- [hashicorp/terraform-provider-archive](https://github.com/hashicorp/terraform-provider-archive) topic:archive,terraform,terraform-provider pushed_at:2026-10 star:0.1k fork:0.1k Utility provider that provides a data source that can create zip archives for individual files or collections of files.
+- [hashicorp/terraform-provider-archive](https://github.com/hashicorp/terraform-provider-archive) topic:archive,terraform,terraform-provider pushed_at:2026-11 star:0.1k fork:0.1k Utility provider that provides a data source that can create zip archives for individual files or collections of files.
 - [hashicorp/terraform-provider-arukas](https://github.com/hashicorp/terraform-provider-arukas) topic:arukas,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.0k This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
-- [hashicorp/terraform-provider-assert](https://github.com/hashicorp/terraform-provider-assert) topic:assert,golang,provider,terraform,test pushed_at:2025-06 star:0.0k fork:0.0k Offers functions to validate and assert values within Terraform configurations, simplifying variable validation and custom conditions.
+- [hashicorp/terraform-provider-assert](https://github.com/hashicorp/terraform-provider-assert) topic:assert,golang,provider,terraform,test pushed_at:2026-11 star:0.0k fork:0.0k Offers functions to validate and assert values within Terraform configurations, simplifying variable validation and custom conditions.
 - [hashicorp/terraform-provider-auth0](https://github.com/hashicorp/terraform-provider-auth0) topic:auth0,terraform,terraform-provider pushed_at:2020-08 star:0.0k fork:0.0k Please see https://github.com/alexkappa/terraform-provider-auth0
-- [hashicorp/terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws) topic:aws,terraform,terraform-provider pushed_at:2026-11 star:11.1k fork:10.5k The AWS Provider enables Terraform to manage AWS resources.
+- [hashicorp/terraform-provider-aws](https://github.com/hashicorp/terraform-provider-aws) topic:aws,terraform,terraform-provider pushed_at:2026-11 star:11.2k fork:10.5k The AWS Provider enables Terraform to manage AWS resources.
 - [hashicorp/terraform-provider-azure-classic](https://github.com/hashicorp/terraform-provider-azure-classic) topic:azure-classic,terraform,terraform-provider pushed_at:2018-10 star:0.0k fork:0.0k Terraform Azure Classic (Service Management) provider
 - [hashicorp/terraform-provider-azuread](https://github.com/hashicorp/terraform-provider-azuread) topic:azure,azure-active-directory,azuread,azuread-provider,terraform,terraform-provider pushed_at:2026-11 star:0.5k fork:0.4k Terraform provider for Azure Active Directory
 - [hashicorp/terraform-provider-azurerm](https://github.com/hashicorp/terraform-provider-azurerm) topic:azure,azure-resource-manager,terraform,terraform-provider pushed_at:2026-11 star:5.0k fork:5.1k Terraform provider for Azure Resource Manager
-- [hashicorp/terraform-provider-azurestack](https://github.com/hashicorp/terraform-provider-azurestack) topic:azure-stack,terraform,terraform-provider pushed_at:2025-09 star:0.0k fork:0.1k Terraform provider for Azure Stack
+- [hashicorp/terraform-provider-azurestack](https://github.com/hashicorp/terraform-provider-azurestack) topic:azure-stack,terraform,terraform-provider pushed_at:2026-11 star:0.0k fork:0.1k Terraform provider for Azure Stack
 - [hashicorp/terraform-provider-bitbucket](https://github.com/hashicorp/terraform-provider-bitbucket) topic:bitbucket,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.1k This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
-- [hashicorp/terraform-provider-boundary](https://github.com/hashicorp/terraform-provider-boundary) topic:boundary,hacktoberfest,hashicorp-boundary,terraform-provider pushed_at:2026-11 star:0.1k fork:0.1k Manage Boundary's identity-based access controls for resources provisioned with Terraform. This provider is maintained internally by the HashiCorp Boundary team.
+- [hashicorp/terraform-provider-boundary](https://github.com/hashicorp/terraform-provider-boundary) topic:boundary,hacktoberfest,hashicorp-boundary,terraform-provider pushed_at:2026-12 star:0.1k fork:0.1k Manage Boundary's identity-based access controls for resources provisioned with Terraform. This provider is maintained internally by the HashiCorp Boundary team.
 - [hashicorp/terraform-provider-chef](https://github.com/hashicorp/terraform-provider-chef) topic:chef,terraform,terraform-provider pushed_at:2020-04 star:0.0k fork:0.0k Terraform Chef provider
 - [hashicorp/terraform-provider-cherryservers](https://github.com/hashicorp/terraform-provider-cherryservers) topic: pushed_at:2020-12 star:0.0k fork:0.0k This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
 - [hashicorp/terraform-provider-clc](https://github.com/hashicorp/terraform-provider-clc) topic:centurylinkcloud,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.0k This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
 - [hashicorp/terraform-provider-cloudamqp](https://github.com/hashicorp/terraform-provider-cloudamqp) topic:cloudamqp,terraform,terraform-provider pushed_at:2020-11 star:0.0k fork:0.0k Moved to https://github.com/cloudamqp/terraform-provider-cloudamqp
-- [hashicorp/terraform-provider-cloudinit](https://github.com/hashicorp/terraform-provider-cloudinit) topic:cloud-init,terraform,terraform-provider pushed_at:2026-10 star:0.1k fork:0.0k Utility provider that exposes the cloudinit_config data source which renders a multipart MIME configuration for use with cloud-init (previously available as the template_cloudinit_config resource in the template provider)
+- [hashicorp/terraform-provider-cloudinit](https://github.com/hashicorp/terraform-provider-cloudinit) topic:cloud-init,terraform,terraform-provider pushed_at:2026-11 star:0.1k fork:0.0k Utility provider that exposes the cloudinit_config data source which renders a multipart MIME configuration for use with cloud-init (previously available as the template_cloudinit_config resource in the template provider)
 - [hashicorp/terraform-provider-cobbler](https://github.com/hashicorp/terraform-provider-cobbler) topic:cobbler,terraform,terraform-provider pushed_at:2020-11 star:0.0k fork:0.0k Terraform Cobbler provider
 - [hashicorp/terraform-provider-cohesity](https://github.com/hashicorp/terraform-provider-cohesity) topic:cohesity,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.0k Terraform Cohesity provider. Please note: This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
 - [hashicorp/terraform-provider-consul](https://github.com/hashicorp/terraform-provider-consul) topic:consul,terraform,terraform-provider pushed_at:2026-11 star:0.1k fork:0.1k Terraform Consul provider
 - [hashicorp/terraform-provider-corner](https://github.com/hashicorp/terraform-provider-corner) topic: pushed_at:2026-11 star:0.0k fork:0.0k A Terraform provider of corner cases, used for testing Terraform and its SDK.
 - [hashicorp/terraform-provider-datadog](https://github.com/hashicorp/terraform-provider-datadog) topic: pushed_at:2020-07 star:0.0k fork:0.0k This repository has moved to https://github.com/DataDog/terraform-provider-datadog
-- [hashicorp/terraform-provider-dns](https://github.com/hashicorp/terraform-provider-dns) topic:dns,terraform,terraform-provider pushed_at:2026-10 star:0.1k fork:0.1k Utility provider that supports DNS updates (RFC 2136) and can optionally be configured with secret key based transaction authentication (RFC 2845).
+- [hashicorp/terraform-provider-dns](https://github.com/hashicorp/terraform-provider-dns) topic:dns,terraform,terraform-provider pushed_at:2026-11 star:0.1k fork:0.1k Utility provider that supports DNS updates (RFC 2136) and can optionally be configured with secret key based transaction authentication (RFC 2845).
 - [hashicorp/terraform-provider-docker](https://github.com/hashicorp/terraform-provider-docker) topic:docker,terraform,terraform-provider pushed_at:2020-12 star:0.1k fork:0.1k As part of our introduction to self-service publishing in the Terraform Registry, this copy of the provider has been archived, and ownership has been transferred to active maintainers in the community. Please see the new location on the Terraform Registry: https://registry.terraform.io/providers/kreuzwerker/docker/latest
 - [hashicorp/terraform-provider-dyn](https://github.com/hashicorp/terraform-provider-dyn) topic:dyndns,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.0k Terraform Dyn provider. Please note: This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
 - [hashicorp/terraform-provider-ecl](https://github.com/hashicorp/terraform-provider-ecl) topic:ecl,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.0k Terraform EnterpriseCloud provider. Please note: This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
-- [hashicorp/terraform-provider-external](https://github.com/hashicorp/terraform-provider-external) topic:external,terraform,terraform-provider pushed_at:2026-10 star:0.2k fork:0.1k Utility provider that exists to provide an interface between Terraform and external programs. Useful for integrating Terraform with a system for which a first-class provider does not exist.
-- [hashicorp/terraform-provider-fakewebservices](https://github.com/hashicorp/terraform-provider-fakewebservices) topic: pushed_at:2026-05 star:0.0k fork:0.0k 
+- [hashicorp/terraform-provider-external](https://github.com/hashicorp/terraform-provider-external) topic:external,terraform,terraform-provider pushed_at:2026-11 star:0.2k fork:0.1k Utility provider that exists to provide an interface between Terraform and external programs. Useful for integrating Terraform with a system for which a first-class provider does not exist.
+- [hashicorp/terraform-provider-fakewebservices](https://github.com/hashicorp/terraform-provider-fakewebservices) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [hashicorp/terraform-provider-gitlab](https://github.com/hashicorp/terraform-provider-gitlab) topic: pushed_at:2020-08 star:0.0k fork:0.0k This has moved to https://github.com/gitlabhq/terraform-provider-gitlab
-- [hashicorp/terraform-provider-google](https://github.com/hashicorp/terraform-provider-google) topic:google-cloud,terraform,terraform-provider pushed_at:2026-11 star:2.7k fork:1.9k Terraform Provider for Google Cloud Platform
-- [hashicorp/terraform-provider-google-beta](https://github.com/hashicorp/terraform-provider-google-beta) topic:google-cloud,terraform,terraform-provider pushed_at:2026-11 star:0.3k fork:0.3k Terraform Provider for Google Cloud Platform (Beta)
+- [hashicorp/terraform-provider-google](https://github.com/hashicorp/terraform-provider-google) topic:google-cloud,terraform,terraform-provider pushed_at:2026-12 star:2.7k fork:1.9k Terraform Provider for Google Cloud Platform
+- [hashicorp/terraform-provider-google-beta](https://github.com/hashicorp/terraform-provider-google-beta) topic:google-cloud,terraform,terraform-provider pushed_at:2026-12 star:0.3k fork:0.3k Terraform Provider for Google Cloud Platform (Beta)
 - [hashicorp/terraform-provider-google-nightly](https://github.com/hashicorp/terraform-provider-google-nightly) topic:doormat-managed pushed_at:2026-11 star:0.0k fork:0.0k 
-- [hashicorp/terraform-provider-googleworkspace](https://github.com/hashicorp/terraform-provider-googleworkspace) topic:google-workspace,terraform,terraform-provider pushed_at:2025-06 star:0.1k fork:0.1k Terraform Provider for Google Workspace
+- [hashicorp/terraform-provider-googleworkspace](https://github.com/hashicorp/terraform-provider-googleworkspace) topic:google-workspace,terraform,terraform-provider pushed_at:2026-11 star:0.1k fork:0.1k Terraform Provider for Google Workspace
 - [hashicorp/terraform-provider-hashicups](https://github.com/hashicorp/terraform-provider-hashicups) topic: pushed_at:2026-05 star:0.1k fork:0.1k Terraform Provider HashiCups - Provider Plugin Framework example
 - [hashicorp/terraform-provider-hcp](https://github.com/hashicorp/terraform-provider-hcp) topic:terraform-provider pushed_at:2026-11 star:0.1k fork:0.1k Terraform provider for HashiCorp Cloud Platform.
-- [hashicorp/terraform-provider-hcs](https://github.com/hashicorp/terraform-provider-hcs) topic:consul,hashicorp-consul-service,hcs,terraform-provider pushed_at:2026-05 star:0.0k fork:0.0k Terraform provider for HashiCorp Consul Service on Azure.
+- [hashicorp/terraform-provider-hcs](https://github.com/hashicorp/terraform-provider-hcs) topic:consul,hashicorp-consul-service,hcs,terraform-provider pushed_at:2026-11 star:0.0k fork:0.0k Terraform provider for HashiCorp Consul Service on Azure.
 - [hashicorp/terraform-provider-hedvig](https://github.com/hashicorp/terraform-provider-hedvig) topic:hedvig,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.0k Terraform Hedvig provider. Please note: This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
 - [hashicorp/terraform-provider-helm](https://github.com/hashicorp/terraform-provider-helm) topic:helm,kubernetes,terraform,terraform-provider pushed_at:2026-09 star:1.1k fork:0.4k Terraform Helm provider
-- [hashicorp/terraform-provider-http](https://github.com/hashicorp/terraform-provider-http) topic:http,terraform,terraform-provider pushed_at:2026-10 star:0.2k fork:0.1k Utility provider for interacting with generic HTTP servers as part of a Terraform configuration.
+- [hashicorp/terraform-provider-http](https://github.com/hashicorp/terraform-provider-http) topic:http,terraform,terraform-provider pushed_at:2026-11 star:0.2k fork:0.1k Utility provider for interacting with generic HTTP servers as part of a Terraform configuration.
 - [hashicorp/terraform-provider-ignition](https://github.com/hashicorp/terraform-provider-ignition) topic:ignition,terraform,terraform-provider pushed_at:2024-05 star:0.0k fork:0.1k Terraform Ignition provider
 - [hashicorp/terraform-provider-incapsula](https://github.com/hashicorp/terraform-provider-incapsula) topic:incapsula,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.0k Terraform provider for Incapsula by Impervia. Please note: This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
 - [hashicorp/terraform-provider-influxdb](https://github.com/hashicorp/terraform-provider-influxdb) topic:influxdb,terraform,terraform-provider pushed_at:2020-08 star:0.0k fork:0.0k Terraform InfluxDB provider
 - [hashicorp/terraform-provider-infoblox](https://github.com/hashicorp/terraform-provider-infoblox) topic:infoblox,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.0k This provider has moved to https://github.com/infobloxopen/terraform-provider-infoblox
 - [hashicorp/terraform-provider-jdcloud](https://github.com/hashicorp/terraform-provider-jdcloud) topic:jdcloud,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.0k Terraform JDcloud provider. Please note: This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
 - [hashicorp/terraform-provider-ksyun](https://github.com/hashicorp/terraform-provider-ksyun) topic:ksyun,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.0k This provider has moved to https://github.com/kingsoftcloud/terraform-provider-ksyun
-- [hashicorp/terraform-provider-kubernetes](https://github.com/hashicorp/terraform-provider-kubernetes) topic:kubernetes,terraform,terraform-provider pushed_at:2026-11 star:1.7k fork:1.1k Terraform Kubernetes provider
+- [hashicorp/terraform-provider-kubernetes](https://github.com/hashicorp/terraform-provider-kubernetes) topic:kubernetes,terraform,terraform-provider pushed_at:2026-12 star:1.7k fork:1.1k Terraform Kubernetes provider
 - [hashicorp/terraform-provider-kubernetes-alpha](https://github.com/hashicorp/terraform-provider-kubernetes-alpha) topic:infrastructure-as-code,kubernetes,terraform pushed_at:2021-08 star:0.5k fork:0.1k A Terraform provider for Kubernetes that uses dynamic resource types and server-side apply. Supports all Kubernetes resources.
 - [hashicorp/terraform-provider-lacework](https://github.com/hashicorp/terraform-provider-lacework) topic:lacework,terraform,terraform-provider pushed_at:2020-09 star:0.0k fork:0.0k Moved to https://github.com/lacework/terraform-provider-lacework
 - [hashicorp/terraform-provider-librato](https://github.com/hashicorp/terraform-provider-librato) topic:librato,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.0k Terraform Librato provider. Please note: This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
-- [hashicorp/terraform-provider-local](https://github.com/hashicorp/terraform-provider-local) topic:local,terraform,terraform-provider pushed_at:2026-10 star:0.2k fork:0.1k Utility provider used to manage local resources, such as creating files.
+- [hashicorp/terraform-provider-local](https://github.com/hashicorp/terraform-provider-local) topic:local,terraform,terraform-provider pushed_at:2026-11 star:0.2k fork:0.1k Utility provider used to manage local resources, such as creating files.
 - [hashicorp/terraform-provider-logentries](https://github.com/hashicorp/terraform-provider-logentries) topic:logentries,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.0k Terraform LogEntries provider. Please note: This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
 - [hashicorp/terraform-provider-mailgun](https://github.com/hashicorp/terraform-provider-mailgun) topic:mailgun,terraform,terraform-provider pushed_at:2020-07 star:0.0k fork:0.0k Archived in favor of https://github.com/wgebis/terraform-provider-mailgun
 - [hashicorp/terraform-provider-metalcloud](https://github.com/hashicorp/terraform-provider-metalcloud) topic:metalcloud,terraform,terraform-provider pushed_at:2020-01 star:0.0k fork:0.0k Terraform Provider for MetalCloud by BigStep Inc
@@ -378,8 +378,8 @@
 - [hashicorp/terraform-provider-rubrik](https://github.com/hashicorp/terraform-provider-rubrik) topic:rubrik,terraform,terraform-provider pushed_at:2020-07 star:0.0k fork:0.0k This has moved to https://github.com/rubrikinc/terraform-provider-rubrik
 - [hashicorp/terraform-provider-runscope](https://github.com/hashicorp/terraform-provider-runscope) topic:runscope,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.0k Terraform runscope provider. Please note: This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
 - [hashicorp/terraform-provider-salesforce](https://github.com/hashicorp/terraform-provider-salesforce) topic: pushed_at:2023-08 star:0.0k fork:0.0k 
-- [hashicorp/terraform-provider-scaffolding](https://github.com/hashicorp/terraform-provider-scaffolding) topic:terraform,terraform-provider pushed_at:2023-02 star:0.4k fork:0.1k Quick start repository for creating a Terraform provider
-- [hashicorp/terraform-provider-scaffolding-framework](https://github.com/hashicorp/terraform-provider-scaffolding-framework) topic: pushed_at:2026-10 star:0.4k fork:0.2k Quick start repository for creating a Terraform provider using terraform-plugin-framework
+- [hashicorp/terraform-provider-scaffolding](https://github.com/hashicorp/terraform-provider-scaffolding) topic:terraform,terraform-provider pushed_at:2026-11 star:0.4k fork:0.1k Quick start repository for creating a Terraform provider
+- [hashicorp/terraform-provider-scaffolding-framework](https://github.com/hashicorp/terraform-provider-scaffolding-framework) topic: pushed_at:2026-11 star:0.4k fork:0.2k Quick start repository for creating a Terraform provider using terraform-plugin-framework
 - [hashicorp/terraform-provider-softlayer](https://github.com/hashicorp/terraform-provider-softlayer) topic:softlayer,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.0k Terraform SoftLayer provider. Please note: This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
 - [hashicorp/terraform-provider-statuscake](https://github.com/hashicorp/terraform-provider-statuscake) topic: pushed_at:2021-02 star:0.0k fork:0.0k This has moved to https://github.com/StatusCakeDev/terraform-provider-statuscake
 - [hashicorp/terraform-provider-telefonicaopencloud](https://github.com/hashicorp/terraform-provider-telefonicaopencloud) topic:telefonica,terraform,terraform-provider pushed_at:2020-12 star:0.0k fork:0.0k Terraform TelefonicaOpenCloud provider. Please note: This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
@@ -387,18 +387,18 @@
 - [hashicorp/terraform-provider-terraform](https://github.com/hashicorp/terraform-provider-terraform) topic:terraform,terraform-provider pushed_at:2018-04 star:0.0k fork:0.0k Terraform terraform provider
 - [hashicorp/terraform-provider-tfcoremock](https://github.com/hashicorp/terraform-provider-tfcoremock) topic:hashicorp-terraform,terraform,testing-tools pushed_at:2026-11 star:0.0k fork:0.0k Terraform mock provider - Used to configure and test Terraform configuration edge cases and output.
 - [hashicorp/terraform-provider-tfe](https://github.com/hashicorp/terraform-provider-tfe) topic:cloud,terraform,terraform-cloud,terraform-enterprise,terraform-provider,tfe-provider pushed_at:2026-11 star:0.2k fork:0.2k Official HCP Terraform and Terraform Enterprise provider, maintained by HashiCorp. Provision HCP Terraform or Terraform Enterprise - with Terraform!
-- [hashicorp/terraform-provider-tfmigrate](https://github.com/hashicorp/terraform-provider-tfmigrate) topic: pushed_at:2026-03 star:0.0k fork:0.0k 
-- [hashicorp/terraform-provider-time](https://github.com/hashicorp/terraform-provider-time) topic:terraform,terraform-provider,time pushed_at:2026-10 star:0.1k fork:0.0k Utility provider that provides Time-Based Resources
+- [hashicorp/terraform-provider-tfmigrate](https://github.com/hashicorp/terraform-provider-tfmigrate) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
+- [hashicorp/terraform-provider-time](https://github.com/hashicorp/terraform-provider-time) topic:terraform,terraform-provider,time pushed_at:2026-11 star:0.1k fork:0.0k Utility provider that provides Time-Based Resources
 - [hashicorp/terraform-provider-tls](https://github.com/hashicorp/terraform-provider-tls) topic:terraform,terraform-provider,tls pushed_at:2026-11 star:0.2k fork:0.1k Utility provider that works with Transport Layer Security keys and certificates. It provides resources that allow private keys, certificates and certficate requests to be created as part of a Terraform deployment.
 - [hashicorp/terraform-provider-ubuntu](https://github.com/hashicorp/terraform-provider-ubuntu) topic:doormat-managed pushed_at:2026-06 star:0.0k fork:0.0k 
 - [hashicorp/terraform-provider-ultradns](https://github.com/hashicorp/terraform-provider-ultradns) topic:terraform,terraform-provider,ultradns pushed_at:2020-12 star:0.0k fork:0.0k Terraform UltraDNS provider. Please note: This Terraform provider is archived per our provider archiving process: https://terraform.io/docs/internals/archiving.html
 - [hashicorp/terraform-provider-vault](https://github.com/hashicorp/terraform-provider-vault) topic:terraform,terraform-provider,vault pushed_at:2026-11 star:0.5k fork:0.6k Terraform Vault provider
 - [hashicorp/terraform-provider-vthunder](https://github.com/hashicorp/terraform-provider-vthunder) topic:terraform,terraform-provider,vthunder pushed_at:2020-09 star:0.0k fork:0.0k This has moved to https://github.com/a10networks/terraform-provider-vthunder
-- [hashicorp/terraform-provider-waypoint](https://github.com/hashicorp/terraform-provider-waypoint) topic: pushed_at:2026-07 star:0.0k fork:0.0k Terraform Provider for Waypoint
+- [hashicorp/terraform-provider-waypoint](https://github.com/hashicorp/terraform-provider-waypoint) topic: pushed_at:2026-11 star:0.0k fork:0.0k Terraform Provider for Waypoint
 - [hashicorp/terraform-registry-address](https://github.com/hashicorp/terraform-registry-address) topic:terraform,terraform-provider,terraform-registry pushed_at:2026-11 star:0.0k fork:0.0k Library to represent, compare and parse Terraform Registry address
 - [hashicorp/terraform-run-task-scaffolding-go](https://github.com/hashicorp/terraform-run-task-scaffolding-go) topic: pushed_at:2026-05 star:0.0k fork:0.0k Quick start repository for creating a Terraform Cloud/Enterprise Run Task in Go 
 - [hashicorp/terraform-schema](https://github.com/hashicorp/terraform-schema) topic:hcl2,provider-schemas,terraform pushed_at:2026-11 star:0.1k fork:0.0k This library helps assembling a complete schema for decoding Terraform config
-- [hashicorp/terraform-svchost](https://github.com/hashicorp/terraform-svchost) topic: pushed_at:2026-05 star:0.0k fork:0.0k A library for the representation of friendly hostnames
+- [hashicorp/terraform-svchost](https://github.com/hashicorp/terraform-svchost) topic: pushed_at:2026-11 star:0.0k fork:0.0k A library for the representation of friendly hostnames
 - [hashicorp/tf-sdk-migrator](https://github.com/hashicorp/tf-sdk-migrator) topic:go-sdk,golang,terraform,terraform-provider pushed_at:2022-05 star:0.0k fork:0.0k CLI tool to migrate Terraform providers to the new plugin SDK
 - [hashicorp/tfc-policy-sets-migration](https://github.com/hashicorp/tfc-policy-sets-migration) topic: pushed_at:2026-05 star:0.0k fork:0.0k Policy set migration utility for Terraform Cloud
 - [hashicorp/tfc-workflows-tooling](https://github.com/hashicorp/tfc-workflows-tooling) topic: pushed_at:2026-11 star:0.1k fork:0.0k Tooling to automate HCP Terraform API Runs
@@ -408,46 +408,46 @@
 - [hashicorp/vagrant-plugin-sdk](https://github.com/hashicorp/vagrant-plugin-sdk) topic: pushed_at:2026-05 star:0.0k fork:0.0k Vagrant Plugin SDK enables building plugins for Vagrant!
 - [hashicorp/vagrant-registry-export](https://github.com/hashicorp/vagrant-registry-export) topic:doormat-managed pushed_at:2026-11 star:0.0k fork:0.0k A CLI for exporting and replicating boxes from an HCP Vagrant Box Registry.
 - [hashicorp/vagrant-vmware-desktop](https://github.com/hashicorp/vagrant-vmware-desktop) topic: pushed_at:2026-09 star:0.3k fork:0.1k Official provider for VMware desktop products: Fusion, Player, and Workstation.
-- [hashicorp/vault](https://github.com/hashicorp/vault) topic:go,secrets,vault pushed_at:2026-11 star:36.5k fork:4.8k A tool for secrets management, encryption as a service, and privileged access management
+- [hashicorp/vault](https://github.com/hashicorp/vault) topic:go,secrets,vault pushed_at:2026-12 star:36.6k fork:4.8k A tool for secrets management, encryption as a service, and privileged access management
 - [hashicorp/vault-auth-plugin-example](https://github.com/hashicorp/vault-auth-plugin-example) topic: pushed_at:2026-11 star:0.0k fork:0.0k An example @HashiCorp Vault auth plugin
 - [hashicorp/vault-benchmark](https://github.com/hashicorp/vault-benchmark) topic:benchmark,hashicorp,vault pushed_at:2026-10 star:0.1k fork:0.0k A tool for benchmarking usage of Vault.
 - [hashicorp/vault-client-go](https://github.com/hashicorp/vault-client-go) topic: pushed_at:2026-05 star:0.1k fork:0.0k HashiCorp Vault Go Client Library generated from OpenAPI spec.
 - [hashicorp/vault-csi-provider](https://github.com/hashicorp/vault-csi-provider) topic:csi,kubernetes,provider,secret,vault pushed_at:2026-11 star:0.4k fork:0.1k HashiCorp Vault Provider for Secret Store CSI Driver
 - [hashicorp/vault-demo-server](https://github.com/hashicorp/vault-demo-server) topic: pushed_at:2026-07 star:0.0k fork:0.0k The server for the Vault demo that servers vaultproject.io
 - [hashicorp/vault-envelope-encryption-sdk](https://github.com/hashicorp/vault-envelope-encryption-sdk) topic:doormat-managed pushed_at:2026-10 star:0.0k fork:0.0k 
-- [hashicorp/vault-hcp-lib](https://github.com/hashicorp/vault-hcp-lib) topic: pushed_at:2026-10 star:0.0k fork:0.0k HCP Vault Library
-- [hashicorp/vault-k8s](https://github.com/hashicorp/vault-k8s) topic: pushed_at:2026-11 star:0.8k fork:0.2k First-class support for Vault and Kubernetes.
+- [hashicorp/vault-hcp-lib](https://github.com/hashicorp/vault-hcp-lib) topic: pushed_at:2026-11 star:0.0k fork:0.0k HCP Vault Library
+- [hashicorp/vault-k8s](https://github.com/hashicorp/vault-k8s) topic: pushed_at:2026-12 star:0.8k fork:0.2k First-class support for Vault and Kubernetes.
 - [hashicorp/vault-lambda-extension](https://github.com/hashicorp/vault-lambda-extension) topic: pushed_at:2026-11 star:0.1k fork:0.0k 
 - [hashicorp/vault-mcp-server](https://github.com/hashicorp/vault-mcp-server) topic:doormat-managed pushed_at:2026-11 star:0.1k fork:0.0k 
 - [hashicorp/vault-msgraph-sdk](https://github.com/hashicorp/vault-msgraph-sdk) topic: pushed_at:2026-01 star:0.0k fork:0.0k Autogenerated Go SDK for Azure
 - [hashicorp/vault-pki-cieps-example](https://github.com/hashicorp/vault-pki-cieps-example) topic: pushed_at:2026-10 star:0.0k fork:0.0k Example Certificate Issuance External Policy Service (CIEPS) implementation
-- [hashicorp/vault-plugin-auth-alicloud](https://github.com/hashicorp/vault-plugin-auth-alicloud) topic:alibaba,alicloud,authentication,hashicorp,vault pushed_at:2026-11 star:0.0k fork:0.0k Alibaba Auth Plugin for Vault 
-- [hashicorp/vault-plugin-auth-azure](https://github.com/hashicorp/vault-plugin-auth-azure) topic: pushed_at:2026-11 star:0.0k fork:0.0k Azure Authentication Plugin for Vault
+- [hashicorp/vault-plugin-auth-alicloud](https://github.com/hashicorp/vault-plugin-auth-alicloud) topic:alibaba,alicloud,authentication,hashicorp,vault pushed_at:2026-12 star:0.0k fork:0.0k Alibaba Auth Plugin for Vault 
+- [hashicorp/vault-plugin-auth-azure](https://github.com/hashicorp/vault-plugin-auth-azure) topic: pushed_at:2026-12 star:0.0k fork:0.0k Azure Authentication Plugin for Vault
 - [hashicorp/vault-plugin-auth-centrify](https://github.com/hashicorp/vault-plugin-auth-centrify) topic: pushed_at:2026-06 star:0.0k fork:0.0k 
-- [hashicorp/vault-plugin-auth-cf](https://github.com/hashicorp/vault-plugin-auth-cf) topic: pushed_at:2026-11 star:0.0k fork:0.0k A Vault plugin for authenticating using Cloud Foundry's identity certificates.
-- [hashicorp/vault-plugin-auth-gcp](https://github.com/hashicorp/vault-plugin-auth-gcp) topic: pushed_at:2026-11 star:0.1k fork:0.0k GCP Authentication Plugin for Vault
-- [hashicorp/vault-plugin-auth-jwt](https://github.com/hashicorp/vault-plugin-auth-jwt) topic: pushed_at:2026-11 star:0.1k fork:0.1k A Vault plugin to allow authentication via JWT (and OIDC) tokens
-- [hashicorp/vault-plugin-auth-kerberos](https://github.com/hashicorp/vault-plugin-auth-kerberos) topic: pushed_at:2026-11 star:0.0k fork:0.0k A plugin for HashiCorp Vault enabling Kerberos authentication.
-- [hashicorp/vault-plugin-auth-kubernetes](https://github.com/hashicorp/vault-plugin-auth-kubernetes) topic: pushed_at:2026-11 star:0.2k fork:0.1k Vault authentication plugin for Kubernetes Service Accounts
-- [hashicorp/vault-plugin-auth-oci](https://github.com/hashicorp/vault-plugin-auth-oci) topic: pushed_at:2026-11 star:0.0k fork:0.0k OCI auth plugin for Vault
-- [hashicorp/vault-plugin-database-couchbase](https://github.com/hashicorp/vault-plugin-database-couchbase) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
-- [hashicorp/vault-plugin-database-elasticsearch](https://github.com/hashicorp/vault-plugin-database-elasticsearch) topic: pushed_at:2026-11 star:0.0k fork:0.0k Provides short-lived credentials for Elasticsearch that are unique to each user or application.
-- [hashicorp/vault-plugin-database-mongodbatlas](https://github.com/hashicorp/vault-plugin-database-mongodbatlas) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
-- [hashicorp/vault-plugin-database-oracle](https://github.com/hashicorp/vault-plugin-database-oracle) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
-- [hashicorp/vault-plugin-database-redis](https://github.com/hashicorp/vault-plugin-database-redis) topic:vault pushed_at:2026-11 star:0.0k fork:0.0k A Vault plugin for the REDIS database
-- [hashicorp/vault-plugin-database-redis-elasticache](https://github.com/hashicorp/vault-plugin-database-redis-elasticache) topic: pushed_at:2026-11 star:0.0k fork:0.0k Vault plugin repository to manage AWS Elasticache Redis users and credentials
-- [hashicorp/vault-plugin-database-snowflake](https://github.com/hashicorp/vault-plugin-database-snowflake) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
+- [hashicorp/vault-plugin-auth-cf](https://github.com/hashicorp/vault-plugin-auth-cf) topic: pushed_at:2026-12 star:0.0k fork:0.0k A Vault plugin for authenticating using Cloud Foundry's identity certificates.
+- [hashicorp/vault-plugin-auth-gcp](https://github.com/hashicorp/vault-plugin-auth-gcp) topic: pushed_at:2026-12 star:0.1k fork:0.0k GCP Authentication Plugin for Vault
+- [hashicorp/vault-plugin-auth-jwt](https://github.com/hashicorp/vault-plugin-auth-jwt) topic: pushed_at:2026-12 star:0.1k fork:0.1k A Vault plugin to allow authentication via JWT (and OIDC) tokens
+- [hashicorp/vault-plugin-auth-kerberos](https://github.com/hashicorp/vault-plugin-auth-kerberos) topic: pushed_at:2026-12 star:0.0k fork:0.0k A plugin for HashiCorp Vault enabling Kerberos authentication.
+- [hashicorp/vault-plugin-auth-kubernetes](https://github.com/hashicorp/vault-plugin-auth-kubernetes) topic: pushed_at:2026-12 star:0.2k fork:0.1k Vault authentication plugin for Kubernetes Service Accounts
+- [hashicorp/vault-plugin-auth-oci](https://github.com/hashicorp/vault-plugin-auth-oci) topic: pushed_at:2026-12 star:0.0k fork:0.0k OCI auth plugin for Vault
+- [hashicorp/vault-plugin-database-couchbase](https://github.com/hashicorp/vault-plugin-database-couchbase) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
+- [hashicorp/vault-plugin-database-elasticsearch](https://github.com/hashicorp/vault-plugin-database-elasticsearch) topic: pushed_at:2026-12 star:0.0k fork:0.0k Provides short-lived credentials for Elasticsearch that are unique to each user or application.
+- [hashicorp/vault-plugin-database-mongodbatlas](https://github.com/hashicorp/vault-plugin-database-mongodbatlas) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
+- [hashicorp/vault-plugin-database-oracle](https://github.com/hashicorp/vault-plugin-database-oracle) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
+- [hashicorp/vault-plugin-database-redis](https://github.com/hashicorp/vault-plugin-database-redis) topic:vault pushed_at:2026-12 star:0.0k fork:0.0k A Vault plugin for the REDIS database
+- [hashicorp/vault-plugin-database-redis-elasticache](https://github.com/hashicorp/vault-plugin-database-redis-elasticache) topic: pushed_at:2026-12 star:0.0k fork:0.0k Vault plugin repository to manage AWS Elasticache Redis users and credentials
+- [hashicorp/vault-plugin-database-snowflake](https://github.com/hashicorp/vault-plugin-database-snowflake) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
 - [hashicorp/vault-plugin-mock](https://github.com/hashicorp/vault-plugin-mock) topic: pushed_at:2026-05 star:0.0k fork:0.0k 
 - [hashicorp/vault-plugin-secrets-ad](https://github.com/hashicorp/vault-plugin-secrets-ad) topic:active-directory,hashicorp,microsoft,secrets-management,vault pushed_at:2026-11 star:0.1k fork:0.0k Active Directory (AD) Secrets Plugin for Vault 
-- [hashicorp/vault-plugin-secrets-alicloud](https://github.com/hashicorp/vault-plugin-secrets-alicloud) topic:alibaba,alicloud,hashicorp,secrets-management,vault pushed_at:2026-11 star:0.0k fork:0.0k Dynamic secrets for Alibaba Cloud.
-- [hashicorp/vault-plugin-secrets-azure](https://github.com/hashicorp/vault-plugin-secrets-azure) topic: pushed_at:2026-11 star:0.0k fork:0.0k Vault Azure Secrets plugin
-- [hashicorp/vault-plugin-secrets-gcp](https://github.com/hashicorp/vault-plugin-secrets-gcp) topic: pushed_at:2026-11 star:0.1k fork:0.0k 
+- [hashicorp/vault-plugin-secrets-alicloud](https://github.com/hashicorp/vault-plugin-secrets-alicloud) topic:alibaba,alicloud,hashicorp,secrets-management,vault pushed_at:2026-12 star:0.0k fork:0.0k Dynamic secrets for Alibaba Cloud.
+- [hashicorp/vault-plugin-secrets-azure](https://github.com/hashicorp/vault-plugin-secrets-azure) topic: pushed_at:2026-12 star:0.0k fork:0.0k Vault Azure Secrets plugin
+- [hashicorp/vault-plugin-secrets-gcp](https://github.com/hashicorp/vault-plugin-secrets-gcp) topic: pushed_at:2026-12 star:0.1k fork:0.0k 
 - [hashicorp/vault-plugin-secrets-gcpkms](https://github.com/hashicorp/vault-plugin-secrets-gcpkms) topic: pushed_at:2026-11 star:0.0k fork:0.0k Manage, encrypt, decrypt, sign, and verify data with @GoogleCloudPlatform KMS and @HashiCorp Vault
-- [hashicorp/vault-plugin-secrets-kubernetes](https://github.com/hashicorp/vault-plugin-secrets-kubernetes) topic: pushed_at:2026-11 star:0.0k fork:0.0k Vault secrets plugin for Kubernetes Service Accounts
-- [hashicorp/vault-plugin-secrets-kv](https://github.com/hashicorp/vault-plugin-secrets-kv) topic: pushed_at:2026-11 star:0.1k fork:0.0k 
-- [hashicorp/vault-plugin-secrets-mongodbatlas](https://github.com/hashicorp/vault-plugin-secrets-mongodbatlas) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
+- [hashicorp/vault-plugin-secrets-kubernetes](https://github.com/hashicorp/vault-plugin-secrets-kubernetes) topic: pushed_at:2026-12 star:0.0k fork:0.0k Vault secrets plugin for Kubernetes Service Accounts
+- [hashicorp/vault-plugin-secrets-kv](https://github.com/hashicorp/vault-plugin-secrets-kv) topic: pushed_at:2026-12 star:0.1k fork:0.0k 
+- [hashicorp/vault-plugin-secrets-mongodbatlas](https://github.com/hashicorp/vault-plugin-secrets-mongodbatlas) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
 - [hashicorp/vault-plugin-secrets-openldap](https://github.com/hashicorp/vault-plugin-secrets-openldap) topic: pushed_at:2026-10 star:0.0k fork:0.0k OpenLDAP secret engine for Vault 
-- [hashicorp/vault-plugin-secrets-terraform](https://github.com/hashicorp/vault-plugin-secrets-terraform) topic: pushed_at:2026-11 star:0.0k fork:0.0k Terraform Cloud Secrets Backend for Vault
+- [hashicorp/vault-plugin-secrets-terraform](https://github.com/hashicorp/vault-plugin-secrets-terraform) topic: pushed_at:2026-12 star:0.0k fork:0.0k Terraform Cloud Secrets Backend for Vault
 - [hashicorp/vault-secrets-operator](https://github.com/hashicorp/vault-secrets-operator) topic:hashicorp,hashicorp-vault,kubernetes,kubernetes-secrets,operators,vault pushed_at:2026-11 star:0.6k fork:0.1k The Vault Secrets Operator (VSO) allows Pods to consume Vault secrets natively from Kubernetes Secrets.
 - [hashicorp/vault-service-broker](https://github.com/hashicorp/vault-service-broker) topic:cloud-foundry,golang,kubernetes,open-service-broker,open-service-broker-api,openshift,service-broker,vault pushed_at:2026-09 star:0.1k fork:0.0k The official HashiCorp Vault broker integration to the Open Service Broker API. This service broker provides support for secure secret storage and encryption-as-a-service to HashiCorp Vault.
 - [hashicorp/vault-ssh-helper](https://github.com/hashicorp/vault-ssh-helper) topic: pushed_at:2026-09 star:0.4k fork:0.1k Vault SSH Agent is used to enable one time keys and passwords
@@ -459,7 +459,7 @@
 - [hashicorp/waypoint-plugin-examples](https://github.com/hashicorp/waypoint-plugin-examples) topic:example,golang,grpc,hashicorp,plugin,waypoint pushed_at:2023-08 star:0.0k fork:0.0k An example repository that demonstrates how to create and run an external Waypoint plugin
 - [hashicorp/waypoint-plugin-sdk](https://github.com/hashicorp/waypoint-plugin-sdk) topic: pushed_at:2023-07 star:0.1k fork:0.0k Waypoint Plugin SDK enables building plugins for Waypoint: builders, deployment platforms, release managers, and more.
 - [hashicorp/waypoint-template-go-protobuf-api](https://github.com/hashicorp/waypoint-template-go-protobuf-api) topic: pushed_at:2026-05 star:0.0k fork:0.0k A template repository of a Go gRPC API app
-- [hashicorp/yamux](https://github.com/hashicorp/yamux) topic: pushed_at:2026-10 star:2.7k fork:0.3k Golang connection multiplexing library
+- [hashicorp/yamux](https://github.com/hashicorp/yamux) topic: pushed_at:2026-11 star:2.7k fork:0.3k Golang connection multiplexing library
 
 ## Go Template
 
@@ -506,7 +506,7 @@
 - [hashicorp/fse-tf-boundary-config](https://github.com/hashicorp/fse-tf-boundary-config) topic: pushed_at:2026-05 star:0.0k fork:0.0k 
 - [hashicorp/fse-tf-boundary-infra](https://github.com/hashicorp/fse-tf-boundary-infra) topic: pushed_at:2026-05 star:0.0k fork:0.0k 
 - [hashicorp/getting-started-terraform-consul-provider](https://github.com/hashicorp/getting-started-terraform-consul-provider) topic: pushed_at:2026-05 star:0.0k fork:0.0k Getting started with Terraform Consul Provider (bootstrapping workspace with consul dc, main.tf)
-- [hashicorp/ghaction-terraform-provider-release](https://github.com/hashicorp/ghaction-terraform-provider-release) topic: pushed_at:2026-10 star:0.0k fork:0.0k Reusable GitHub Action Workflows for releasing HashiCorp, partner, and community Terraform Providers
+- [hashicorp/ghaction-terraform-provider-release](https://github.com/hashicorp/ghaction-terraform-provider-release) topic: pushed_at:2026-11 star:0.0k fork:0.0k Reusable GitHub Action Workflows for releasing HashiCorp, partner, and community Terraform Providers
 - [hashicorp/hashicat-aws](https://github.com/hashicorp/hashicat-aws) topic: pushed_at:2026-05 star:0.0k fork:2.8k 
 - [hashicorp/hashicat-azure](https://github.com/hashicorp/hashicat-azure) topic: pushed_at:2025-12 star:0.1k fork:2.1k Sample app for Terraform workshops
 - [hashicorp/hashicat-gcp](https://github.com/hashicorp/hashicat-gcp) topic: pushed_at:2025-12 star:0.0k fork:1.1k HashiCat Meow World Terraform code for GCP
@@ -549,7 +549,7 @@
 - [hashicorp/policy-library-azure-databases-terraform](https://github.com/hashicorp/policy-library-azure-databases-terraform) topic: pushed_at:2026-01 star:0.0k fork:0.0k Prescriptive Sentinel policies that can be used to establish secure Terraform configuration of Microsoft Azure databases.
 - [hashicorp/policy-library-azure-networking-terraform](https://github.com/hashicorp/policy-library-azure-networking-terraform) topic: pushed_at:2026-05 star:0.0k fork:0.0k Prescriptive Sentinel policies that can be used to establish secure Terraform configuration for Microsoft Azure networking infrastructure.
 - [hashicorp/policy-library-azure-storage-terraform](https://github.com/hashicorp/policy-library-azure-storage-terraform) topic: pushed_at:2026-05 star:0.0k fork:0.0k Prescriptive Sentinel policies that can be used to establish secure Terraform configuration for Microsoft Azure storage infrastructure.
-- [hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform](https://github.com/hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform) topic: pushed_at:2026-09 star:0.0k fork:0.1k AWS CIS Policy Set for Terraform
+- [hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform](https://github.com/hashicorp/policy-library-CIS-Policy-Set-for-AWS-Terraform) topic: pushed_at:2026-11 star:0.0k fork:0.1k AWS CIS Policy Set for Terraform
 - [hashicorp/policy-library-fsbp-policy-set-for-aws-terraform](https://github.com/hashicorp/policy-library-fsbp-policy-set-for-aws-terraform) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [hashicorp/policy-library-gcp-compute-terraform](https://github.com/hashicorp/policy-library-gcp-compute-terraform) topic: pushed_at:2026-05 star:0.0k fork:0.0k Prescriptive Sentinel policies that can be used to establish secure Terraform configuration for compute infrastructure on Google Cloud Platform.
 - [hashicorp/policy-library-gcp-databases-terraform](https://github.com/hashicorp/policy-library-gcp-databases-terraform) topic: pushed_at:2026-05 star:0.0k fork:0.0k Prescriptive Sentinel policies that can be used to establish secure Terraform configuration for databases on Google Cloud Platform.
@@ -558,7 +558,7 @@
 - [hashicorp/policy-library-iso-iec-27001-2013-annex-a-policy-set-for-aws-terraform](https://github.com/hashicorp/policy-library-iso-iec-27001-2013-annex-a-policy-set-for-aws-terraform) topic:doormat-managed pushed_at:2026-11 star:0.0k fork:0.0k 
 - [hashicorp/policy-library-nist-policy-set-for-aws-terraform](https://github.com/hashicorp/policy-library-nist-policy-set-for-aws-terraform) topic:doormat-managed pushed_at:2026-11 star:0.0k fork:0.0k Pre-written Sentinel policies are ready to use compliance checks for NIST SP 800-53 Revision 5 to help enable your AWS resources meet industry security standards.
 - [hashicorp/policy-library-pcidss-policy-set-for-aws-terraform](https://github.com/hashicorp/policy-library-pcidss-policy-set-for-aws-terraform) topic:doormat-managed pushed_at:2026-11 star:0.0k fork:0.0k Pre-written Sentinel policies are ready to use compliance checks for PCI DSS to help enable your AWS resources to meet industry standards.
-- [hashicorp/prewritten-terraform-policy-library](https://github.com/hashicorp/prewritten-terraform-policy-library) topic:doormat-managed pushed_at:2026-10 star:0.0k fork:0.0k Enforce cloud compliance best practices with prewritten Terraform policies.
+- [hashicorp/prewritten-terraform-policy-library](https://github.com/hashicorp/prewritten-terraform-policy-library) topic:doormat-managed pushed_at:2026-11 star:0.0k fork:0.0k Enforce cloud compliance best practices with prewritten Terraform policies.
 - [hashicorp/ptfe-migration-terraform](https://github.com/hashicorp/ptfe-migration-terraform) topic: pushed_at:2026-05 star:0.0k fork:0.0k Terraform modules to be used for upgrading from the AMI to Installer
 - [hashicorp/rtmo-terraform](https://github.com/hashicorp/rtmo-terraform) topic: pushed_at:2015-09 star:0.0k fork:0.0k terraform config for deploying let's chat to AWS
 - [hashicorp/sa-ssdp-aws](https://github.com/hashicorp/sa-ssdp-aws) topic: pushed_at:2026-05 star:0.0k fork:0.0k Solution Architecture - Secure Service Networking - AWS
@@ -579,7 +579,7 @@
 - [hashicorp/terraform-AWS-CIS-Policy-Set](https://github.com/hashicorp/terraform-AWS-CIS-Policy-Set) topic: pushed_at:2026-05 star:0.0k fork:0.0k Terraform module to onboard pre-written Sentinel policy sets, enabling seamless policy enforcement in Terraform workflows.
 - [hashicorp/terraform-aws-consul](https://github.com/hashicorp/terraform-aws-consul) topic: pushed_at:2023-01 star:0.4k fork:0.5k A Terraform Module for how to run Consul on AWS using Terraform and Packer
 - [hashicorp/terraform-aws-consul-ecs](https://github.com/hashicorp/terraform-aws-consul-ecs) topic:consul,ecs,servicemesh pushed_at:2026-11 star:0.1k fork:0.0k Consul Service Mesh on AWS ECS (Elastic Container Service)
-- [hashicorp/terraform-aws-consul-ent-k8s](https://github.com/hashicorp/terraform-aws-consul-ent-k8s) topic: pushed_at:2022-05 star:0.0k fork:0.0k A Terraform Module for provisioning an Enterprise Consul cluster on EKS as described by HashiCorp reference architecture.
+- [hashicorp/terraform-aws-consul-ent-k8s](https://github.com/hashicorp/terraform-aws-consul-ent-k8s) topic: pushed_at:2026-11 star:0.0k fork:0.0k A Terraform Module for provisioning an Enterprise Consul cluster on EKS as described by HashiCorp reference architecture.
 - [hashicorp/terraform-aws-consul-ent-starter](https://github.com/hashicorp/terraform-aws-consul-ent-starter) topic: pushed_at:2022-06 star:0.0k fork:0.0k A Terraform Module for provisioning an Enterprise Consul cluster in AWS as described by HashiCorp reference architecture.
 - [hashicorp/terraform-aws-consul-enterprise-hvd](https://github.com/hashicorp/terraform-aws-consul-enterprise-hvd) topic: pushed_at:2026-11 star:0.0k fork:0.0k A Terraform module for provisioning and installing Consul Enterprise on AWS EC2 as described in HashiCorp Validated Designs
 - [hashicorp/terraform-aws-consul-starter](https://github.com/hashicorp/terraform-aws-consul-starter) topic: pushed_at:2020-11 star:0.0k fork:0.0k A Terraform module for creating an OSS Consul cluster as described by the HashiCorp reference architecture.
@@ -594,11 +594,11 @@
 - [hashicorp/terraform-aws-nomad-enterprise-hvd](https://github.com/hashicorp/terraform-aws-nomad-enterprise-hvd) topic: pushed_at:2026-10 star:0.0k fork:0.0k A Terraform module for provisioning and installing Nomad Enterprise on AWS EC2 as described in HashiCorp Validated Designs
 - [hashicorp/terraform-aws-nomad-starter](https://github.com/hashicorp/terraform-aws-nomad-starter) topic: pushed_at:2026-05 star:0.0k fork:0.0k Terraform Module for Provisioning Nomad on AWS
 - [hashicorp/terraform-AWS-Prewritten-Policy-Set](https://github.com/hashicorp/terraform-AWS-Prewritten-Policy-Set) topic:doormat-managed pushed_at:2026-03 star:0.0k fork:0.0k 
-- [hashicorp/terraform-aws-terraform-enterprise](https://github.com/hashicorp/terraform-aws-terraform-enterprise) topic:aws,terraform-enterprise pushed_at:2025-11 star:0.1k fork:0.1k A Terraform module for deploying Terraform Enterprise on AWS.
-- [hashicorp/terraform-aws-terraform-enterprise-eks-hvd](https://github.com/hashicorp/terraform-aws-terraform-enterprise-eks-hvd) topic: pushed_at:2026-10 star:0.0k fork:0.0k A Terraform module for provisioning and installing Terraform Enterprise on AWS EKS as described in HashiCorp Validated Designs
+- [hashicorp/terraform-aws-terraform-enterprise](https://github.com/hashicorp/terraform-aws-terraform-enterprise) topic:aws,terraform-enterprise pushed_at:2026-11 star:0.1k fork:0.1k A Terraform module for deploying Terraform Enterprise on AWS.
+- [hashicorp/terraform-aws-terraform-enterprise-eks-hvd](https://github.com/hashicorp/terraform-aws-terraform-enterprise-eks-hvd) topic: pushed_at:2026-11 star:0.0k fork:0.0k A Terraform module for provisioning and installing Terraform Enterprise on AWS EKS as described in HashiCorp Validated Designs
 - [hashicorp/terraform-aws-terraform-enterprise-hvd](https://github.com/hashicorp/terraform-aws-terraform-enterprise-hvd) topic: pushed_at:2026-11 star:0.0k fork:0.0k A Terraform module for provisioning and installing Terraform Enterprise on AWS EC2 as described in HashiCorp Validated Designs
 - [hashicorp/terraform-aws-vault](https://github.com/hashicorp/terraform-aws-vault) topic: pushed_at:2023-01 star:0.7k fork:0.4k A Terraform Module for how to run Vault on AWS using Terraform and Packer
-- [hashicorp/terraform-aws-vault-ent-starter](https://github.com/hashicorp/terraform-aws-vault-ent-starter) topic: pushed_at:2022-07 star:0.0k fork:0.0k A Terraform Module for provisioning an Enterprise Vault cluster (using integrated storage) in AWS as described by HashiCorp reference architecture.
+- [hashicorp/terraform-aws-vault-ent-starter](https://github.com/hashicorp/terraform-aws-vault-ent-starter) topic: pushed_at:2026-11 star:0.0k fork:0.0k A Terraform Module for provisioning an Enterprise Vault cluster (using integrated storage) in AWS as described by HashiCorp reference architecture.
 - [hashicorp/terraform-aws-vault-enterprise-hvd](https://github.com/hashicorp/terraform-aws-vault-enterprise-hvd) topic: pushed_at:2026-10 star:0.0k fork:0.0k A Terraform module for provisioning and installing Vault Enterprise on AWS EC2 as described in HashiCorp Validated Designs
 - [hashicorp/terraform-aws-vault-starter](https://github.com/hashicorp/terraform-aws-vault-starter) topic: pushed_at:2022-09 star:0.1k fork:0.1k A Terraform Module for provisioning an OSS Vault cluster (using integrated storage) as described by HashiCorp reference architecture.
 - [hashicorp/terraform-aws-waypoint-ecs](https://github.com/hashicorp/terraform-aws-waypoint-ecs) topic: pushed_at:2024-11 star:0.0k fork:0.0k Terraform module which creates the AWS infrastructure that the Hashicorp Waypoint ECS platform plugin requires
@@ -606,8 +606,8 @@
 - [hashicorp/terraform-azure-consul-ent-starter](https://github.com/hashicorp/terraform-azure-consul-ent-starter) topic: pushed_at:2022-05 star:0.0k fork:0.0k A Terraform Module for provisioning an Enterprise Consul cluster in Azure as described by HashiCorp reference architecture.
 - [hashicorp/terraform-azure-infragraph-connector-permissions](https://github.com/hashicorp/terraform-azure-infragraph-connector-permissions) topic:doormat-managed pushed_at:2026-10 star:0.0k fork:0.0k 
 - [hashicorp/terraform-azure-labs](https://github.com/hashicorp/terraform-azure-labs) topic: pushed_at:2026-05 star:0.0k fork:0.0k Terraform Azure Labs
-- [hashicorp/terraform-azure-vault-ent-starter](https://github.com/hashicorp/terraform-azure-vault-ent-starter) topic: pushed_at:2022-07 star:0.0k fork:0.0k A Terraform Module for provisioning an Enterprise Vault cluster (using integrated storage) as described by HashiCorp reference architecture.
-- [hashicorp/terraform-azure-vault-starter](https://github.com/hashicorp/terraform-azure-vault-starter) topic: pushed_at:2022-07 star:0.0k fork:0.0k A Terraform Module for provisioning an OSS Vault cluster (using integrated storage) as described by HashiCorp reference architecture.
+- [hashicorp/terraform-azure-vault-ent-starter](https://github.com/hashicorp/terraform-azure-vault-ent-starter) topic: pushed_at:2026-11 star:0.0k fork:0.0k A Terraform Module for provisioning an Enterprise Vault cluster (using integrated storage) as described by HashiCorp reference architecture.
+- [hashicorp/terraform-azure-vault-starter](https://github.com/hashicorp/terraform-azure-vault-starter) topic: pushed_at:2026-11 star:0.0k fork:0.0k A Terraform Module for provisioning an OSS Vault cluster (using integrated storage) as described by HashiCorp reference architecture.
 - [hashicorp/terraform-azurerm-boundary-enterprise-controller-hvd](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-controller-hvd) topic: pushed_at:2026-10 star:0.0k fork:0.0k A Terraform module for provisioning and installing Boundary Enterprise Controller on Azure virtual machines as described in HashiCorp Validated Designs
 - [hashicorp/terraform-azurerm-boundary-enterprise-worker-hvd](https://github.com/hashicorp/terraform-azurerm-boundary-enterprise-worker-hvd) topic: pushed_at:2026-10 star:0.0k fork:0.0k A Terraform module for provisioning and installing Boundary Enterprise Worker on Azure virtual machines as described in HashiCorp Validated Designs
 - [hashicorp/terraform-azurerm-consul](https://github.com/hashicorp/terraform-azurerm-consul) topic: pushed_at:2026-05 star:0.0k fork:0.1k A Terraform Module for how to run Consul on AzureRM using Terraform and Packer
@@ -615,7 +615,7 @@
 - [hashicorp/terraform-azurerm-hcp-consul](https://github.com/hashicorp/terraform-azurerm-hcp-consul) topic:azure,consul,hcp,terraform pushed_at:2026-05 star:0.0k fork:0.0k Terraform module for HCP Consul on Azure
 - [hashicorp/terraform-azurerm-nomad](https://github.com/hashicorp/terraform-azurerm-nomad) topic: pushed_at:2026-05 star:0.0k fork:0.0k A Terraform Module for how to run Nomad on AzureRM using Terraform and Packer
 - [hashicorp/terraform-azurerm-nomad-enterprise-hvd](https://github.com/hashicorp/terraform-azurerm-nomad-enterprise-hvd) topic: pushed_at:2026-10 star:0.0k fork:0.0k A Terraform module for provisioning and installing Nomad Enterprise on Azure virtual machines as described in HashiCorp Validated Designs
-- [hashicorp/terraform-azurerm-terraform-enterprise](https://github.com/hashicorp/terraform-azurerm-terraform-enterprise) topic:azure,terraform-enterprise pushed_at:2025-11 star:0.1k fork:0.1k A Terraform module for deploying Terraform Enterprise on Azure.
+- [hashicorp/terraform-azurerm-terraform-enterprise](https://github.com/hashicorp/terraform-azurerm-terraform-enterprise) topic:azure,terraform-enterprise pushed_at:2026-11 star:0.1k fork:0.1k A Terraform module for deploying Terraform Enterprise on Azure.
 - [hashicorp/terraform-azurerm-terraform-enterprise-aks-hvd](https://github.com/hashicorp/terraform-azurerm-terraform-enterprise-aks-hvd) topic: pushed_at:2026-10 star:0.0k fork:0.0k A Terraform module for provisioning and installing Terraform Enterprise on Azure AKS as described in HashiCorp Validated Designs
 - [hashicorp/terraform-azurerm-terraform-enterprise-hvd](https://github.com/hashicorp/terraform-azurerm-terraform-enterprise-hvd) topic: pushed_at:2026-10 star:0.0k fork:0.0k A Terraform module for provisioning and installing Terraform Enterprise on Azure virtual machines as described in HashiCorp Validated Designs
 - [hashicorp/terraform-azurerm-vault](https://github.com/hashicorp/terraform-azurerm-vault) topic: pushed_at:2026-05 star:0.1k fork:0.1k A Terraform Module for how to run Vault on AzureRM using Terraform and Packer
@@ -625,7 +625,7 @@
 - [hashicorp/terraform-container-deploy-nomad](https://github.com/hashicorp/terraform-container-deploy-nomad) topic: pushed_at:2026-03 star:0.0k fork:0.0k Example repository showing how to build and deploy a container using Terraform for Nomad, Kubenettes and Docker Swarm
 - [hashicorp/terraform-demo-animal](https://github.com/hashicorp/terraform-demo-animal) topic: pushed_at:2026-05 star:0.0k fork:0.2k Demo code as part of the HashiCorp Terraform Enterprise 201 course. This code is used to demonstrate the public and private module registries. https://www.hashicorp.com/training
 - [hashicorp/terraform-demos](https://github.com/hashicorp/terraform-demos) topic: pushed_at:2026-03 star:0.0k fork:0.0k 
-- [hashicorp/terraform-dynamic-credentials-setup-examples](https://github.com/hashicorp/terraform-dynamic-credentials-setup-examples) topic: pushed_at:2026-09 star:0.1k fork:0.1k Example code for bootstrapping trust between Terraform Cloud and cloud providers in order to use TFC's Workload Identity
+- [hashicorp/terraform-dynamic-credentials-setup-examples](https://github.com/hashicorp/terraform-dynamic-credentials-setup-examples) topic: pushed_at:2026-11 star:0.1k fork:0.1k Example code for bootstrapping trust between Terraform Cloud and cloud providers in order to use TFC's Workload Identity
 - [hashicorp/terraform-elasticache-example](https://github.com/hashicorp/terraform-elasticache-example) topic:elasticache,redis,terraform pushed_at:2026-05 star:0.1k fork:0.1k Example Terraform config for creating an Elasticache cluster
 - [hashicorp/terraform-enterprise-modules](https://github.com/hashicorp/terraform-enterprise-modules) topic: pushed_at:2019-06 star:0.0k fork:0.0k DEPRECATED
 - [hashicorp/terraform-foundational-policies-library](https://github.com/hashicorp/terraform-foundational-policies-library) topic: pushed_at:2023-02 star:0.2k fork:0.2k Sentinel is a language and framework for policy built to be embedded in existing software to enable fine-grained, logic-based policy decisions. This repository contains a library of Sentinel policies, developed by HashiCorp, that can be consumed directly within the Terraform Cloud platform.
@@ -638,7 +638,7 @@
 - [hashicorp/terraform-google-consul-enterprise-hvd](https://github.com/hashicorp/terraform-google-consul-enterprise-hvd) topic: pushed_at:2026-09 star:0.0k fork:0.0k A Terraform module for provisioning and installing Consul Enterprise on Google Compute Engine as described in HashiCorp Validated Designs
 - [hashicorp/terraform-google-nomad](https://github.com/hashicorp/terraform-google-nomad) topic: pushed_at:2023-01 star:0.1k fork:0.0k A Terraform Module for how to run Nomad on Google Cloud using Terraform and Packer
 - [hashicorp/terraform-google-nomad-enterprise-hvd](https://github.com/hashicorp/terraform-google-nomad-enterprise-hvd) topic: pushed_at:2026-09 star:0.0k fork:0.0k A Terraform module for provisioning and installing Nomad Enterprise on Google Compute Engine as described in HashiCorp Validated Designs
-- [hashicorp/terraform-google-terraform-enterprise](https://github.com/hashicorp/terraform-google-terraform-enterprise) topic:gcp,terraform-enterprise pushed_at:2025-11 star:0.0k fork:0.0k A Terraform module for deploying Terraform Enterprise on GCP.
+- [hashicorp/terraform-google-terraform-enterprise](https://github.com/hashicorp/terraform-google-terraform-enterprise) topic:gcp,terraform-enterprise pushed_at:2026-11 star:0.0k fork:0.0k A Terraform module for deploying Terraform Enterprise on GCP.
 - [hashicorp/terraform-google-terraform-enterprise-gke-hvd](https://github.com/hashicorp/terraform-google-terraform-enterprise-gke-hvd) topic: pushed_at:2026-07 star:0.0k fork:0.0k A Terraform module for provisioning and installing Terraform Enterprise on Google GKE as described in HashiCorp Validated Designs
 - [hashicorp/terraform-google-terraform-enterprise-hvd](https://github.com/hashicorp/terraform-google-terraform-enterprise-hvd) topic: pushed_at:2026-06 star:0.0k fork:0.0k A Terraform module for provisioning and installing Terraform Enterprise on Google Compute Engine as described in HashiCorp Validated Designs
 - [hashicorp/terraform-google-vault](https://github.com/hashicorp/terraform-google-vault) topic: pushed_at:2023-01 star:0.1k fork:0.1k A Terraform Module for how to run Vault on Google Cloud using Terraform and Packer
@@ -684,7 +684,7 @@
 
 ## Handlebars
 
-- [hashicorp/consul-ui-toolkit](https://github.com/hashicorp/consul-ui-toolkit) topic: pushed_at:2025-06 star:0.0k fork:0.0k A collection of presentational components and utilities specifically meant to be shared across the different Consul applications.
+- [hashicorp/consul-ui-toolkit](https://github.com/hashicorp/consul-ui-toolkit) topic: pushed_at:2026-11 star:0.0k fork:0.0k A collection of presentational components and utilities specifically meant to be shared across the different Consul applications.
 
 ## Java
 
@@ -722,16 +722,16 @@
 - [hashicorp/nextjs-bundle-analysis](https://github.com/hashicorp/nextjs-bundle-analysis) topic: pushed_at:2026-05 star:0.7k fork:0.0k A github action that provides detailed bundle analysis on PRs for next.js apps
 - [hashicorp/pr-warning](https://github.com/hashicorp/pr-warning) topic: pushed_at:2026-01 star:0.0k fork:0.0k A GitHub action that creates a ** Warning ** comment on a PR
 - [hashicorp/prebuild-webpack-plugin](https://github.com/hashicorp/prebuild-webpack-plugin) topic: pushed_at:2023-03 star:0.0k fork:0.0k Process files before starting your webpack build
-- [hashicorp/react-components](https://github.com/hashicorp/react-components) topic: pushed_at:2025-12 star:0.1k fork:0.0k A set of HashiCorp branded react components currently maintained and used by the marketing dev team
+- [hashicorp/react-components](https://github.com/hashicorp/react-components) topic: pushed_at:2026-11 star:0.1k fork:0.0k A set of HashiCorp branded react components currently maintained and used by the marketing dev team
 - [hashicorp/rivet-graphql](https://github.com/hashicorp/rivet-graphql) topic: pushed_at:2026-05 star:0.1k fork:0.0k A small, light, relay-like library for data fetching
 - [hashicorp/se-demo-vault-enterprise-transit-tde_assets](https://github.com/hashicorp/se-demo-vault-enterprise-transit-tde_assets) topic: pushed_at:2026-05 star:0.0k fork:0.0k Vault Enterprise Transparent Data Encryption with the MS SQL TDE Extensible Key Management (EKM) Module
 - [hashicorp/setup-copywrite](https://github.com/hashicorp/setup-copywrite) topic: pushed_at:2026-11 star:0.0k fork:0.0k GitHub Action for downloading and installing the copywrite CLI
 - [hashicorp/setup-signore](https://github.com/hashicorp/setup-signore) topic:prodsec,security pushed_at:2026-11 star:0.0k fork:0.0k 
-- [hashicorp/setup-terraform](https://github.com/hashicorp/setup-terraform) topic: pushed_at:2026-10 star:1.6k fork:0.3k Sets up Terraform CLI in your GitHub Actions workflow.
+- [hashicorp/setup-terraform](https://github.com/hashicorp/setup-terraform) topic: pushed_at:2026-11 star:1.6k fork:0.3k Sets up Terraform CLI in your GitHub Actions workflow.
 - [hashicorp/structure](https://github.com/hashicorp/structure) topic: pushed_at:2023-08 star:0.0k fork:0.0k Structure (aka "PDS") [deprecated]
 - [hashicorp/structure-icons](https://github.com/hashicorp/structure-icons) topic: pushed_at:2024-02 star:0.0k fork:0.0k 
 - [hashicorp/terraform-quake-azure](https://github.com/hashicorp/terraform-quake-azure) topic: pushed_at:2026-05 star:0.0k fork:0.0k Example repo to run a Quake client and server on Azure and Azure Container Service with Terraform
-- [hashicorp/terraform-website](https://github.com/hashicorp/terraform-website) topic:terraform pushed_at:2023-07 star:0.2k fork:0.4k Build configuration and partial content for terraform.io
+- [hashicorp/terraform-website](https://github.com/hashicorp/terraform-website) topic:terraform pushed_at:2026-11 star:0.2k fork:0.4k Build configuration and partial content for terraform.io
 - [hashicorp/torii](https://github.com/hashicorp/torii) topic: pushed_at:2026-03 star:0.0k fork:0.0k A set of clean abstractions for authentication in Ember.js
 - [hashicorp/vault-action](https://github.com/hashicorp/vault-action) topic:github-actions,github-actions-javascript,multiple-secrets,secrets-engine,vault,vault-action pushed_at:2026-09 star:0.5k fork:0.2k A GitHub Action that simplifies using HashiCorp Vault™ secrets as build variables.
 
@@ -739,7 +739,7 @@
 
 - [hashicorp/remark-plugins](https://github.com/hashicorp/remark-plugins) topic: pushed_at:2025-08 star:0.0k fork:0.0k A collection of remark plugins used by HashiCorp to process markdown
 - [hashicorp/terraform-docs-agents](https://github.com/hashicorp/terraform-docs-agents) topic: pushed_at:2025-09 star:0.0k fork:0.0k Content for Terraform's agents documentation.
-- [hashicorp/web-unified-docs](https://github.com/hashicorp/web-unified-docs) topic: pushed_at:2026-11 star:0.1k fork:0.3k Hashicorp Unified Docs
+- [hashicorp/web-unified-docs](https://github.com/hashicorp/web-unified-docs) topic: pushed_at:2026-12 star:0.1k fork:0.3k Hashicorp Unified Docs
 
 ## Makefile
 
@@ -752,7 +752,7 @@
 
 - [hashicorp/.github](https://github.com/hashicorp/.github) topic: pushed_at:2026-05 star:0.0k fork:0.0k HashiCorp Default Community Health Files
 - [hashicorp/acctest-build-configuration](https://github.com/hashicorp/acctest-build-configuration) topic: pushed_at:2017-01 star:0.0k fork:0.0k 
-- [hashicorp/action-setup-bob](https://github.com/hashicorp/action-setup-bob) topic: pushed_at:2026-07 star:0.0k fork:0.0k GitHub action to setup bob CLI
+- [hashicorp/action-setup-bob](https://github.com/hashicorp/action-setup-bob) topic: pushed_at:2026-11 star:0.0k fork:0.0k GitHub action to setup bob CLI
 - [hashicorp/actions-create-release-branch](https://github.com/hashicorp/actions-create-release-branch) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [hashicorp/actions-persist-metadata](https://github.com/hashicorp/actions-persist-metadata) topic:crt pushed_at:2026-11 star:0.0k fork:0.0k Persists metadata used by Common Release Tooling
 - [hashicorp/actions-pr-guidelines](https://github.com/hashicorp/actions-pr-guidelines) topic: pushed_at:2024-11 star:0.0k fork:0.0k Action that holds the PR Guidelines Workflow
@@ -885,7 +885,7 @@
 - [hashicorp/terraform-use-case-library](https://github.com/hashicorp/terraform-use-case-library) topic: pushed_at:2023-01 star:0.0k fork:0.0k Library of Terraform Use Case Examples
 - [hashicorp/vagrant-docs-old](https://github.com/hashicorp/vagrant-docs-old) topic: pushed_at:2014-01 star:0.0k fork:0.0k This is a temporary repository with the old Vagrant documentation.
 - [hashicorp/vagrant-plugin-changelog](https://github.com/hashicorp/vagrant-plugin-changelog) topic: pushed_at:2025-12 star:0.0k fork:0.0k This is the CHANGELOG for `vagrant-share`, `vagrant-login` and `vagrant-vmware-*`.
-- [hashicorp/vault-examples](https://github.com/hashicorp/vault-examples) topic: pushed_at:2026-05 star:0.2k fork:0.0k A collection of example code snippets demonstrating the various ways to use the HashiCorp Vault client libraries.
+- [hashicorp/vault-examples](https://github.com/hashicorp/vault-examples) topic: pushed_at:2026-05 star:0.2k fork:0.1k A collection of example code snippets demonstrating the various ways to use the HashiCorp Vault client libraries.
 
 ## PHP
 
@@ -903,7 +903,7 @@
 - [hashicorp/go-github-actions](https://github.com/hashicorp/go-github-actions) topic: pushed_at:2026-05 star:0.0k fork:0.0k 
 - [hashicorp/nomad-openapi](https://github.com/hashicorp/nomad-openapi) topic: pushed_at:2023-09 star:0.1k fork:0.0k OpenAPI specification and related artifacts for HashiCorp Nomad
 - [hashicorp/python-tfe](https://github.com/hashicorp/python-tfe) topic:doormat-managed,python,sdk,terraform,terraform-cloud,terraform-enterprise pushed_at:2026-10 star:0.0k fork:0.0k HCP Terraform/Enterprise API Client/SDK in Python
-- [hashicorp/terraform-ansible-collection](https://github.com/hashicorp/terraform-ansible-collection) topic:terraform pushed_at:2026-09 star:0.0k fork:0.0k Ansible collection for Terraform Enterprise/Cloud
+- [hashicorp/terraform-ansible-collection](https://github.com/hashicorp/terraform-ansible-collection) topic:terraform pushed_at:2026-11 star:0.0k fork:0.0k Ansible collection for Terraform Enterprise/Cloud
 - [hashicorp/terraform-policy-agent](https://github.com/hashicorp/terraform-policy-agent) topic:doormat-managed pushed_at:2026-11 star:0.0k fork:0.0k  Agentic pipeline that converts Sentinel/OPA policies to Terraform Policy (tfpolicy) format, with automated test generation and validation.
 - [hashicorp/vault-workflows-common](https://github.com/hashicorp/vault-workflows-common) topic: pushed_at:2026-07 star:0.0k fork:0.0k Reusable workflows for use by Vault OSS repos
 
@@ -927,7 +927,7 @@
 - [hashicorp/se-terraform-vault-workshop](https://github.com/hashicorp/se-terraform-vault-workshop) topic: pushed_at:2026-05 star:0.0k fork:0.0k Training slides, Terraform code, and instructions for trainers
 - [hashicorp/seal](https://github.com/hashicorp/seal) topic: pushed_at:2023-04 star:0.0k fork:0.0k This is a Slack bot that publishes a team's pull requests to their Slack Channel, once provided the organisation name, the team members' github names, and a list of repos to follow. It is my first 20% project at GDS.
 - [hashicorp/slack-notifier](https://github.com/hashicorp/slack-notifier) topic: pushed_at:2026-03 star:0.0k fork:0.0k A simple wrapper for posting to slack channels
-- [hashicorp/vagrant](https://github.com/hashicorp/vagrant) topic:automation,ruby,vagrant,virtualization pushed_at:2026-11 star:27.2k fork:4.5k Vagrant is a tool for building and distributing development environments.
+- [hashicorp/vagrant](https://github.com/hashicorp/vagrant) topic:automation,ruby,vagrant,virtualization pushed_at:2026-11 star:27.2k fork:4.4k Vagrant is a tool for building and distributing development environments.
 - [hashicorp/vagrant-guest-plugin-skeleton-ruby](https://github.com/hashicorp/vagrant-guest-plugin-skeleton-ruby) topic: pushed_at:2026-05 star:0.0k fork:0.0k Template for building a Vagrant guest plugin in Ruby
 - [hashicorp/vagrant-share](https://github.com/hashicorp/vagrant-share) topic: pushed_at:2026-05 star:0.0k fork:0.0k Vagrant Share allows you to share your Vagrant environment with anyone in the world
 - [hashicorp/vagrant-spec](https://github.com/hashicorp/vagrant-spec) topic: pushed_at:2026-07 star:0.1k fork:0.0k Tool and library for testing Vagrant plugins.
@@ -966,12 +966,12 @@
 - [hashicorp/field-demo-consul-nia](https://github.com/hashicorp/field-demo-consul-nia) topic: pushed_at:2026-05 star:0.0k fork:0.0k 
 - [hashicorp/field-demo-consul-nma](https://github.com/hashicorp/field-demo-consul-nma) topic: pushed_at:2020-10 star:0.0k fork:0.0k 
 - [hashicorp/field-demo-terraform-build-your-own-provider](https://github.com/hashicorp/field-demo-terraform-build-your-own-provider) topic: pushed_at:2026-05 star:0.0k fork:0.0k 
-- [hashicorp/field-demo-vault-secrets-mgmt](https://github.com/hashicorp/field-demo-vault-secrets-mgmt) topic: pushed_at:2025-06 star:0.0k fork:0.0k 
+- [hashicorp/field-demo-vault-secrets-mgmt](https://github.com/hashicorp/field-demo-vault-secrets-mgmt) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [hashicorp/field-povs-consul](https://github.com/hashicorp/field-povs-consul) topic: pushed_at:2026-05 star:0.0k fork:0.0k 
-- [hashicorp/field-workshops-consul](https://github.com/hashicorp/field-workshops-consul) topic: pushed_at:2025-06 star:0.1k fork:0.1k Slide decks and Instruqt code for Consul Workshops
-- [hashicorp/field-workshops-nomad](https://github.com/hashicorp/field-workshops-nomad) topic: pushed_at:2025-06 star:0.1k fork:0.0k Slides, Instructor Guides and Instruqt Tracks for Nomad Field Workshops
-- [hashicorp/field-workshops-terraform](https://github.com/hashicorp/field-workshops-terraform) topic: pushed_at:2025-06 star:0.1k fork:0.1k Slide decks and Instruqt code for Terraform Workshops
-- [hashicorp/field-workshops-vault](https://github.com/hashicorp/field-workshops-vault) topic: pushed_at:2025-06 star:0.1k fork:0.0k Slide decks and Instruqt code for Vault Workshops
+- [hashicorp/field-workshops-consul](https://github.com/hashicorp/field-workshops-consul) topic: pushed_at:2026-11 star:0.1k fork:0.1k Slide decks and Instruqt code for Consul Workshops
+- [hashicorp/field-workshops-nomad](https://github.com/hashicorp/field-workshops-nomad) topic: pushed_at:2026-11 star:0.1k fork:0.0k Slides, Instructor Guides and Instruqt Tracks for Nomad Field Workshops
+- [hashicorp/field-workshops-terraform](https://github.com/hashicorp/field-workshops-terraform) topic: pushed_at:2026-11 star:0.1k fork:0.1k Slide decks and Instruqt code for Terraform Workshops
+- [hashicorp/field-workshops-vault](https://github.com/hashicorp/field-workshops-vault) topic: pushed_at:2026-11 star:0.1k fork:0.0k Slide decks and Instruqt code for Vault Workshops
 - [hashicorp/fse-instruqt-pbst-tfc-aws-01182022](https://github.com/hashicorp/fse-instruqt-pbst-tfc-aws-01182022) topic: pushed_at:2026-05 star:0.0k fork:0.0k Instruqt track for the Public Sector Marketing Terraform Cloud on AWS Workshop on Jan 18, 2022
 - [hashicorp/fse-workshop-tf-intro-aws](https://github.com/hashicorp/fse-workshop-tf-intro-aws) topic: pushed_at:2026-05 star:0.0k fork:0.0k 
 - [hashicorp/guides-configuration](https://github.com/hashicorp/guides-configuration) topic: pushed_at:2026-05 star:0.1k fork:0.0k Packer templates used for modules in hashicorp-modules
@@ -1014,10 +1014,10 @@
 - [hashicorp/action-setup-waypoint](https://github.com/hashicorp/action-setup-waypoint) topic: pushed_at:2022-07 star:0.0k fork:0.0k A GitHub action for setting up Waypoint
 - [hashicorp/action-waypoint](https://github.com/hashicorp/action-waypoint) topic: pushed_at:2021-05 star:0.0k fork:0.0k A GitHub action for deploying and annotating PRs and commits with Waypoint
 - [hashicorp/azure-pipelines-extension-terraform](https://github.com/hashicorp/azure-pipelines-extension-terraform) topic: pushed_at:2023-07 star:0.1k fork:0.0k Azure DevOps Pipeline Extension for Terraform
-- [hashicorp/cdktf-aws-cdk](https://github.com/hashicorp/cdktf-aws-cdk) topic:aws-cdk,cdk,cdktf,constructs,terraform,terraform-cdk pushed_at:2025-12 star:0.1k fork:0.0k Use AWS CDK constructs in CDKTF projects
+- [hashicorp/cdktf-aws-cdk](https://github.com/hashicorp/cdktf-aws-cdk) topic:aws-cdk,cdk,cdktf,constructs,terraform,terraform-cdk pushed_at:2026-11 star:0.1k fork:0.0k Use AWS CDK constructs in CDKTF projects
 - [hashicorp/cdktf-provider-yandex](https://github.com/hashicorp/cdktf-provider-yandex) topic:cdk,cdktf,pre-built-provider,provider,terraform,terraform-cdk,yandex pushed_at:2022-08 star:0.0k fork:0.0k Prebuilt Terraform CDK (cdktf) provider for yandex.
-- [hashicorp/design-system](https://github.com/hashicorp/design-system) topic:components,design-system,design-systems,design-tokens,emberjs,hashicorp,helios,icons pushed_at:2026-11 star:0.5k fork:0.1k Helios Design System
-- [hashicorp/dev-portal](https://github.com/hashicorp/dev-portal) topic: pushed_at:2026-11 star:0.1k fork:0.0k the home of developer.hashicorp.com
+- [hashicorp/design-system](https://github.com/hashicorp/design-system) topic:components,design-system,design-systems,design-tokens,emberjs,hashicorp,helios,icons pushed_at:2026-12 star:0.5k fork:0.1k Helios Design System
+- [hashicorp/dev-portal](https://github.com/hashicorp/dev-portal) topic: pushed_at:2026-12 star:0.1k fork:0.0k the home of developer.hashicorp.com
 - [hashicorp/flight](https://github.com/hashicorp/flight) topic:design-system,flight,icons,svg pushed_at:2022-03 star:0.0k fork:0.0k Archived. The flight repo now lives in the design-system monorepo
 - [hashicorp/gh-action-check-broken-links](https://github.com/hashicorp/gh-action-check-broken-links) topic: pushed_at:2023-09 star:0.1k fork:0.0k A GitHub Action that checks for the presence of broken links
 - [hashicorp/github-actions-core](https://github.com/hashicorp/github-actions-core) topic:github-actions pushed_at:2026-11 star:0.0k fork:0.0k Core functions for use with @hashicorp GitHub Actions.
@@ -1029,12 +1029,12 @@
 - [hashicorp/lineal](https://github.com/hashicorp/lineal) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
 - [hashicorp/lookerbot](https://github.com/hashicorp/lookerbot) topic: pushed_at:2026-03 star:0.0k fork:0.0k Lookerbot lets you access all your Looker data from Slack! Super fun!
 - [hashicorp/netlify-to-nextjs-redirect-exporter](https://github.com/hashicorp/netlify-to-nextjs-redirect-exporter) topic: pushed_at:2026-05 star:0.0k fork:0.0k Convert Netlify redirects into Next.js-compatible redirects
-- [hashicorp/next-mdx-remote](https://github.com/hashicorp/next-mdx-remote) topic: pushed_at:2026-03 star:3.1k fork:0.1k Load MDX content from anywhere
+- [hashicorp/next-mdx-remote](https://github.com/hashicorp/next-mdx-remote) topic: pushed_at:2026-11 star:3.1k fork:0.1k Load MDX content from anywhere
 - [hashicorp/setup-boundary](https://github.com/hashicorp/setup-boundary) topic:github-actions,hashicorp pushed_at:2026-03 star:0.0k fork:0.0k Run HashiCorp Boundary as part of your GitHub Actions Workflow
 - [hashicorp/setup-sentinel](https://github.com/hashicorp/setup-sentinel) topic: pushed_at:2026-11 star:0.0k fork:0.0k Run HashiCorp Sentinel as part of your GitHub Actions Workflow
-- [hashicorp/swingset](https://github.com/hashicorp/swingset) topic: pushed_at:2026-01 star:0.1k fork:0.0k drop-in component library for next.js
-- [hashicorp/terraform-cdk](https://github.com/hashicorp/terraform-cdk) topic:cdk,cdktf,hack,infrastructure-as-code,terraform pushed_at:2025-12 star:5.1k fork:0.5k Define infrastructure resources using programming constructs and provision them using HashiCorp Terraform
-- [hashicorp/terraform-cdk-action](https://github.com/hashicorp/terraform-cdk-action) topic:cdk,cdktf,github-actions,terraform pushed_at:2025-12 star:0.0k fork:0.0k The Terraform CDK GitHub Action allows you to run CDKTF as part of your CI/CD workflow
+- [hashicorp/swingset](https://github.com/hashicorp/swingset) topic: pushed_at:2026-11 star:0.1k fork:0.0k drop-in component library for next.js
+- [hashicorp/terraform-cdk](https://github.com/hashicorp/terraform-cdk) topic:cdk,cdktf,hack,infrastructure-as-code,terraform pushed_at:2026-11 star:5.1k fork:0.5k Define infrastructure resources using programming constructs and provision them using HashiCorp Terraform
+- [hashicorp/terraform-cdk-action](https://github.com/hashicorp/terraform-cdk-action) topic:cdk,cdktf,github-actions,terraform pushed_at:2026-11 star:0.0k fork:0.0k The Terraform CDK GitHub Action allows you to run CDKTF as part of your CI/CD workflow
 - [hashicorp/vault-client-typescript](https://github.com/hashicorp/vault-client-typescript) topic:doormat-managed pushed_at:2026-11 star:0.0k fork:0.0k 
 - [hashicorp/vscode-hcl](https://github.com/hashicorp/vscode-hcl) topic:hcl2,vscode,vscode-extension pushed_at:2026-01 star:0.1k fork:0.0k HCL (HashiCorp Configuration Language) Extension for Visual Studio Code
 - [hashicorp/vscode-sentinel](https://github.com/hashicorp/vscode-sentinel) topic: pushed_at:2026-04 star:0.0k fork:0.0k VS Code language support for HashiCorp Sentinel

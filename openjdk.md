@@ -29,7 +29,7 @@
 - [openjdk/jfx22u](https://github.com/openjdk/jfx22u) topic: pushed_at:2024-07 star:0.0k fork:0.0k JavaFX 22.x : last released 2024-07-16
 - [openjdk/jfx23u](https://github.com/openjdk/jfx23u) topic: pushed_at:2025-01 star:0.0k fork:0.0k JavaFX 23.x : last released 2025-01-21
 - [openjdk/jfx24u](https://github.com/openjdk/jfx24u) topic: pushed_at:2025-07 star:0.0k fork:0.0k JavaFX 24.x : last released 2025-07-15
-- [openjdk/jfx25u](https://github.com/openjdk/jfx25u) topic: pushed_at:2026-10 star:0.0k fork:0.0k JavaFX 25 updates development
+- [openjdk/jfx25u](https://github.com/openjdk/jfx25u) topic: pushed_at:2026-11 star:0.0k fork:0.0k JavaFX 25 updates development
 - [openjdk/jfx26u](https://github.com/openjdk/jfx26u) topic: pushed_at:2026-07 star:0.0k fork:0.0k JavaFX 26.x : last released 2026-07-21
 - [openjdk/jfx27u](https://github.com/openjdk/jfx27u) topic: pushed_at:2026-11 star:0.0k fork:0.0k JavaFX 27 updates development
 
@@ -39,7 +39,7 @@
 
 ## HTML
 
-- [openjdk/amber-docs](https://github.com/openjdk/amber-docs) topic: pushed_at:2026-08 star:0.1k fork:0.0k https://openjdk.org/projects/amber
+- [openjdk/amber-docs](https://github.com/openjdk/amber-docs) topic: pushed_at:2026-11 star:0.1k fork:0.0k https://openjdk.org/projects/amber
 - [openjdk/cr](https://github.com/openjdk/cr) topic: pushed_at:2021-05 star:0.0k fork:0.0k https://openjdk.org/projects/skara
 
 ## Java
@@ -50,7 +50,7 @@
 - [openjdk/apidiff](https://github.com/openjdk/apidiff) topic: pushed_at:2026-06 star:0.0k fork:0.0k https://openjdk.org/projects/code-tools/apidiff
 - [openjdk/asmtools](https://github.com/openjdk/asmtools) topic: pushed_at:2026-01 star:0.1k fork:0.0k https://wiki.openjdk.org/display/CodeTools/asmtools
 - [openjdk/babylon](https://github.com/openjdk/babylon) topic: pushed_at:2026-11 star:0.2k fork:0.0k https://openjdk.org/projects/babylon
-- [openjdk/brisbane](https://github.com/openjdk/brisbane) topic: pushed_at:2026-11 star:0.0k fork:0.0k https://openjdk.org/projects/brisbane
+- [openjdk/brisbane](https://github.com/openjdk/brisbane) topic: pushed_at:2026-12 star:0.0k fork:0.0k https://openjdk.org/projects/brisbane
 - [openjdk/bsd-port](https://github.com/openjdk/bsd-port) topic: pushed_at:2026-11 star:0.0k fork:0.0k https://openjdk.org/projects/bsd-port
 - [openjdk/client](https://github.com/openjdk/client) topic: pushed_at:2020-10 star:0.0k fork:0.0k JDK 16 era Client Libraries development
 - [openjdk/crac](https://github.com/openjdk/crac) topic: pushed_at:2026-11 star:0.2k fork:0.0k https://openjdk.org/projects/crac
@@ -61,7 +61,7 @@
 - [openjdk/galahad](https://github.com/openjdk/galahad) topic: pushed_at:2025-12 star:0.0k fork:0.0k https://openjdk.org/projects/galahad
 - [openjdk/jcov](https://github.com/openjdk/jcov) topic: pushed_at:2026-08 star:0.0k fork:0.0k https://wiki.openjdk.org/display/CodeTools/jcov
 - [openjdk/jcstress](https://github.com/openjdk/jcstress) topic: pushed_at:2025-06 star:0.5k fork:0.1k https://openjdk.org/projects/code-tools/jcstress
-- [openjdk/jdk](https://github.com/openjdk/jdk) topic:java,jvm,openjdk pushed_at:2026-11 star:23.5k fork:6.6k JDK main-line development https://openjdk.org/projects/jdk
+- [openjdk/jdk](https://github.com/openjdk/jdk) topic:java,jvm,openjdk pushed_at:2026-12 star:23.6k fork:6.6k JDK main-line development https://openjdk.org/projects/jdk
 - [openjdk/jdk-sandbox](https://github.com/openjdk/jdk-sandbox) topic: pushed_at:2026-11 star:0.1k fork:0.1k JDK Committers Sandbox
 - [openjdk/jdk10](https://github.com/openjdk/jdk10) topic: pushed_at:2020-08 star:0.0k fork:0.0k https://openjdk.org/projects/jdk/10 released 2018-03-20
 - [openjdk/jdk11u](https://github.com/openjdk/jdk11u) topic: pushed_at:2026-11 star:0.2k fork:0.2k https://openjdk.org/projects/jdk-updates
@@ -133,7 +133,7 @@
 - [openjdk/nashorn](https://github.com/openjdk/nashorn) topic: pushed_at:2025-08 star:0.5k fork:0.1k https://openjdk.org/projects/nashorn
 - [openjdk/panama-foreign](https://github.com/openjdk/panama-foreign) topic: pushed_at:2026-11 star:0.3k fork:0.1k https://openjdk.org/projects/panama
 - [openjdk/panama-vector](https://github.com/openjdk/panama-vector) topic: pushed_at:2026-11 star:0.1k fork:0.0k https://openjdk.org/projects/panama
-- [openjdk/playground](https://github.com/openjdk/playground) topic: pushed_at:2026-07 star:0.0k fork:0.0k Repository for experimenting. May be synced and/or reset at any time without notice.
+- [openjdk/playground](https://github.com/openjdk/playground) topic: pushed_at:2026-11 star:0.0k fork:0.0k Repository for experimenting. May be synced and/or reset at any time without notice.
 - [openjdk/portola](https://github.com/openjdk/portola) topic: pushed_at:2022-03 star:0.0k fork:0.0k https://openjdk.org/projects/portola
 - [openjdk/riscv-port](https://github.com/openjdk/riscv-port) topic: pushed_at:2026-11 star:0.1k fork:0.0k https://openjdk.org/projects/riscv-port
 - [openjdk/riscv-port-jdk11u](https://github.com/openjdk/riscv-port-jdk11u) topic: pushed_at:2026-11 star:0.0k fork:0.0k https://openjdk.org/projects/riscv-port
@@ -168,7 +168,7 @@
 - [openjdk/jdk11](https://github.com/openjdk/jdk11) topic: pushed_at:2020-08 star:0.0k fork:0.0k https://openjdk.org/projects/jdk/11 released 2018-09-25
 - [openjdk/jdk12](https://github.com/openjdk/jdk12) topic: pushed_at:2020-08 star:0.0k fork:0.0k https://openjdk.org/projects/jdk/12 released 2019-03-19
 - [openjdk/jmc-graphics](https://github.com/openjdk/jmc-graphics) topic: pushed_at:2026-07 star:0.0k fork:0.0k https://openjdk.org/projects/jmc
-- [openjdk/webrevs](https://github.com/openjdk/webrevs) topic: pushed_at:2026-11 star:0.0k fork:0.0k Automatically generated JSON files for webrevs
+- [openjdk/webrevs](https://github.com/openjdk/webrevs) topic: pushed_at:2026-12 star:0.0k fork:0.0k Automatically generated JSON files for webrevs
 
 ## Python
 

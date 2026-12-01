@@ -15,7 +15,7 @@
 
 ## Others
 
-- [eclipse/.github](https://github.com/eclipse/.github) topic: pushed_at:2026-05 star:0.0k fork:0.0k Community Health files
+- [eclipse/.github](https://github.com/eclipse/.github) topic: pushed_at:2026-11 star:0.0k fork:0.0k Community Health files
 
 
 ## License

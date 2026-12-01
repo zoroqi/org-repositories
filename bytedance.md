@@ -54,7 +54,7 @@
 - [bytedance/netatop-bpf](https://github.com/bytedance/netatop-bpf) topic: pushed_at:2024-05 star:0.0k fork:0.0k 
 - [bytedance/openssl-lkcf-engine](https://github.com/bytedance/openssl-lkcf-engine) topic: pushed_at:2022-11 star:0.0k fork:0.0k LKCF(Linux Kernel Cryptographic Framework) based openssl engine.
 - [bytedance/ovs-dpdk](https://github.com/bytedance/ovs-dpdk) topic: pushed_at:2025-02 star:0.1k fork:0.0k This is a fork of Open vSwitch, we focus DPDK based Open vSwitch
-- [bytedance/phoenix-kernel](https://github.com/bytedance/phoenix-kernel) topic: pushed_at:2022-09 star:0.0k fork:0.0k 遵循GPL-2.0规则，将phoenix kernel部分开源
+- [bytedance/phoenix-kernel](https://github.com/bytedance/phoenix-kernel) topic: pushed_at:2026-11 star:0.0k fork:0.0k 遵循GPL-2.0规则，将phoenix kernel部分开源
 - [bytedance/redis](https://github.com/bytedance/redis) topic: pushed_at:2020-10 star:0.0k fork:0.0k Redis is an in-memory database that persists on disk. The data model is key-value, but many different kind of values are supported: Strings, Lists, Sets, Sorted Sets, Hashes, Streams, HyperLogLogs, Bitmaps.
 - [bytedance/tailor](https://github.com/bytedance/tailor) topic: pushed_at:2024-01 star:0.8k fork:0.1k 
 - [bytedance/toa](https://github.com/bytedance/toa) topic: pushed_at:2023-03 star:0.0k fork:0.0k 
@@ -70,7 +70,7 @@
 
 ## C++
 
-- [bytedance/ABQ-LLM](https://github.com/bytedance/ABQ-LLM) topic:cuda,llm-inference,mlsys,quantized-networks,research pushed_at:2024-09 star:0.2k fork:0.0k An acceleration library that supports arbitrary bit-width combinatorial quantization operations
+- [bytedance/ABQ-LLM](https://github.com/bytedance/ABQ-LLM) topic:cuda,llm-inference,mlsys,quantized-networks,research pushed_at:2024-09 star:0.3k fork:0.0k An acceleration library that supports arbitrary bit-width combinatorial quantization operations
 - [bytedance/android_tsan_sample](https://github.com/bytedance/android_tsan_sample) topic: pushed_at:2026-07 star:0.0k fork:0.0k 
 - [bytedance/bolt](https://github.com/bytedance/bolt) topic: pushed_at:2026-11 star:0.2k fork:0.1k 
 - [bytedance/btrace](https://github.com/bytedance/btrace) topic: pushed_at:2026-06 star:2.6k fork:0.3k 🔥🔥 btrace (AKA RheaTrace) is a high-performance Android & iOS tracing tool built on Perfetto. It not only times your methods but also reveals why they’re slow.
@@ -126,7 +126,7 @@
 - [bytedance/douyincloud-configcenter-sdk-go](https://github.com/bytedance/douyincloud-configcenter-sdk-go) topic: pushed_at:2025-01 star:0.0k fork:0.0k A go sdk for douyin cloud config center.
 - [bytedance/douyincloud-gin-demo](https://github.com/bytedance/douyincloud-gin-demo) topic: pushed_at:2024-06 star:0.0k fork:0.0k 
 - [bytedance/Elkeid](https://github.com/bytedance/Elkeid) topic:cwpp,edr,hids,linux-security,rasp,security pushed_at:2026-11 star:2.7k fork:0.5k Elkeid is an open source solution that can meet the security requirements of various workloads such as hosts, containers and K8s, and serverless. It is derived from ByteDance's internal best practices.
-- [bytedance/gg](https://github.com/bytedance/gg) topic:generics,go,golang pushed_at:2026-10 star:0.4k fork:0.0k 🔥gg is a basic library of generics for Go language developed by ByteDance. It is based on the Go 1.18+ generic features and provides efficient, type-safe and rich generic data structures and tool functions.
+- [bytedance/gg](https://github.com/bytedance/gg) topic:generics,go,golang pushed_at:2026-11 star:0.4k fork:0.0k 🔥gg is a basic library of generics for Go language developed by ByteDance. It is based on the Go 1.18+ generic features and provides efficient, type-safe and rich generic data structures and tool functions.
 - [bytedance/go-dyclog](https://github.com/bytedance/go-dyclog) topic: pushed_at:2022-08 star:0.0k fork:0.0k The go-dyclog SDK provides simple log APIs for douyincloud developer
 - [bytedance/go-querystring-parser](https://github.com/bytedance/go-querystring-parser) topic: pushed_at:2023-03 star:0.0k fork:0.0k A golang querystring parser
 - [bytedance/go-tagexpr](https://github.com/bytedance/go-tagexpr) topic:binding,dsl,expression,go,struct-tag,validator pushed_at:2024-03 star:1.7k fork:0.1k An interesting go struct tag expression syntax for field validation, etc.
@@ -178,7 +178,7 @@
 - [bytedance/pangle-sdk-demo](https://github.com/bytedance/pangle-sdk-demo) topic: pushed_at:2023-06 star:0.0k fork:0.0k pangle-sdk-demo and doc 
 - [bytedance/primus](https://github.com/bytedance/primus) topic: pushed_at:2023-06 star:0.2k fork:0.0k 
 - [bytedance/SAEP-demo](https://github.com/bytedance/SAEP-demo) topic: pushed_at:2026-09 star:0.0k fork:0.0k SAEP protocol demo (豆包手机助手)
-- [bytedance/scene](https://github.com/bytedance/scene) topic:activity,android,android-architecture,android-library,fragments,navigation,single-activity,single-activity-framework,single-activity-pattern pushed_at:2026-05 star:2.5k fork:0.2k Android Single Activity Framework compatible with Fragment.
+- [bytedance/scene](https://github.com/bytedance/scene) topic:activity,android,android-architecture,android-library,fragments,navigation,single-activity,single-activity-framework,single-activity-pattern pushed_at:2026-05 star:2.6k fork:0.2k Android Single Activity Framework compatible with Fragment.
 - [bytedance/tiktok-business-android-sdk](https://github.com/bytedance/tiktok-business-android-sdk) topic: pushed_at:2024-04 star:0.0k fork:0.0k 
 
 ## JavaScript
@@ -195,7 +195,7 @@
 - [bytedance/TTSonic](https://github.com/bytedance/TTSonic) topic: pushed_at:2026-11 star:0.0k fork:0.0k Official Demo for TTSonic: A Unified Framework for Composable and Controllable Speech Generation 
 - [bytedance/vidi-website](https://github.com/bytedance/vidi-website) topic: pushed_at:2026-03 star:0.0k fork:0.0k 
 - [bytedance/web-bench](https://github.com/bytedance/web-bench) topic:benchmark pushed_at:2026-04 star:0.3k fork:0.0k Web-Bench is a benchmark designed to evaluate the performance of LLMs in actual Web development. 
-- [bytedance/xgplayer](https://github.com/bytedance/xgplayer) topic:dash,flv,flv-parser,fmp4,hls,hls-player,html5-video,html5-video-player,mp4,mp4box,player,video,video-player,videoplayer pushed_at:2026-11 star:9.3k fork:0.9k A HTML5 video player with a parser that saves traffic
+- [bytedance/xgplayer](https://github.com/bytedance/xgplayer) topic:dash,flv,flv-parser,fmp4,hls,hls-player,html5-video,html5-video-player,mp4,mp4box,player,video,video-player,videoplayer pushed_at:2026-11 star:9.3k fork:1.0k A HTML5 video player with a parser that saves traffic
 - [bytedance/xgplayer-react](https://github.com/bytedance/xgplayer-react) topic: pushed_at:2024-08 star:0.1k fork:0.0k React component for xgplayer, a HTML5 video player with a parser that saves traffic
 - [bytedance/xgplayer-vue](https://github.com/bytedance/xgplayer-vue) topic: pushed_at:2021-07 star:0.2k fork:0.1k Vue component for xgplayer, a HTML5 video player with a parser that saves traffic
 
@@ -314,7 +314,7 @@
 - [bytedance/DecomposedAttention](https://github.com/bytedance/DecomposedAttention) topic: pushed_at:2025-08 star:0.0k fork:0.0k The official repo for "D -Attn: Decomposed Attention for Large Vision-and-Language Model"
 - [bytedance/DeepHall](https://github.com/bytedance/DeepHall) topic:fractional-quantum-hall,neural-network,quantum-monte-carlo,research pushed_at:2025-09 star:0.0k fork:0.0k Simulating the fractional quantum Hall effect with neural network variational Monte Carlo
 - [bytedance/DeepSolid](https://github.com/bytedance/DeepSolid) topic: pushed_at:2024-12 star:0.1k fork:0.0k A library combining solid quantum Monte Carlo and neural network.
-- [bytedance/deer-flow](https://github.com/bytedance/deer-flow) topic:agent,agentic,agentic-framework,agentic-workflow,ai,ai-agents,deep-research,harness,langchain,langgraph,langmanus,llm,multi-agent,nodejs,podcast,python,superagent,typescript pushed_at:2026-11 star:85.4k fork:12.0k An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
+- [bytedance/deer-flow](https://github.com/bytedance/deer-flow) topic:agent,agentic,agentic-framework,agentic-workflow,ai,ai-agents,deep-research,harness,langchain,langgraph,langmanus,llm,multi-agent,nodejs,podcast,python,superagent,typescript pushed_at:2026-12 star:86.0k fork:12.2k An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.
 - [bytedance/DGRC](https://github.com/bytedance/DGRC) topic: pushed_at:2025-10 star:0.0k fork:0.0k 
 - [bytedance/DiffLM](https://github.com/bytedance/DiffLM) topic: pushed_at:2025-06 star:0.0k fork:0.0k Findings of ACL'25 DiffLM: Controllable Synthetic Data Generation via Diffusion Language Models
 - [bytedance/DiffusionEngine](https://github.com/bytedance/DiffusionEngine) topic:research pushed_at:2023-09 star:0.1k fork:0.0k 
@@ -375,12 +375,12 @@
 - [bytedance/LapNet](https://github.com/bytedance/LapNet) topic: pushed_at:2024-12 star:0.1k fork:0.0k Efficient and Accurate Neural-Network Ansatz for Quantum Monte Carlo
 - [bytedance/laqx](https://github.com/bytedance/laqx) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [bytedance/LargeBatchCTR](https://github.com/bytedance/LargeBatchCTR) topic:ctr,deep-learning,recommendation-system pushed_at:2023-02 star:0.2k fork:0.0k Large batch training of CTR models based on DeepCTR with CowClip.
-- [bytedance/LatentSync](https://github.com/bytedance/LatentSync) topic:diffusion-models,lipsync,research,video-gen,virtual-avatars pushed_at:2025-06 star:6.3k fork:1.0k Taming Stable Diffusion for Lip Sync!
+- [bytedance/LatentSync](https://github.com/bytedance/LatentSync) topic:diffusion-models,lipsync,research,video-gen,virtual-avatars pushed_at:2025-06 star:6.4k fork:1.0k Taming Stable Diffusion for Lip Sync!
 - [bytedance/LatentUnfold](https://github.com/bytedance/LatentUnfold) topic:data-free,diffusion-models,flux-dev,in-context-prompting,inference,inference-time-scaling,research,subject-driven-generation,training-free pushed_at:2025-09 star:0.1k fork:0.0k Implementation of paper: Flux Already Knows – Activating Subject-Driven Image Generation without Training
 - [bytedance/libdmet_with_QC](https://github.com/bytedance/libdmet_with_QC) topic: pushed_at:2023-04 star:0.0k fork:0.0k libDMET with quantum computing chemistry solvers of UCCSD
 - [bytedance/licenseMonitor](https://github.com/bytedance/licenseMonitor) topic: pushed_at:2025-08 star:0.0k fork:0.0k licenseMonitor is used to check instant EDA license information.
 - [bytedance/LPCD](https://github.com/bytedance/LPCD) topic: pushed_at:2026-08 star:0.0k fork:0.0k 
-- [bytedance/LVFace](https://github.com/bytedance/LVFace) topic:iccv,iccv2025 pushed_at:2025-08 star:0.1k fork:0.0k 🔥 [ICCV 2025 Highlight] Official open-source repo for LVFace: Progressive Cluster Optimization for Large Vision Models in Face Recognition
+- [bytedance/LVFace](https://github.com/bytedance/LVFace) topic:iccv,iccv2025 pushed_at:2025-08 star:0.2k fork:0.0k 🔥 [ICCV 2025 Highlight] Official open-source repo for LVFace: Progressive Cluster Optimization for Large Vision Models in Face Recognition
 - [bytedance/LVLM_Interpretation](https://github.com/bytedance/LVLM_Interpretation) topic:research pushed_at:2026-01 star:0.1k fork:0.0k The official repo for "Where do Large Vision-Language Models Look at when Answering Questions?"
 - [bytedance/lynx](https://github.com/bytedance/lynx) topic: pushed_at:2026-02 star:0.3k fork:0.0k Lynx: Towards High-Fidelity Personalized Video Generation
 - [bytedance/lynx-llm](https://github.com/bytedance/lynx-llm) topic:research pushed_at:2023-08 star:0.3k fork:0.0k paper: https://arxiv.org/abs/2307.02469 page: https://lynx-llm.github.io/
@@ -506,7 +506,7 @@
 - [bytedance/comfyui-lumi-batcher](https://github.com/bytedance/comfyui-lumi-batcher) topic: pushed_at:2026-10 star:0.7k fork:0.0k ComfyUI Lumi Batcher is a batch processing extension plugin designed for ComfyUI, aiming to improve workflow debugging efficiency. Traditional debugging methods require adjusting parameters one by one, while this tool significantly enhances work efficiency through batch processing capabilities.
 - [bytedance/douyincloud-nodejs-koa-demo](https://github.com/bytedance/douyincloud-nodejs-koa-demo) topic: pushed_at:2024-09 star:0.0k fork:0.1k 
 - [bytedance/fe-foundation](https://github.com/bytedance/fe-foundation) topic: pushed_at:2021-06 star:0.1k fork:0.0k UI Foundation for React Hooks and Vue Composition Api 
-- [bytedance/flow-builder](https://github.com/bytedance/flow-builder) topic:builder,flow,process,react pushed_at:2026-06 star:0.7k fork:0.1k A highly customizable streaming flow builder.
+- [bytedance/flow-builder](https://github.com/bytedance/flow-builder) topic:builder,flow,process,react pushed_at:2026-11 star:0.7k fork:0.1k A highly customizable streaming flow builder.
 - [bytedance/flowgram.ai](https://github.com/bytedance/flowgram.ai) topic:ai,automation,coze,data-flow,diagram,flow,flowchart,graph,integration-framework,javascript,no-code,node-based-ui,react,typescript,typescript-library,visualization,workflow,workflow-automation pushed_at:2026-11 star:8.6k fork:0.8k FlowGram is an extensible workflow development framework with built-in canvas, form, variable, and materials that helps developers build AI workflow platforms faster and simpler.
 - [bytedance/guide](https://github.com/bytedance/guide) topic:guide,highlight,onboarding,react,tour,typescript pushed_at:2023-09 star:0.7k fork:0.1k A new feature guide component by react 🧭
 - [bytedance/IconPark](https://github.com/bytedance/IconPark) topic:fill,icon,icon-components,icons,multiple-themes,stroke,svg,svg-icon,vue-component,vue-next,vue3 pushed_at:2023-02 star:9.0k fork:0.6k 🍎Transform an SVG icon into multiple themes, and generate React icons，Vue icons，svg icons
@@ -520,7 +520,7 @@
 - [bytedance/rspress-website-template](https://github.com/bytedance/rspress-website-template) topic:rspress,website-template pushed_at:2025-12 star:0.0k fork:0.0k The website template which is based on rspress.
 - [bytedance/syllepsis](https://github.com/bytedance/syllepsis) topic: pushed_at:2024-03 star:0.4k fork:0.0k Syllepsis is an out-of-the-box rich text editor.
 - [bytedance/TiktokBusinessPlugin](https://github.com/bytedance/TiktokBusinessPlugin) topic: pushed_at:2021-09 star:0.0k fork:0.0k 
-- [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) topic:agent,agent-tars,browser-use,computer-use,cowork,gui-agent,gui-operator,mcp,mcp-server,multimodal,tars,ui-tars,vision,vlm pushed_at:2026-10 star:39.6k fork:4.0k The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra
+- [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) topic:agent,agent-tars,browser-use,computer-use,cowork,gui-agent,gui-operator,mcp,mcp-server,multimodal,tars,ui-tars,vision,vlm pushed_at:2026-10 star:39.6k fork:4.1k The Open-Source Multimodal AI Agent Stack: Connecting Cutting-Edge AI Models and Agent Infra
 - [bytedance/vis-tree](https://github.com/bytedance/vis-tree) topic: pushed_at:2022-01 star:0.0k fork:0.0k Visualization of tree data
 - [bytedance/vscode-java](https://github.com/bytedance/vscode-java) topic: pushed_at:2024-12 star:0.0k fork:0.0k 
 

@@ -73,7 +73,7 @@
 - [apachecn/scipycon-2018-sklearn-tut-zh](https://github.com/apachecn/scipycon-2018-sklearn-tut-zh) topic:machine-learning,python,scikit-learn,scipy2018,tutorial pushed_at:2020-09 star:0.0k fork:0.0k :book: [译] SciPyCon 2018 Sklearn 教程
 - [apachecn/sicp-py-zh](https://github.com/apachecn/sicp-py-zh) topic:cs61a,lecture-notes,python,sicp,ucb pushed_at:2021-01 star:0.1k fork:0.0k :book: [译] UCB CS61a SICP Python 描述 中文版
 - [apachecn/sklearn-cookbook-zh](https://github.com/apachecn/sklearn-cookbook-zh) topic:book,machine-learning,python,scikit-learn,sklearn pushed_at:2019-09 star:0.1k fork:0.0k :book: [译] Scikit-learn 秘籍
-- [apachecn/sklearn-doc-zh](https://github.com/apachecn/sklearn-doc-zh) topic:documentation,machine-learning,python,scikit-learn pushed_at:2026-08 star:5.2k fork:1.5k :book: [译] scikit-learn（sklearn） 中文文档
+- [apachecn/sklearn-doc-zh](https://github.com/apachecn/sklearn-doc-zh) topic:documentation,machine-learning,python,scikit-learn pushed_at:2026-08 star:5.2k fork:1.4k :book: [译] scikit-learn（sklearn） 中文文档
 - [apachecn/SocialMediaMining-zh](https://github.com/apachecn/SocialMediaMining-zh) topic: pushed_at:2023-12 star:0.0k fork:0.0k 社交媒体挖掘_翻译版
 - [apachecn/stanford-cs224n-notes-zh](https://github.com/apachecn/stanford-cs224n-notes-zh) topic: pushed_at:2020-09 star:0.4k fork:0.1k :book: 斯坦福 CS224n 自然语言处理中文笔记
 - [apachecn/the-way-to-wealth-freedom-notes](https://github.com/apachecn/the-way-to-wealth-freedom-notes) topic:freedom,lixiaolai,wealth pushed_at:2020-12 star:0.2k fork:0.1k :book: 通往财富自由之路精细笔记
@@ -571,7 +571,7 @@
 - [apachecn/awesome-chatgpt-prompts-zh](https://github.com/apachecn/awesome-chatgpt-prompts-zh) topic: pushed_at:2023-03 star:0.0k fork:0.0k ChatGPT 中文调教指南。各种场景使用指南。学习怎么让它听你的话。
 - [apachecn/awesome-design-patterns](https://github.com/apachecn/awesome-design-patterns) topic: pushed_at:2022-12 star:0.0k fork:0.0k A curated list of software and architecture related design patterns.
 - [apachecn/awesome-drones](https://github.com/apachecn/awesome-drones) topic: pushed_at:2020-10 star:0.0k fork:0.0k A curated list of Awesome Drones resources
-- [apachecn/awesome-drones-zh](https://github.com/apachecn/awesome-drones-zh) topic:awesome,drones pushed_at:2023-10 star:0.6k fork:0.1k 无人机资源汇总
+- [apachecn/awesome-drones-zh](https://github.com/apachecn/awesome-drones-zh) topic:awesome,drones pushed_at:2023-10 star:0.7k fork:0.1k 无人机资源汇总
 - [apachecn/awesome-gb-dev-zh](https://github.com/apachecn/awesome-gb-dev-zh) topic: pushed_at:2022-12 star:0.0k fork:0.0k GB 开发资源列表
 - [apachecn/awesome-gba-dev-zh](https://github.com/apachecn/awesome-gba-dev-zh) topic: pushed_at:2022-12 star:0.0k fork:0.0k GBA 开发资源列表
 - [apachecn/awesome-ios](https://github.com/apachecn/awesome-ios) topic: pushed_at:2022-10 star:0.0k fork:0.0k A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects 
@@ -710,7 +710,7 @@
 - [apachecn/edax-reversi](https://github.com/apachecn/edax-reversi) topic: pushed_at:2021-01 star:0.0k fork:0.0k Edax reversi version 4.4 and above
 - [apachecn/EDFLOW](https://github.com/apachecn/EDFLOW) topic: pushed_at:2022-01 star:0.0k fork:0.0k Vivado HLS implementation of EDFLOW IP
 - [apachecn/edgetunnel](https://github.com/apachecn/edgetunnel) topic: pushed_at:2024-07 star:0.0k fork:0.0k Running V2ray inside edge/serverless runtime
-- [apachecn/edgetunnel21](https://github.com/apachecn/edgetunnel21) topic: pushed_at:2026-04 star:0.4k fork:0.1k edgetunnel2 VLESS/Trojan 多功能面板
+- [apachecn/edgetunnel21](https://github.com/apachecn/edgetunnel21) topic: pushed_at:2026-04 star:0.5k fork:0.1k edgetunnel2 VLESS/Trojan 多功能面板
 - [apachecn/eeg-gcnn](https://github.com/apachecn/eeg-gcnn) topic: pushed_at:2022-03 star:0.0k fork:0.0k Resources for the paper titled "EEG-GCNN: Augmenting Electroencephalogram-based Neurological Disease Diagnosis using a Domain-guided Graph Convolutional Neural Network". Accepted for publication (with an oral spotlight!) at ML4H Workshop, NeurIPS 2020.
 - [apachecn/effective-java-3rd-chinese](https://github.com/apachecn/effective-java-3rd-chinese) topic: pushed_at:2021-12 star:0.0k fork:0.0k 
 - [apachecn/embedded-notes](https://github.com/apachecn/embedded-notes) topic: pushed_at:2021-04 star:0.0k fork:0.0k 嵌入式linux软件开发、嵌入式linux驱动开发、c语言、单片机开发、IOT开发等面试要点记录
@@ -792,7 +792,7 @@
 - [apachecn/hooks](https://github.com/apachecn/hooks) topic: pushed_at:2023-03 star:0.0k fork:0.0k A high-quality & reliable React Hooks library.
 - [apachecn/HOW2J-tuts](https://github.com/apachecn/HOW2J-tuts) topic: pushed_at:2021-08 star:0.0k fork:0.0k 
 - [apachecn/huazhang-ai-book](https://github.com/apachecn/huazhang-ai-book) topic: pushed_at:2023-01 star:0.0k fork:0.0k :books: 华章智能科学技术丛书
-- [apachecn/huazhang-cs-books](https://github.com/apachecn/huazhang-cs-books) topic: pushed_at:2023-01 star:1.3k fork:0.5k :books: 华章计算机科学丛书高清扫描
+- [apachecn/huazhang-cs-books](https://github.com/apachecn/huazhang-cs-books) topic: pushed_at:2023-01 star:1.4k fork:0.5k :books: 华章计算机科学丛书高清扫描
 - [apachecn/huazhang-econ-mgt-book](https://github.com/apachecn/huazhang-econ-mgt-book) topic: pushed_at:2023-02 star:0.2k fork:0.1k :book: 华章经管丛书高清扫描
 - [apachecn/huazhang-math-book](https://github.com/apachecn/huazhang-math-book) topic: pushed_at:2023-01 star:0.6k fork:0.2k :books: 华章数学丛书高清扫描
 - [apachecn/huggingface-doc-zh](https://github.com/apachecn/huggingface-doc-zh) topic: pushed_at:2025-09 star:0.0k fork:0.0k Hugging Face - 文档库(中文版)
@@ -1204,7 +1204,7 @@
 
 ## Python
 
-- [apachecn/ailearning](https://github.com/apachecn/ailearning) topic:adaboost,apriori,deeplearning,dnn,fp-growth,kmeans,logistic,lstm,mahchine-leaning,naivebayes,nlp,pca,python,recommendedsystem,regression,rnn,scikit-learn,sklearn,svd,svm pushed_at:2024-11 star:42.6k fork:11.5k AiLearning：数据分析+机器学习实战+线性代数+PyTorch+NLTK+TF2
+- [apachecn/ailearning](https://github.com/apachecn/ailearning) topic:adaboost,apriori,deeplearning,dnn,fp-growth,kmeans,logistic,lstm,mahchine-leaning,naivebayes,nlp,pca,python,recommendedsystem,regression,rnn,scikit-learn,sklearn,svd,svm pushed_at:2024-11 star:42.7k fork:11.5k AiLearning：数据分析+机器学习实战+线性代数+PyTorch+NLTK+TF2
 - [apachecn/ailearning-v1](https://github.com/apachecn/ailearning-v1) topic: pushed_at:2023-03 star:0.0k fork:0.0k 
 - [apachecn/ArknightsScriptsPP](https://github.com/apachecn/ArknightsScriptsPP) topic: pushed_at:2023-01 star:0.0k fork:0.0k PP 的明日方舟辅助脚本
 - [apachecn/artifactory](https://github.com/apachecn/artifactory) topic: pushed_at:2023-03 star:0.0k fork:0.0k :books: ApacheCN 制品库
