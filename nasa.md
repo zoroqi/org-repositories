@@ -67,57 +67,57 @@
 - [nasa/-AGTF30-mex-solver-](https://github.com/nasa/-AGTF30-mex-solver-) topic: pushed_at:2026-03 star:0.0k fork:0.0k 
 - [nasa/aos-dr](https://github.com/nasa/aos-dr) topic:cfs,core-flight-system pushed_at:2020-07 star:0.0k fork:0.0k This cFS app is called Diagnostic Reasoner (DR), and as the name implies, it will diagnose a system of interest. That is, it will do fault detection and fault isolation. A more complete description of DR and how it works can be found in the DR User's Manual, in the doc dir.
 - [nasa/bplib](https://github.com/nasa/bplib) topic: pushed_at:2026-03 star:0.0k fork:0.0k 
-- [nasa/CF](https://github.com/nasa/CF) topic: pushed_at:2026-10 star:0.1k fork:0.1k The Core Flight System (cFS) CFDP application.
-- [nasa/cFE](https://github.com/nasa/cFE) topic: pushed_at:2026-10 star:0.5k fork:0.3k The Core Flight System (cFS) Core Flight Executive (cFE)
+- [nasa/CF](https://github.com/nasa/CF) topic: pushed_at:2026-11 star:0.1k fork:0.1k The Core Flight System (cFS) CFDP application.
+- [nasa/cFE](https://github.com/nasa/cFE) topic: pushed_at:2026-11 star:0.5k fork:0.3k The Core Flight System (cFS) Core Flight Executive (cFE)
 - [nasa/cFS](https://github.com/nasa/cFS) topic: pushed_at:2026-11 star:1.6k fork:0.4k The Core Flight System (cFS)
-- [nasa/cfs-commandline-tools](https://github.com/nasa/cfs-commandline-tools) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
+- [nasa/cfs-commandline-tools](https://github.com/nasa/cfs-commandline-tools) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/CFS_CI](https://github.com/nasa/CFS_CI) topic: pushed_at:2022-08 star:0.0k fork:0.0k 
 - [nasa/CFS_IO_LIB](https://github.com/nasa/CFS_IO_LIB) topic: pushed_at:2022-01 star:0.0k fork:0.0k 
 - [nasa/cfs_lib](https://github.com/nasa/cfs_lib) topic: pushed_at:2018-01 star:0.0k fork:0.0k 
 - [nasa/CFS_TO](https://github.com/nasa/CFS_TO) topic: pushed_at:2018-04 star:0.0k fork:0.0k 
-- [nasa/ci_lab](https://github.com/nasa/ci_lab) topic: pushed_at:2026-10 star:0.0k fork:0.1k The Core Flight System (cFS) Command Ingest Lab App (ci_lab)
+- [nasa/ci_lab](https://github.com/nasa/ci_lab) topic: pushed_at:2026-11 star:0.0k fork:0.1k The Core Flight System (cFS) Command Ingest Lab App (ci_lab)
 - [nasa/cratous](https://github.com/nasa/cratous) topic: pushed_at:2019-03 star:0.0k fork:0.0k CRoss-Application Translator for Operational Unmanned Systems (CRATOUS) is a software bridge that enables the communication between AFRL's UxAS and NASA's ICAROUS.
 - [nasa/CryptoLib](https://github.com/nasa/CryptoLib) topic:ccsds,cfs,communications,data-link,ground-station,sdls-ep,space-communications,space-data-link-security-protocol,space-network,spack-data-link pushed_at:2026-11 star:0.2k fork:0.1k Provide a software-only solution using the CCSDS Space Data Link Security Protocol - Extended Procedures (SDLS-EP) to secure communications between a spacecraft running the core Flight System (cFS) and a ground station.
 - [nasa/CS](https://github.com/nasa/CS) topic: pushed_at:2026-11 star:0.0k fork:0.0k The Core Flight System (cFS) Checksum (CS) application.
 - [nasa/DS](https://github.com/nasa/DS) topic: pushed_at:2026-11 star:0.1k fork:0.0k The Core Flight System (cFS) Data Storage (DS) application.
 - [nasa/ECI](https://github.com/nasa/ECI) topic: pushed_at:2022-09 star:0.0k fork:0.0k CFS application framework for integrating external C code into the CFS environment
-- [nasa/EdsLib](https://github.com/nasa/EdsLib) topic: pushed_at:2026-10 star:0.0k fork:0.0k CCSDS SOIS Electronic Data Sheet Tool and Library
+- [nasa/EdsLib](https://github.com/nasa/EdsLib) topic: pushed_at:2026-11 star:0.0k fork:0.0k CCSDS SOIS Electronic Data Sheet Tool and Library
 - [nasa/eefs](https://github.com/nasa/eefs) topic: pushed_at:2024-08 star:0.3k fork:0.1k EEPROM File System
-- [nasa/elf2cfetbl](https://github.com/nasa/elf2cfetbl) topic: pushed_at:2026-10 star:0.0k fork:0.0k The Core Flight System (cFS) ELF to CFE Table Tool (elf2cfetbl)
-- [nasa/FM](https://github.com/nasa/FM) topic: pushed_at:2026-10 star:0.0k fork:0.0k The Core Flight System (cFS) File Manager (FM) application.
+- [nasa/elf2cfetbl](https://github.com/nasa/elf2cfetbl) topic: pushed_at:2026-11 star:0.0k fork:0.0k The Core Flight System (cFS) ELF to CFE Table Tool (elf2cfetbl)
+- [nasa/FM](https://github.com/nasa/FM) topic: pushed_at:2026-11 star:0.0k fork:0.0k The Core Flight System (cFS) File Manager (FM) application.
 - [nasa/gen_msgids](https://github.com/nasa/gen_msgids) topic: pushed_at:2019-09 star:0.0k fork:0.0k The Core Flight System (cFS) Print Message IDs Tool (gen_msgids)
 - [nasa/gen_sch_tbl](https://github.com/nasa/gen_sch_tbl) topic: pushed_at:2019-07 star:0.0k fork:0.0k The Core Flight System (cFS) Generate Schedule Table Tool (gen_sch_tbl)
-- [nasa/HK](https://github.com/nasa/HK) topic: pushed_at:2026-10 star:0.0k fork:0.0k The Core Flight System (cFS) Housekeeping (HK) application.
+- [nasa/HK](https://github.com/nasa/HK) topic: pushed_at:2026-11 star:0.0k fork:0.0k The Core Flight System (cFS) Housekeeping (HK) application.
 - [nasa/HS](https://github.com/nasa/HS) topic: pushed_at:2026-11 star:0.0k fork:0.0k The Core Flight System (cFS) Health and Safety (HS) application.
 - [nasa/icarous](https://github.com/nasa/icarous) topic: pushed_at:2026-09 star:0.2k fork:0.1k ICAROUS  is a software architecture for the development of UAS applications
 - [nasa/kepler-pipeline](https://github.com/nasa/kepler-pipeline) topic: pushed_at:2020-05 star:0.1k fork:0.0k Kepler Science Data Processing Pipeline
 - [nasa/knife](https://github.com/nasa/knife) topic: pushed_at:2017-09 star:0.0k fork:0.0k 
 - [nasa/LC](https://github.com/nasa/LC) topic: pushed_at:2026-11 star:0.0k fork:0.0k The Core Flight System (cFS) Limit Checker (LC) application.
-- [nasa/MD](https://github.com/nasa/MD) topic: pushed_at:2026-10 star:0.0k fork:0.0k  The Core Flight System (cFS) Memory Dwell (MD) application.
+- [nasa/MD](https://github.com/nasa/MD) topic: pushed_at:2026-11 star:0.0k fork:0.0k  The Core Flight System (cFS) Memory Dwell (MD) application.
 - [nasa/MISR-Toolkit](https://github.com/nasa/MISR-Toolkit) topic: pushed_at:2020-06 star:0.0k fork:0.0k an API facilitating the access of MISR standard product files
 - [nasa/MM](https://github.com/nasa/MM) topic: pushed_at:2026-10 star:0.0k fork:0.0k The Core Flight System (cFS) Memory Manager (MM) application.
 - [nasa/Multi-Process-Proxy](https://github.com/nasa/Multi-Process-Proxy) topic: pushed_at:2023-02 star:0.0k fork:0.0k 
 - [nasa/Multi-Process-Proxy-Client](https://github.com/nasa/Multi-Process-Proxy-Client) topic: pushed_at:2023-02 star:0.0k fork:0.0k 
 - [nasa/Multi-Process-Proxy-Events](https://github.com/nasa/Multi-Process-Proxy-Events) topic: pushed_at:2023-02 star:0.0k fork:0.0k 
 - [nasa/MultiDop](https://github.com/nasa/MultiDop) topic: pushed_at:2020-05 star:0.0k fork:0.0k Multiple-Doppler Radar Analysis Toolkit (MultiDop)
-- [nasa/nos3](https://github.com/nasa/nos3) topic:42,cfs,cosmos,digital-twin,fprime,nasa,nos,nos3,openc3,simulator,yamcs pushed_at:2026-10 star:0.7k fork:0.2k NASA Operational Simulator for Space Systems
+- [nasa/nos3](https://github.com/nasa/nos3) topic:42,cfs,cosmos,digital-twin,fprime,nasa,nos,nos3,openc3,simulator,yamcs pushed_at:2026-11 star:0.7k fork:0.2k NASA Operational Simulator for Space Systems
 - [nasa/osal](https://github.com/nasa/osal) topic: pushed_at:2026-11 star:0.7k fork:0.3k The Core Flight System (cFS) Operating System Abstraction Layer (OSAL)
-- [nasa/PSP](https://github.com/nasa/PSP) topic: pushed_at:2026-10 star:0.1k fork:0.1k The Core Flight System (cFS) Platform Support Package (PSP)
+- [nasa/PSP](https://github.com/nasa/PSP) topic: pushed_at:2026-11 star:0.1k fork:0.1k The Core Flight System (cFS) Platform Support Package (PSP)
 - [nasa/QuIP](https://github.com/nasa/QuIP) topic: pushed_at:2020-01 star:0.1k fork:0.0k QuIP provides an interactive environment for computing and presenting images and image sequences, manipulating and storing arbitrary data, and general scientific computing and plotting.  The current release supports unix-like operating systems (tested on Linux and Mac OSX), and Apple's iOS mobile operating system.  GPU acceleration is supported with either CUDA or OpenCL.  There is built-in support for psychophysical experimentation, with general-purpose staircase routines and analysis of psychometric functions.
 - [nasa/refine](https://github.com/nasa/refine) topic: pushed_at:2022-11 star:0.1k fork:0.0k 
 - [nasa/reflow](https://github.com/nasa/reflow) topic: pushed_at:2024-09 star:0.0k fork:0.0k 
-- [nasa/sample_app](https://github.com/nasa/sample_app) topic: pushed_at:2026-10 star:0.1k fork:0.1k The Core Flight System (cFS) Sample App (sample_app)
-- [nasa/sample_lib](https://github.com/nasa/sample_lib) topic: pushed_at:2026-10 star:0.0k fork:0.0k The Core Flight System (cFS) Sample Library (sample_lib)
+- [nasa/sample_app](https://github.com/nasa/sample_app) topic: pushed_at:2026-11 star:0.1k fork:0.1k The Core Flight System (cFS) Sample App (sample_app)
+- [nasa/sample_lib](https://github.com/nasa/sample_lib) topic: pushed_at:2026-11 star:0.0k fork:0.0k The Core Flight System (cFS) Sample Library (sample_lib)
 - [nasa/SBN](https://github.com/nasa/SBN) topic: pushed_at:2026-11 star:0.0k fork:0.1k 
 - [nasa/SBN-Client](https://github.com/nasa/SBN-Client) topic: pushed_at:2026-04 star:0.0k fork:0.0k The Software Bus Network Client (SBNC) enables two-way communication with NASA's core Flight System (cFS) Software Bus and an external application. SBNC implements the Software Bus Network (SBN) communication protocol in a standalone C library.
-- [nasa/SC](https://github.com/nasa/SC) topic: pushed_at:2026-10 star:0.0k fork:0.0k The Core Flight System (cFS) Stored Commands (SC) application.
+- [nasa/SC](https://github.com/nasa/SC) topic: pushed_at:2026-11 star:0.0k fork:0.0k The Core Flight System (cFS) Stored Commands (SC) application.
 - [nasa/SCA](https://github.com/nasa/SCA) topic: pushed_at:2019-03 star:0.0k fork:0.0k The Core Flight System (cFS) Stored Command Absolute (SCA) application.
 - [nasa/SCH](https://github.com/nasa/SCH) topic: pushed_at:2023-08 star:0.0k fork:0.0k The Core Flight System (cFS) Scheduler (SCH) application.
-- [nasa/sch_lab](https://github.com/nasa/sch_lab) topic: pushed_at:2026-10 star:0.0k fork:0.1k The Core Flight System (cFS) Scheduler Lab App (sch_lab)
+- [nasa/sch_lab](https://github.com/nasa/sch_lab) topic: pushed_at:2026-11 star:0.0k fork:0.1k The Core Flight System (cFS) Scheduler Lab App (sch_lab)
 - [nasa/scifen-solver](https://github.com/nasa/scifen-solver) topic: pushed_at:2018-09 star:0.0k fork:0.0k 
 - [nasa/skeleton_app](https://github.com/nasa/skeleton_app) topic: pushed_at:2022-06 star:0.0k fork:0.0k fork of sample_app
-- [nasa/tblCRCTool](https://github.com/nasa/tblCRCTool) topic: pushed_at:2026-10 star:0.0k fork:0.0k The Core Flight System (cFS) Table CRC Tool (tblCRCTool)
-- [nasa/to_lab](https://github.com/nasa/to_lab) topic: pushed_at:2026-10 star:0.0k fork:0.1k The Core Flight System (cFS) Telemetry Output Lab App (to_lab)
+- [nasa/tblCRCTool](https://github.com/nasa/tblCRCTool) topic: pushed_at:2026-11 star:0.0k fork:0.0k The Core Flight System (cFS) Table CRC Tool (tblCRCTool)
+- [nasa/to_lab](https://github.com/nasa/to_lab) topic: pushed_at:2026-11 star:0.0k fork:0.1k The Core Flight System (cFS) Telemetry Output Lab App (to_lab)
 - [nasa/TrickFMI](https://github.com/nasa/TrickFMI) topic: pushed_at:2026-09 star:0.0k fork:0.0k A Functional Mockup Interface (FMI) Standard Implementation for Trick Base Models and Simulations
 - [nasa/tricksbn](https://github.com/nasa/tricksbn) topic:cfs,sbn,trick,tricksbn,tvsio pushed_at:2022-02 star:0.0k fork:0.0k Project for Trick simulations to communicate with cFS Software Bus Network
 - [nasa/tricksbn-demo](https://github.com/nasa/tricksbn-demo) topic:cfs,demo,sample,sbn,trick,tricksbn,tvsio pushed_at:2022-02 star:0.0k fork:0.0k 
@@ -140,7 +140,7 @@
 - [nasa/cml](https://github.com/nasa/cml) topic:aerospace-engineering,cpp,modeling-and-simulation,nasa,orbital-mechanics,spacecraft pushed_at:2026-11 star:0.0k fork:0.0k The Common Model Library. CML provides a collection of generic, verified, validated, and reusable C++ models of spacecraft that are compatible with NASA's Trick Simulation Environment.
 - [nasa/Coordinate-systems-class-library](https://github.com/nasa/Coordinate-systems-class-library) topic: pushed_at:2020-04 star:0.0k fork:0.0k 
 - [nasa/daidalus](https://github.com/nasa/daidalus) topic: pushed_at:2025-09 star:0.1k fork:0.0k open source release: LAR-19282-1 Detect and Avoid Alerting Logic for Unmanned Systems (DAIDALUS) with Dynamic Well-Clear Separation Volumes).
-- [nasa/dcapp](https://github.com/nasa/dcapp) topic: pushed_at:2026-10 star:0.0k fork:0.0k A lightweight XML-based framework for building real-time display applications and cockpit interfaces.
+- [nasa/dcapp](https://github.com/nasa/dcapp) topic: pushed_at:2026-11 star:0.0k fork:0.0k A lightweight XML-based framework for building real-time display applications and cockpit interfaces.
 - [nasa/DTNME](https://github.com/nasa/DTNME) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
 - [nasa/EADINLite](https://github.com/nasa/EADINLite) topic: pushed_at:2018-03 star:0.1k fork:0.0k EADIN_Lite Network Protocol
 - [nasa/EMTG](https://github.com/nasa/EMTG) topic: pushed_at:2024-11 star:0.1k fork:0.0k NASA Goddard's Evolutionary Mission Trajectory Generator (EMTG)
@@ -229,13 +229,13 @@
 ## Fortran
 
 - [nasa/AmesGCM](https://github.com/nasa/AmesGCM) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
-- [nasa/cea](https://github.com/nasa/cea) topic:cea,combustion,detonation,equilibrium,grc,nasa,rocket,shock,thermodynamics,transport pushed_at:2026-09 star:0.2k fork:0.0k CEA computes the equilibrium composition of mixtures via free-energy minimization, and uses the resulting product concentrations to determine thermodynamic and transport properties. It includes a large database of species with thermodynamic curve-fit data, and can be used for rocket performance, detonation parameters, and shock-wave analysis.
+- [nasa/cea](https://github.com/nasa/cea) topic:cea,combustion,detonation,equilibrium,grc,nasa,rocket,shock,thermodynamics,transport pushed_at:2026-09 star:0.2k fork:0.1k CEA computes the equilibrium composition of mixtures via free-energy minimization, and uses the resulting product concentrations to determine thermodynamic and transport properties. It includes a large database of species with thermodynamic curve-fit data, and can be used for rocket performance, detonation parameters, and shock-wave analysis.
 - [nasa/cfdtools](https://github.com/nasa/cfdtools) topic: pushed_at:2023-03 star:0.2k fork:0.0k 
 - [nasa/CFL3D](https://github.com/nasa/CFL3D) topic: pushed_at:2022-08 star:0.3k fork:0.2k 
 - [nasa/CompDam_DGD](https://github.com/nasa/CompDam_DGD) topic: pushed_at:2026-07 star:0.2k fork:0.1k 
-- [nasa/GFR](https://github.com/nasa/GFR) topic: pushed_at:2018-03 star:0.1k fork:0.0k GFR (Glenn Flux Reconstruction) software (LEW-19709-1) has been approved for an open source release
+- [nasa/GFR](https://github.com/nasa/GFR) topic: pushed_at:2026-11 star:0.1k fork:0.0k GFR (Glenn Flux Reconstruction) software (LEW-19709-1) has been approved for an open source release
 - [nasa/gFTL](https://github.com/nasa/gFTL) topic: pushed_at:2020-10 star:0.0k fork:0.0k 
-- [nasa/PWOM](https://github.com/nasa/PWOM) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
+- [nasa/PWOM](https://github.com/nasa/PWOM) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/rbf](https://github.com/nasa/rbf) topic: pushed_at:2026-06 star:0.0k fork:0.0k Mode shape interpolation via radial basis functions
 - [nasa/sgdass](https://github.com/nasa/sgdass) topic:astronomy,data-analysis,geodesy,geophysics,vlbi-analysis pushed_at:2026-09 star:0.0k fork:0.0k Space geodesy data analysis software suite
 - [nasa/TLNS3D](https://github.com/nasa/TLNS3D) topic: pushed_at:2018-04 star:0.1k fork:0.0k 
@@ -293,7 +293,7 @@
 - [nasa/astrobee_android](https://github.com/nasa/astrobee_android) topic: pushed_at:2024-05 star:0.1k fork:0.1k NASA Astrobee Robot Software, Android
 - [nasa/astrobee_gds](https://github.com/nasa/astrobee_gds) topic: pushed_at:2025-01 star:0.0k fork:0.0k The Astrobee Control Station is an Eclipse RCP application that can command and monitor an Astrobee robot or simulator.
 - [nasa/atd2-fuser](https://github.com/nasa/atd2-fuser) topic: pushed_at:2021-02 star:0.0k fork:0.0k 
-- [nasa/CCDD](https://github.com/nasa/CCDD) topic: pushed_at:2026-06 star:0.1k fork:0.0k CFS Command and Data Dictionary Tool (CCDDT)
+- [nasa/CCDD](https://github.com/nasa/CCDD) topic: pushed_at:2026-11 star:0.1k fork:0.0k CFS Command and Data Dictionary Tool (CCDDT)
 - [nasa/CCSDS-MAL-Http-Binding-Xml-Encoding](https://github.com/nasa/CCSDS-MAL-Http-Binding-Xml-Encoding) topic: pushed_at:2024-10 star:0.0k fork:0.0k 
 - [nasa/CertWare](https://github.com/nasa/CertWare) topic: pushed_at:2016-06 star:0.1k fork:0.0k 
 - [nasa/cmr-token-service-client](https://github.com/nasa/cmr-token-service-client) topic: pushed_at:2024-04 star:0.0k fork:0.0k 
@@ -305,7 +305,7 @@
 - [nasa/OpenSPIFe](https://github.com/nasa/OpenSPIFe) topic: pushed_at:2025-02 star:0.1k fork:0.1k The Open Scheduling and Planning Interface for Exploration (OpenSPIFe) is an integrated planning and scheduling toolkit based on hundreds of hours of expert observation, use, and refinement of state-of-the-art planning and scheduling technology for several applications within NASA.
 - [nasa/OpenVSP3Plugin](https://github.com/nasa/OpenVSP3Plugin) topic: pushed_at:2017-12 star:0.0k fork:0.0k 
 - [nasa/PVS-ANTLR](https://github.com/nasa/PVS-ANTLR) topic: pushed_at:2022-11 star:0.0k fork:0.0k NASA open source release LAR-20100-1. PVS-ANTLR is a toolkit for parsing and translating files containing formal specifications written in the language of the PVS verification system.
-- [nasa/ziggy](https://github.com/nasa/ziggy) topic:algorithm,analysis,arc,data,data-analysis,data-reduction,java,k2,kepler,linux,macos,nasa,open-source,pipeline,science,tess,ziggy pushed_at:2026-10 star:0.0k fork:0.0k Ziggy, a portable, scalable infrastructure for science data processing pipelines, is the child of the Transiting Exoplanet Survey Satellite (TESS) pipeline and the grandchild of the Kepler Pipeline.
+- [nasa/ziggy](https://github.com/nasa/ziggy) topic:algorithm,analysis,arc,data,data-analysis,data-reduction,java,k2,kepler,linux,macos,nasa,open-source,pipeline,science,tess,ziggy pushed_at:2026-11 star:0.0k fork:0.0k Ziggy, a portable, scalable infrastructure for science data processing pipelines, is the child of the Transiting Exoplanet Survey Satellite (TESS) pipeline and the grandchild of the Kepler Pipeline.
 
 ## JavaScript
 
@@ -334,7 +334,7 @@
 - [nasa/kms](https://github.com/nasa/kms) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/meza](https://github.com/nasa/meza) topic:elasticsearch,enterprise,mediawiki,visual-editor,wiki pushed_at:2025-12 star:0.0k fork:0.0k Setup an enterprise MediaWiki server with simple commands
 - [nasa/MiniWall](https://github.com/nasa/MiniWall) topic: pushed_at:2020-05 star:0.0k fork:0.0k Tool for investigating and extracting knowledge from large image data sets
-- [nasa/mmt](https://github.com/nasa/mmt) topic: pushed_at:2026-11 star:0.1k fork:0.0k NASA's Metadata Management Tool.
+- [nasa/mmt](https://github.com/nasa/mmt) topic: pushed_at:2026-12 star:0.1k fork:0.0k NASA's Metadata Management Tool.
 - [nasa/NASA-Acronyms](https://github.com/nasa/NASA-Acronyms) topic: pushed_at:2026-02 star:0.1k fork:0.0k 
 - [nasa/nasawds-old](https://github.com/nasa/nasawds-old) topic: pushed_at:2019-12 star:0.0k fork:0.0k The NASA Glenn Web Design System is a design system for building fast, accessible, mobile-friendly NASA websites.
 - [nasa/openmct](https://github.com/nasa/openmct) topic: pushed_at:2026-11 star:13.2k fork:1.5k A web based mission control framework. 
@@ -357,7 +357,7 @@
 ## Jupyter Notebook
 
 - [nasa/1d-pinn-reconstruction](https://github.com/nasa/1d-pinn-reconstruction) topic: pushed_at:2021-10 star:0.0k fork:0.0k This is the code for "Neural Network Reconstruction of Plasma Space-Time" by C.Bard and J.Dorelli (DOI: 10.3389/fspas.2021.732275). It is a Physics-Informed Transformer Neural Network which was used to reconstruct one-dimensional (M)HD shocktubes from partial samples. Includes source code, data, and jupyter notebooks for scientific reproduction
-- [nasa/AI4LS](https://github.com/nasa/AI4LS) topic: pushed_at:2026-11 star:0.0k fork:0.0k The Artificial Intelligence for Life in Space (AI4LS) team at NASA Ames uses artificial intelligence and machine learning to support and advance space exploration. This repository contains code for ongoing and completed projects.  SRA#ARC-18915-1
+- [nasa/AI4LS](https://github.com/nasa/AI4LS) topic: pushed_at:2026-12 star:0.0k fork:0.0k The Artificial Intelligence for Life in Space (AI4LS) team at NASA Ames uses artificial intelligence and machine learning to support and advance space exploration. This repository contains code for ongoing and completed projects.  SRA#ARC-18915-1
 - [nasa/AppEEARS-Data-Resources](https://github.com/nasa/AppEEARS-Data-Resources) topic:appeears,lpdaac pushed_at:2026-10 star:0.0k fork:0.0k  This repository provides resources and tutorials to help users work with AppEEARS programmatically.
 - [nasa/ASDC_Data_and_User_Services](https://github.com/nasa/ASDC_Data_and_User_Services) topic: pushed_at:2026-11 star:0.1k fork:0.0k Tutorials for missions conducted by the Atmospheric Science Data Center (ASDC)
 - [nasa/ASTER-Data-Resources](https://github.com/nasa/ASTER-Data-Resources) topic:aster,cmr,gis,lpdaac,nasa,nasa-data,open-science,openscience,remote-sensing,umm pushed_at:2026-10 star:0.0k fork:0.0k This repository provides guides, short how-tos, and tutorials to help users access and work with ASTER data.
@@ -369,8 +369,8 @@
 - [nasa/Earthdata-cloud-playground](https://github.com/nasa/Earthdata-cloud-playground) topic: pushed_at:2023-11 star:0.0k fork:0.0k Content will be open and available for use by our user communities, and will be used to help foster open science practices with our external collaborators.
 - [nasa/ECOSTRESS-Data-Resources](https://github.com/nasa/ECOSTRESS-Data-Resources) topic:ecostress,lpdaac pushed_at:2026-08 star:0.0k fork:0.0k How to find, access, and work with ECOSTRESS (ECOsystem Spaceborne Thermal Radiometer Experiment on Space Station) Data.
 - [nasa/exoscene](https://github.com/nasa/exoscene) topic: pushed_at:2022-04 star:0.0k fork:0.0k 
-- [nasa/GEDI-Data-Resources](https://github.com/nasa/GEDI-Data-Resources) topic:gedi,lpdaac pushed_at:2025-06 star:0.1k fork:0.0k This repository provides guides, short how-tos, and tutorials to help users access and work with data from the Global Ecosystem Dynamics Investigation (GEDI) mission.
-- [nasa/GeneLab_Data_Processing](https://github.com/nasa/GeneLab_Data_Processing) topic:genelab,genes,genetics,omics,osdr,pipeline pushed_at:2026-10 star:0.1k fork:0.1k Standard bioinformatics pipelines for omics data from spaceflight and space-relevant experiments.
+- [nasa/GEDI-Data-Resources](https://github.com/nasa/GEDI-Data-Resources) topic:gedi,lpdaac pushed_at:2026-11 star:0.1k fork:0.0k This repository provides guides, short how-tos, and tutorials to help users access and work with data from the Global Ecosystem Dynamics Investigation (GEDI) mission.
+- [nasa/GeneLab_Data_Processing](https://github.com/nasa/GeneLab_Data_Processing) topic:genelab,genes,genetics,omics,osdr,pipeline pushed_at:2026-11 star:0.1k fork:0.1k Standard bioinformatics pipelines for omics data from spaceflight and space-relevant experiments.
 - [nasa/gesdisc-cloud-tutorials](https://github.com/nasa/gesdisc-cloud-tutorials) topic: pushed_at:2024-06 star:0.0k fork:0.0k 
 - [nasa/gesdisc-tutorials](https://github.com/nasa/gesdisc-tutorials) topic: pushed_at:2026-11 star:0.1k fork:0.0k 
 - [nasa/GHRC-FieldCampaign-eXplorer-core](https://github.com/nasa/GHRC-FieldCampaign-eXplorer-core) topic:core,python pushed_at:2025-04 star:0.0k fork:0.0k 
@@ -387,7 +387,7 @@
 - [nasa/multihole-probe-calibration](https://github.com/nasa/multihole-probe-calibration) topic: pushed_at:2025-07 star:0.0k fork:0.0k 
 - [nasa/oceandata-notebooks](https://github.com/nasa/oceandata-notebooks) topic:nasa-pace pushed_at:2026-11 star:0.0k fork:0.0k Tutorials for OB.DAAC data
 - [nasa/open-science-tools](https://github.com/nasa/open-science-tools) topic: pushed_at:2026-09 star:0.0k fork:0.0k Python scripts for checking the contents of PubSpace for open science metrics.  Resources
-- [nasa/Plot3D_utilities](https://github.com/nasa/Plot3D_utilities) topic:computational-domain,mesh,mesh-generation,plot3d pushed_at:2026-09 star:0.1k fork:0.0k A Python library for reading, writing, finding connectivity for plot3d files
+- [nasa/Plot3D_utilities](https://github.com/nasa/Plot3D_utilities) topic:computational-domain,mesh,mesh-generation,plot3d pushed_at:2026-11 star:0.1k fork:0.0k A Python library for reading, writing, finding connectivity for plot3d files
 - [nasa/pretrained-microscopy-models](https://github.com/nasa/pretrained-microscopy-models) topic: pushed_at:2025-06 star:0.1k fork:0.0k 
 - [nasa/PyAMPR](https://github.com/nasa/PyAMPR) topic: pushed_at:2025-11 star:0.0k fork:0.0k Python Advanced Microwave Precipitation Radiometer Data Toolkit (PyAMPR)
 - [nasa/PyBlock](https://github.com/nasa/PyBlock) topic: pushed_at:2017-08 star:0.0k fork:0.0k Python Polarimetric Radar Beam Blockage Calculation (PyBlock)
@@ -407,7 +407,7 @@
 
 ## LabVIEW
 
-- [nasa/NDAS](https://github.com/nasa/NDAS) topic:labview,ndas pushed_at:2026-10 star:0.1k fork:0.0k NASA Data Acquisition System (NDAS) is an integrated suite of applications that manage the complete data acquisition lifecycle—from acquisition, processing, and calibration to display, recording, and distribution. This is our code peer review tool. 
+- [nasa/NDAS](https://github.com/nasa/NDAS) topic:labview,ndas pushed_at:2026-11 star:0.1k fork:0.0k NASA Data Acquisition System (NDAS) is an integrated suite of applications that manage the complete data acquisition lifecycle—from acquisition, processing, and calibration to display, recording, and distribution. This is our code peer review tool. 
 
 ## Limbo
 
@@ -446,11 +446,11 @@
 
 ## Nextflow
 
-- [nasa/GeneLab_Metagenomics_Workflow](https://github.com/nasa/GeneLab_Metagenomics_Workflow) topic:genelab,genomics,metagenomics,nextflow,workflow pushed_at:2026-10 star:0.0k fork:0.0k Nextflow implementation of the GeneLab Metagenomics data processing pipelines.
+- [nasa/GeneLab_Metagenomics_Workflow](https://github.com/nasa/GeneLab_Metagenomics_Workflow) topic:genelab,genomics,metagenomics,nextflow,workflow pushed_at:2026-11 star:0.0k fork:0.0k Nextflow implementation of the GeneLab Metagenomics data processing pipelines.
 
 ## OCaml
 
-- [nasa/cpr](https://github.com/nasa/cpr) topic: pushed_at:2026-10 star:0.0k fork:0.0k LAR-19679-1 : CPR*: Formally Verified Compact Position Reporting Algorithm
+- [nasa/cpr](https://github.com/nasa/cpr) topic: pushed_at:2026-11 star:0.0k fork:0.0k LAR-19679-1 : CPR*: Formally Verified Compact Position Reporting Algorithm
 
 ## OpenEdge ABL
 
@@ -468,7 +468,7 @@
 - [nasa/autodoc](https://github.com/nasa/autodoc) topic: pushed_at:2016-11 star:0.1k fork:0.1k Create Microsoft Documents automatically using Text and Template files
 - [nasa/automated_testing_interfaces](https://github.com/nasa/automated_testing_interfaces) topic: pushed_at:2026-08 star:0.0k fork:0.0k InterUSS-defined interfaces for automated testing
 - [nasa/baboon](https://github.com/nasa/baboon) topic: pushed_at:2025-06 star:0.0k fork:0.0k 
-- [nasa/BGA](https://github.com/nasa/BGA) topic: pushed_at:2023-03 star:0.1k fork:0.0k Beginner's Guide to Aeronautics
+- [nasa/BGA](https://github.com/nasa/BGA) topic: pushed_at:2023-03 star:0.2k fork:0.0k Beginner's Guide to Aeronautics
 - [nasa/cape-doc](https://github.com/nasa/cape-doc) topic: pushed_at:2026-09 star:0.0k fork:0.0k 
 - [nasa/CFS-101](https://github.com/nasa/CFS-101) topic: pushed_at:2019-06 star:0.1k fork:0.0k 
 - [nasa/cmr-dummy-repo](https://github.com/nasa/cmr-dummy-repo) topic: pushed_at:2020-10 star:0.0k fork:0.0k 
@@ -548,7 +548,7 @@
 - [nasa/russ-open-source](https://github.com/nasa/russ-open-source) topic: pushed_at:2019-05 star:0.0k fork:0.0k A new open source repo
 - [nasa/sdtp](https://github.com/nasa/sdtp) topic: pushed_at:2025-06 star:0.0k fork:0.0k 
 - [nasa/SGNDI](https://github.com/nasa/SGNDI) topic: pushed_at:2017-09 star:0.0k fork:0.0k Separable Grid N-Dimensional Interpolator: A multi-dimensional interpolating class with based on 1D interpolation.
-- [nasa/spaceapps](https://github.com/nasa/spaceapps) topic: pushed_at:2026-09 star:1.4k fork:0.1k 
+- [nasa/spaceapps](https://github.com/nasa/spaceapps) topic: pushed_at:2026-09 star:1.4k fork:0.2k 
 - [nasa/SPoRT-resources](https://github.com/nasa/SPoRT-resources) topic: pushed_at:2024-05 star:0.0k fork:0.0k The NASA Short-term Prediction Research and Transition (SPoRT) Center at MSFC translates NASA Earth Science to user-centered products and capabilities for stakeholder decision making. This repository hosts code and tools that enable stakeholders to use SPoRT products and capabilities.
 - [nasa/STM-docs](https://github.com/nasa/STM-docs) topic: pushed_at:2018-09 star:0.0k fork:0.0k Temporary description
 - [nasa/Stratway](https://github.com/nasa/Stratway) topic: pushed_at:2019-03 star:0.0k fork:0.0k Strategic Conflict Resolution (Stratway)
@@ -603,25 +603,25 @@
 - [nasa/AQUAMI-TGO](https://github.com/nasa/AQUAMI-TGO) topic: pushed_at:2025-06 star:0.0k fork:0.0k Automatic Image Analysis of Environmental Barrier Coating Oxide Layers using Machine Learning and Computer Vision
 - [nasa/atmospheric-neural-rendering](https://github.com/nasa/atmospheric-neural-rendering) topic: pushed_at:2025-10 star:0.0k fork:0.0k Library & scripts for cloud 3d volumetric reconstruction in multi-angle satellite data using neural rendering.
 - [nasa/batchee](https://github.com/nasa/batchee) topic:asdc,batching,filenames,grouping pushed_at:2026-11 star:0.0k fork:0.0k NASA Harmony service that groups together files into batches for concatenation
-- [nasa/bingo](https://github.com/nasa/bingo) topic: pushed_at:2026-10 star:0.1k fork:0.0k 
+- [nasa/bingo](https://github.com/nasa/bingo) topic: pushed_at:2026-11 star:0.1k fork:0.0k 
 - [nasa/bp](https://github.com/nasa/bp) topic: pushed_at:2026-03 star:0.0k fork:0.0k The Bundle Protocol Core Flight System Application (BP) License: Apache-2.0
 - [nasa/BrightComets](https://github.com/nasa/BrightComets) topic: pushed_at:2019-12 star:0.0k fork:0.0k 
 - [nasa/camel](https://github.com/nasa/camel) topic: pushed_at:2026-08 star:0.0k fork:0.0k SRA number: GSC-19,143-1 
 - [nasa/cape](https://github.com/nasa/cape) topic: pushed_at:2026-10 star:0.0k fork:0.0k Computational Aerosciences Productivity & Execution
 - [nasa/ccmc-swpc-cat-web](https://github.com/nasa/ccmc-swpc-cat-web) topic: pushed_at:2020-09 star:0.0k fork:0.0k The original IDL version of the SWPC_CAT tool was developed by NOAA Space Weather Prediction Center (SWPC). It is the primary tool being used by NOAA SWPC in measuring key parameters of a Coronal Mass Ejection (CME) as it emerges from the solar corona. This CCMC_SWPC_CAT_Web Tool is an online version based on the original SWPC_CAT tool that is being developed and maintained by the Community Coordinated Modeling Center (CCMC) at NASA. The CCMC_SWPC_CAT_Web tool is written in Python.
-- [nasa/cfs-cosmos-plugin](https://github.com/nasa/cfs-cosmos-plugin) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
+- [nasa/cfs-cosmos-plugin](https://github.com/nasa/cfs-cosmos-plugin) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/cFS-EDS-GroundStation](https://github.com/nasa/cFS-EDS-GroundStation) topic: pushed_at:2021-11 star:0.0k fork:0.0k 
-- [nasa/cFS-GroundSystem](https://github.com/nasa/cFS-GroundSystem) topic: pushed_at:2026-10 star:0.1k fork:0.1k The Core Flight System (cFS) Ground System Lab Tool (cFS-GroundSystem)
+- [nasa/cFS-GroundSystem](https://github.com/nasa/cFS-GroundSystem) topic: pushed_at:2026-11 star:0.1k fork:0.1k The Core Flight System (cFS) Ground System Lab Tool (cFS-GroundSystem)
 - [nasa/cmr-tea-config-generator](https://github.com/nasa/cmr-tea-config-generator) topic: pushed_at:2026-05 star:0.0k fork:0.0k 
 - [nasa/concept-tagging-api](https://github.com/nasa/concept-tagging-api) topic:api,concept-tag,flask-application,machine-learning,nasa,nasa-api,nlp,nlp-machine-learning,usg-artificial-intelligence pushed_at:2024-10 star:0.0k fork:0.0k Contains code for the API that takes in text and predicts concepts & keywords from a list of standardized NASA keywords.  API is for exposing models created with the repository `concept-tagging-training`.  
 - [nasa/concept-tagging-training](https://github.com/nasa/concept-tagging-training) topic:concept-tagging,machine-learning,makefile,nlp,nlp-machine-learning,nlp-train,usg-artificial-intelligence pushed_at:2022-12 star:0.0k fork:0.0k Contains code for training NLP models that takes in text and predicts concepts & keywords from a list of standardized NASA keywords. Code for the API that uses models trained by this repo is in `concept-tagging-api` repository.
 - [nasa/condor](https://github.com/nasa/condor) topic: pushed_at:2026-10 star:0.1k fork:0.0k NASA's Condor is a framework for mathematical modeling of engineering systems in Python, for engineers with deadlines.
-- [nasa/COTS-Star-Tracker](https://github.com/nasa/COTS-Star-Tracker) topic: pushed_at:2025-08 star:0.1k fork:0.0k 
+- [nasa/COTS-Star-Tracker](https://github.com/nasa/COTS-Star-Tracker) topic: pushed_at:2026-11 star:0.1k fork:0.0k 
 - [nasa/CrisisMappingToolkit](https://github.com/nasa/CrisisMappingToolkit) topic: pushed_at:2025-12 star:0.2k fork:0.1k NASA Ames Crisis Mapping Toolkit
 - [nasa/CTF](https://github.com/nasa/CTF) topic: pushed_at:2026-07 star:0.0k fork:0.0k This is a new repository for a new tool to be added to the cFS ecosystem called cFS Test Framework (CTF).
 - [nasa/Cumulus-API-Python](https://github.com/nasa/Cumulus-API-Python) topic: pushed_at:2026-10 star:0.0k fork:0.0k  Python client library that abstracts CUMULUS API calls to interact with the Cumulus Framework, such as monitoring status or creating, editing, and deleting records. This is the same API that powers the Cumulus dashboard. 
 - [nasa/cumulus-ecs-task-python](https://github.com/nasa/cumulus-ecs-task-python) topic:cumulus,nasa-cumulus pushed_at:2018-08 star:0.0k fork:0.0k Docker for running python lambdas as tasks in AWS ECS
-- [nasa/cumulus-gap-detection](https://github.com/nasa/cumulus-gap-detection) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
+- [nasa/cumulus-gap-detection](https://github.com/nasa/cumulus-gap-detection) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/cumulus-message-adapter](https://github.com/nasa/cumulus-message-adapter) topic:cumulus,nasa-cumulus pushed_at:2026-11 star:0.0k fork:0.0k A command-line interface for preparing and outputting Cumulus Messages for Cumulus Tasks
 - [nasa/cumulus-message-adapter-python](https://github.com/nasa/cumulus-message-adapter-python) topic:cumulus,nasa-cumulus pushed_at:2025-09 star:0.0k fork:0.0k 
 - [nasa/cumulus-orca](https://github.com/nasa/cumulus-orca) topic: pushed_at:2026-03 star:0.0k fork:0.0k 
@@ -636,17 +636,17 @@
 - [nasa/dtn-test-framework](https://github.com/nasa/dtn-test-framework) topic: pushed_at:2025-08 star:0.0k fork:0.0k 
 - [nasa/dtn-tools](https://github.com/nasa/dtn-tools) topic: pushed_at:2026-03 star:0.0k fork:0.0k Collection of tools that can be used in python-based scripts to run tests against a Bundle Protocol version 7 Delay/Disruption Tolerant Networking (DTN) node.
 - [nasa/earth-imagery-api](https://github.com/nasa/earth-imagery-api) topic:api,beginner,earth,earth-observation,flask,gee,imagery,landsat,nasa,python,satellite,satellite-data,satellite-imagery,user-friendly pushed_at:2025-07 star:0.0k fork:0.0k The code repository for earth-imagery-api on https://api.nasa.gov/
-- [nasa/earthdata-hashdiff](https://github.com/nasa/earthdata-hashdiff) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
-- [nasa/earthdata-mcp](https://github.com/nasa/earthdata-mcp) topic: pushed_at:2026-11 star:0.0k fork:0.0k An MCP (Model Context Protocol) server providing LLM agents with direct access to NASA's Common Metadata Repository (CMR).
+- [nasa/earthdata-hashdiff](https://github.com/nasa/earthdata-hashdiff) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
+- [nasa/earthdata-mcp](https://github.com/nasa/earthdata-mcp) topic: pushed_at:2026-12 star:0.0k fork:0.0k An MCP (Model Context Protocol) server providing LLM agents with direct access to NASA's Common Metadata Repository (CMR).
 - [nasa/earthdata-varinfo](https://github.com/nasa/earthdata-varinfo) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/edgraph](https://github.com/nasa/edgraph) topic: pushed_at:2025-08 star:0.0k fork:0.0k 
 - [nasa/eo-metadata-tools](https://github.com/nasa/eo-metadata-tools) topic: pushed_at:2023-01 star:0.0k fork:0.0k eo-metadata-tools is a set of repositories for working with Earth Observation metadata. At its core are common libraries and demonstration scripts for accessing the Common Metadata Repository, to be accompanied by more specific modules and scripts to do dataset-specific queries, metadata validation, etc...
 - [nasa/ExoMiner](https://github.com/nasa/ExoMiner) topic:astronomy,astrophysics,big-data,convolutional-neural-networks,data-science,deep-learning,exominer,exoplanets,kepler,machine-learning,nasa,neural-networks,photometry,tess,tess-spoc pushed_at:2026-10 star:0.1k fork:0.0k Automating the vetting and validation of planet candidates from photometry survey missions - Kepler and TESS - using deep learning methods
 - [nasa/ExoVista](https://github.com/nasa/ExoVista) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/feature_selection_tool](https://github.com/nasa/feature_selection_tool) topic: pushed_at:2022-03 star:0.0k fork:0.0k 
-- [nasa/fprime-actions](https://github.com/nasa/fprime-actions) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
+- [nasa/fprime-actions](https://github.com/nasa/fprime-actions) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/fprime-gds](https://github.com/nasa/fprime-gds) topic: pushed_at:2026-11 star:0.1k fork:0.1k F´ Python Ground Data System (GDS).
-- [nasa/fprime-tools](https://github.com/nasa/fprime-tools) topic: pushed_at:2026-10 star:0.0k fork:0.1k F´ Python tooling and helpers.
+- [nasa/fprime-tools](https://github.com/nasa/fprime-tools) topic: pushed_at:2026-11 star:0.0k fork:0.1k F´ Python tooling and helpers.
 - [nasa/FPRoCK](https://github.com/nasa/FPRoCK) topic: pushed_at:2021-06 star:0.0k fork:0.0k FPRoCK is a software library for checking satisfiability of a set of mixed real and floating-point constraints. If this set of constraints has at least one solution, it returns one of the solutions, otherwise it returns UNSAT indicating that the set is unsatisfiable.
 - [nasa/GeneLab_RNASeq_Workflow](https://github.com/nasa/GeneLab_RNASeq_Workflow) topic:differential-expression,genelab,genes,genomics,nextflow,rna-seq,workflow pushed_at:2026-11 star:0.0k fork:0.0k Nextflow implementation of the GeneLab bulk RNASeq data processing pipelines.
 - [nasa/geolambda](https://github.com/nasa/geolambda) topic: pushed_at:2018-07 star:0.0k fork:0.0k Create and deploy Geospatial AWS Lambda functions
@@ -659,7 +659,7 @@
 - [nasa/glm_ql](https://github.com/nasa/glm_ql) topic: pushed_at:2018-05 star:0.0k fork:0.0k quick-look imagery (PNG and GeoTIFF) when provided Level2 Operational GLM (Geostationary Lightning Mapper) data files
 - [nasa/grc-atf-kms-tools](https://github.com/nasa/grc-atf-kms-tools) topic: pushed_at:2021-10 star:0.0k fork:0.0k 
 - [nasa/harmony-autotester](https://github.com/nasa/harmony-autotester) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
-- [nasa/harmony-browse-image-generator](https://github.com/nasa/harmony-browse-image-generator) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
+- [nasa/harmony-browse-image-generator](https://github.com/nasa/harmony-browse-image-generator) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
 - [nasa/harmony-casper](https://github.com/nasa/harmony-casper) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/harmony-filtering-service](https://github.com/nasa/harmony-filtering-service) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/harmony-gdal-adapter](https://github.com/nasa/harmony-gdal-adapter) topic: pushed_at:2026-11 star:0.0k fork:0.0k Translates Harmony service requests into gdal transformations
@@ -667,7 +667,7 @@
 - [nasa/harmony-metadata-annotator](https://github.com/nasa/harmony-metadata-annotator) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/harmony-netcdf-to-zarr](https://github.com/nasa/harmony-netcdf-to-zarr) topic: pushed_at:2025-04 star:0.0k fork:0.0k Service for transforming NetCDF4 files into Zarr files within Harmony.  https://github.com/nasa/harmony
 - [nasa/harmony-opendap-subsetter](https://github.com/nasa/harmony-opendap-subsetter) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
-- [nasa/harmony-py](https://github.com/nasa/harmony-py) topic: pushed_at:2026-10 star:0.1k fork:0.0k Python client library for working with NASA’s Earth observing system data using Harmony.  https://harmony.earthdata.nasa.gov
+- [nasa/harmony-py](https://github.com/nasa/harmony-py) topic: pushed_at:2026-11 star:0.1k fork:0.0k Python client library for working with NASA’s Earth observing system data using Harmony.  https://harmony.earthdata.nasa.gov
 - [nasa/harmony-qgis](https://github.com/nasa/harmony-qgis) topic: pushed_at:2021-07 star:0.0k fork:0.0k QGIS plugin for working with NASA’s Earth observing system data using Harmony.  https://harmony.earthdata.nasa.gov
 - [nasa/harmony-regridding-service](https://github.com/nasa/harmony-regridding-service) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/harmony-service-example](https://github.com/nasa/harmony-service-example) topic: pushed_at:2026-11 star:0.0k fork:0.0k Example service implementation for subsetting and reprojecting L3 data using Harmony. https://github.com/nasa/harmony
@@ -710,15 +710,15 @@
 - [nasa/nasa-soteria-processing-code](https://github.com/nasa/nasa-soteria-processing-code) topic: pushed_at:2024-11 star:0.0k fork:0.0k 
 - [nasa/nasmat-prepost](https://github.com/nasa/nasmat-prepost) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
 - [nasa/ncompare](https://github.com/nasa/ncompare) topic:data-comparison,hierarchical-data,netcdf pushed_at:2026-11 star:0.0k fork:0.0k Compare the structure of two netCDF (or HDF5) files
-- [nasa/OnAIR](https://github.com/nasa/OnAIR) topic: pushed_at:2026-10 star:0.1k fork:0.0k The On-board Artificial Intelligence Research (OnAIR) Platform is a framework that enables AI algorithms written in Python to interact with NASA's cFS. It is intended to explore research concepts in autonomous operations in a simulated environment. 
+- [nasa/OnAIR](https://github.com/nasa/OnAIR) topic: pushed_at:2026-11 star:0.1k fork:0.0k The On-board Artificial Intelligence Research (OnAIR) Platform is a framework that enables AI algorithms written in Python to interact with NASA's cFS. It is intended to explore research concepts in autonomous operations in a simulated environment. 
 - [nasa/OpenMDAO-Framework](https://github.com/nasa/OpenMDAO-Framework) topic: pushed_at:2015-05 star:0.1k fork:0.0k OpenMDAO is an open-source Multidisciplinary Design Analysis and Optimization (MDAO) framework, written in Python. It helps users solve complex problems by allowing them to link together analysis codes from multiple disciplines at multiple levels of fidelity.  The development effort for OpenMDAO is being led out of the NASA Glenn Research Center in the MDAO branch. The development effort is being funded by the Fundamental Aeronautic Program, Subsonic Fixe Wing project. The ultimate goal is to provide a flexible common analysis platform that can be shared between industry, academia, and government.
 - [nasa/opera-sds-bach-api](https://github.com/nasa/opera-sds-bach-api) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
 - [nasa/opera-sds-int](https://github.com/nasa/opera-sds-int) topic: pushed_at:2026-03 star:0.0k fork:0.0k 
 - [nasa/opera-sds-lambdas](https://github.com/nasa/opera-sds-lambdas) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/opera-sds-pcm](https://github.com/nasa/opera-sds-pcm) topic: pushed_at:2026-11 star:0.0k fork:0.0k Observational Products for End-Users from Remote Sensing Analysis (OPERA)
-- [nasa/opera-sds-pge](https://github.com/nasa/opera-sds-pge) topic: pushed_at:2026-11 star:0.0k fork:0.0k Observational Products for End-Users from Remote Sensing Analysis (OPERA)
+- [nasa/opera-sds-pge](https://github.com/nasa/opera-sds-pge) topic: pushed_at:2026-12 star:0.0k fork:0.0k Observational Products for End-Users from Remote Sensing Analysis (OPERA)
 - [nasa/opera-sds-sys](https://github.com/nasa/opera-sds-sys) topic: pushed_at:2022-10 star:0.0k fork:0.0k Observational Products for End-Users from Remote Sensing Analysis (OPERA)
-- [nasa/OSDR_Tutorials](https://github.com/nasa/OSDR_Tutorials) topic: pushed_at:2026-08 star:0.0k fork:0.0k 
+- [nasa/OSDR_Tutorials](https://github.com/nasa/OSDR_Tutorials) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/Oversight](https://github.com/nasa/Oversight) topic: pushed_at:2021-10 star:0.0k fork:0.0k 
 - [nasa/ow_simulator](https://github.com/nasa/ow_simulator) topic: pushed_at:2024-09 star:0.2k fork:0.0k 
 - [nasa/pbs4py](https://github.com/nasa/pbs4py) topic:batch-jobs,hpc,pbs pushed_at:2026-09 star:0.0k fork:0.0k Python utilities for submitting jobs on high performance computing systems
@@ -735,13 +735,13 @@
 - [nasa/pymdptoolbox](https://github.com/nasa/pymdptoolbox) topic:markov,markov-decision-processes,usg-artificial-intelligence pushed_at:2015-05 star:0.0k fork:0.0k Markov Decision Process (MDP) Toolbox for Python
 - [nasa/PyMKAD](https://github.com/nasa/PyMKAD) topic:usg-artificial-intelligence pushed_at:2021-12 star:0.0k fork:0.0k 
 - [nasa/pyrefine](https://github.com/nasa/pyrefine) topic:cfd,mesh-adaptation,refine pushed_at:2026-10 star:0.0k fork:0.0k Python scripting for computational fluid dynamics mesh adaptation with refine
-- [nasa/pysips](https://github.com/nasa/pysips) topic:bayesian-inference,genetic-programming,sequential-monte-carlo,symbolic-regression pushed_at:2026-10 star:0.0k fork:0.0k A symbolic regression tool designed to work with noisy data 
+- [nasa/pysips](https://github.com/nasa/pysips) topic:bayesian-inference,genetic-programming,sequential-monte-carlo,symbolic-regression pushed_at:2026-11 star:0.0k fork:0.0k A symbolic regression tool designed to work with noisy data 
 - [nasa/python_cmr](https://github.com/nasa/python_cmr) topic: pushed_at:2026-10 star:0.0k fork:0.0k Python library for querying the common metadata repository.
 - [nasa/radbelt](https://github.com/nasa/radbelt) topic:cubesat,electron,heliophysics,igrf,magnetosphere,nasa,proton,radiation,satellite pushed_at:2025-05 star:0.0k fork:0.0k radbelt: An Astropy-friendly wrapper for the AE-8/AP-8 Van Allen belt model. Replaced by https://github.com/m4opt/aep8
 - [nasa/random_field_c-lfm](https://github.com/nasa/random_field_c-lfm) topic: pushed_at:2026-06 star:0.0k fork:0.0k 
 - [nasa/Rapid-Model-Import-Tool](https://github.com/nasa/Rapid-Model-Import-Tool) topic: pushed_at:2021-08 star:0.0k fork:0.0k 
 - [nasa/resample_GLISTIN_DEMs](https://github.com/nasa/resample_GLISTIN_DEMs) topic: pushed_at:2023-06 star:0.0k fork:0.0k 
-- [nasa/RHEAS](https://github.com/nasa/RHEAS) topic: pushed_at:2023-08 star:0.1k fork:0.1k Regional Hydrologic Extremes Assessment System
+- [nasa/RHEAS](https://github.com/nasa/RHEAS) topic: pushed_at:2026-11 star:0.1k fork:0.1k Regional Hydrologic Extremes Assessment System
 - [nasa/ROSES-Compliance-Checking-Tools](https://github.com/nasa/ROSES-Compliance-Checking-Tools) topic: pushed_at:2026-05 star:0.0k fork:0.0k 
 - [nasa/RtRetrievalFrameworkDoc](https://github.com/nasa/RtRetrievalFrameworkDoc) topic: pushed_at:2017-02 star:0.0k fork:0.0k 
 - [nasa/SALaD](https://github.com/nasa/SALaD) topic: pushed_at:2021-11 star:0.0k fork:0.0k SALaD (Semi-Automatic Landslide Detection) is a landslide mapping system. SALaD utilizes Object-based Image Analysis and Random Forest to map landslides. It requires optical imagery, a DEM, corner coordinates of a training area, and manually mapped landslides within the training area. The code is built to run primarily on a Linux.
@@ -766,7 +766,7 @@
 
 ## R
 
-- [nasa/GeneLab_AmpliconSeq_Workflow](https://github.com/nasa/GeneLab_AmpliconSeq_Workflow) topic:amplicon-sequencing,genelab,genomics,microbiome,workflow pushed_at:2026-07 star:0.0k fork:0.0k Nextflow implementation of the GeneLab Amplicon Sequencing data processing pipeline.
+- [nasa/GeneLab_AmpliconSeq_Workflow](https://github.com/nasa/GeneLab_AmpliconSeq_Workflow) topic:amplicon-sequencing,genelab,genomics,microbiome,workflow pushed_at:2026-11 star:0.0k fork:0.0k Nextflow implementation of the GeneLab Amplicon Sequencing data processing pipeline.
 - [nasa/GeoNEXTools](https://github.com/nasa/GeoNEXTools) topic: pushed_at:2025-11 star:0.0k fork:0.0k 
 - [nasa/NASAaccess](https://github.com/nasa/NASAaccess) topic: pushed_at:2024-01 star:0.1k fork:0.0k NASAaccess is R package that can generate gridded ascii tables of climate (CIMP5) and weather data (GPM, TRMM, GLDAS) needed to drive various hydrological models (e.g., SWAT, VIC, RHESSys, ..etc)
 - [nasa/OED-with-NN-surrogates](https://github.com/nasa/OED-with-NN-surrogates) topic: pushed_at:2021-08 star:0.0k fork:0.0k 
@@ -786,7 +786,7 @@
 ## Rust
 
 - [nasa/spacewasm](https://github.com/nasa/spacewasm) topic:embedded-systems,flight-software,webassembly pushed_at:2026-11 star:1.6k fork:0.1k A flight-compliant WebAssembly interpreter.
-- [nasa/wavepool](https://github.com/nasa/wavepool) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
+- [nasa/wavepool](https://github.com/nasa/wavepool) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 
 ## SCSS
 
@@ -812,17 +812,17 @@
 
 ## TypeScript
 
-- [nasa/aegis](https://github.com/nasa/aegis) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
+- [nasa/aegis](https://github.com/nasa/aegis) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
 - [nasa/cmr-stac](https://github.com/nasa/cmr-stac) topic: pushed_at:2026-11 star:0.1k fork:0.0k 
 - [nasa/coda](https://github.com/nasa/coda) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/daa-displays](https://github.com/nasa/daa-displays) topic: pushed_at:2025-09 star:0.0k fork:0.0k 
 - [nasa/DANTi](https://github.com/nasa/DANTi) topic: pushed_at:2024-12 star:0.0k fork:0.0k DANTi: Detect and Avoid application for Manned Aviation
 - [nasa/earthdata-download](https://github.com/nasa/earthdata-download) topic:hacktoberfest pushed_at:2026-09 star:0.1k fork:0.0k Download your Earth science data with only one click
 - [nasa/esdis-data-catalog](https://github.com/nasa/esdis-data-catalog) topic: pushed_at:2026-11 star:0.0k fork:0.0k A simplified search interface for NASA's CMR Data Catalog
-- [nasa/gesdisc-meditor](https://github.com/nasa/gesdisc-meditor) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
+- [nasa/gesdisc-meditor](https://github.com/nasa/gesdisc-meditor) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/harmony](https://github.com/nasa/harmony) topic: pushed_at:2026-11 star:0.1k fork:0.1k Application for providing services for Earth observation data in the cloud using standards-based APIs
 - [nasa/hermes](https://github.com/nasa/hermes) topic:commanding,flight-software,ground-station,telemetry pushed_at:2026-11 star:0.1k fork:0.0k A lightweight extensible spacecraft commanding & telemetry processing framework
-- [nasa/openmct-build](https://github.com/nasa/openmct-build) topic: pushed_at:2026-08 star:0.0k fork:0.0k 
+- [nasa/openmct-build](https://github.com/nasa/openmct-build) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/spotthestation](https://github.com/nasa/spotthestation) topic: pushed_at:2026-07 star:0.0k fork:0.0k Spot The Station Application Code Rep
 - [nasa/terra-ui-components](https://github.com/nasa/terra-ui-components) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [nasa/vscode-pvs](https://github.com/nasa/vscode-pvs) topic: pushed_at:2026-11 star:0.1k fork:0.0k LAR-19642-1: Visual Studio Code Extension for PVS

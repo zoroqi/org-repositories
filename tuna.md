@@ -118,7 +118,7 @@
 
 ## Rust
 
-- [tuna/tunasync-monitor](https://github.com/tuna/tunasync-monitor) topic: pushed_at:2026-08 star:0.0k fork:0.0k 
+- [tuna/tunasync-monitor](https://github.com/tuna/tunasync-monitor) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 
 ## TeX
 

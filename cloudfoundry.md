@@ -60,7 +60,7 @@
 - [cloudfoundry/azure-application-insights-cnb](https://github.com/cloudfoundry/azure-application-insights-cnb) topic: pushed_at:2020-02 star:0.0k fork:0.0k 
 - [cloudfoundry/backup-and-restore-sdk-release](https://github.com/cloudfoundry/backup-and-restore-sdk-release) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [cloudfoundry/bbl-state-resource](https://github.com/cloudfoundry/bbl-state-resource) topic:bbl,bosh,concourse,concourse-ci,concourse-resource,golang pushed_at:2026-10 star:0.0k fork:0.0k a concourse resource for manipulating bbl states
-- [cloudfoundry/bbs](https://github.com/cloudfoundry/bbs) topic:cff-wg-app-runtime-platform pushed_at:2026-11 star:0.0k fork:0.1k Internal API to access the database for Diego.
+- [cloudfoundry/bbs](https://github.com/cloudfoundry/bbs) topic:cff-wg-app-runtime-platform pushed_at:2026-12 star:0.0k fork:0.1k Internal API to access the database for Diego.
 - [cloudfoundry/benchmarkbbs](https://github.com/cloudfoundry/benchmarkbbs) topic:cff-wg-app-runtime-platform pushed_at:2023-06 star:0.0k fork:0.0k Diego BBS Benchmark
 - [cloudfoundry/binary-builder](https://github.com/cloudfoundry/binary-builder) topic: pushed_at:2026-11 star:0.0k fork:0.0k Builds binaries against the rootfs of your choice.
 - [cloudfoundry/binary-buildpack](https://github.com/cloudfoundry/binary-buildpack) topic:v2b pushed_at:2026-10 star:0.0k fork:0.0k Deploy binaries to Cloud Foundry
@@ -94,14 +94,14 @@
 - [cloudfoundry/bosh-utils](https://github.com/cloudfoundry/bosh-utils) topic: pushed_at:2026-11 star:0.0k fork:0.0k Generic packages extracted from bosh-agent and bosh-init
 - [cloudfoundry/bosh-virtualbox-cpi-release](https://github.com/cloudfoundry/bosh-virtualbox-cpi-release) topic: pushed_at:2026-11 star:0.0k fork:0.0k BOSH VirtualBox CPI
 - [cloudfoundry/bosh-warden-cpi-release](https://github.com/cloudfoundry/bosh-warden-cpi-release) topic: pushed_at:2026-11 star:0.0k fork:0.0k BOSH Garden (used to be Warden) CPI
-- [cloudfoundry/bosh-windows-stemcell-builder](https://github.com/cloudfoundry/bosh-windows-stemcell-builder) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
+- [cloudfoundry/bosh-windows-stemcell-builder](https://github.com/cloudfoundry/bosh-windows-stemcell-builder) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
 - [cloudfoundry/bosh_exporter](https://github.com/cloudfoundry/bosh_exporter) topic:bosh,cloud-foundry,metrics,prometheus pushed_at:2026-11 star:0.0k fork:0.0k BOSH Prometheus Exporter
 - [cloudfoundry/bpm-release](https://github.com/cloudfoundry/bpm-release) topic:bosh,bosh-addon,containers,security pushed_at:2026-11 star:0.0k fork:0.0k isolated bosh jobs
 - [cloudfoundry/brokerapi](https://github.com/cloudfoundry/brokerapi) topic: pushed_at:2026-11 star:0.1k fork:0.1k A Go package for implementing the V2 Open Service Broker API
 - [cloudfoundry/build-system-cnb](https://github.com/cloudfoundry/build-system-cnb) topic: pushed_at:2020-03 star:0.0k fork:0.0k 
 - [cloudfoundry/buildpack-acceptance-tests](https://github.com/cloudfoundry/buildpack-acceptance-tests) topic: pushed_at:2022-01 star:0.0k fork:0.0k 
 - [cloudfoundry/buildpackapplifecycle](https://github.com/cloudfoundry/buildpackapplifecycle) topic: pushed_at:2026-05 star:0.0k fork:0.0k The bit that takes some bits, mashes them together with other bits, and produces a new bit
-- [cloudfoundry/buildpacks-ci](https://github.com/cloudfoundry/buildpacks-ci) topic: pushed_at:2026-11 star:0.0k fork:0.0k Concourse CI pipelines for the buildpacks team
+- [cloudfoundry/buildpacks-ci](https://github.com/cloudfoundry/buildpacks-ci) topic: pushed_at:2026-11 star:0.0k fork:0.1k Concourse CI pipelines for the buildpacks team
 - [cloudfoundry/bytefmt](https://github.com/cloudfoundry/bytefmt) topic:cff-wg-app-runtime-platform pushed_at:2026-11 star:0.2k fork:0.0k Human readable byte formatter
 - [cloudfoundry/cacheddownloader](https://github.com/cloudfoundry/cacheddownloader) topic:cff-wg-app-runtime-platform pushed_at:2026-06 star:0.0k fork:0.0k A cached HTTP blob downloader
 - [cloudfoundry/capi-bara-tests](https://github.com/cloudfoundry/capi-bara-tests) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
@@ -122,7 +122,7 @@
 - [cloudfoundry/cf-mysql-release](https://github.com/cloudfoundry/cf-mysql-release) topic: pushed_at:2022-09 star:0.1k fork:0.1k Cloud Foundry MySQL Release
 - [cloudfoundry/cf-networking-helpers](https://github.com/cloudfoundry/cf-networking-helpers) topic:cff-wg-app-runtime-platform pushed_at:2026-11 star:0.0k fork:0.0k Shared libraries for the CF Networking team
 - [cloudfoundry/cf-networking-release](https://github.com/cloudfoundry/cf-networking-release) topic:bosh-release,cff-wg-app-runtime-platform,container-networking,networking pushed_at:2026-11 star:0.1k fork:0.1k Container Networking for CloudFoundry
-- [cloudfoundry/cf-performance-tests](https://github.com/cloudfoundry/cf-performance-tests) topic: pushed_at:2026-09 star:0.0k fork:0.0k 
+- [cloudfoundry/cf-performance-tests](https://github.com/cloudfoundry/cf-performance-tests) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [cloudfoundry/cf-routing-test-helpers](https://github.com/cloudfoundry/cf-routing-test-helpers) topic: pushed_at:2025-02 star:0.0k fork:0.0k 
 - [cloudfoundry/cf-smoke-tests](https://github.com/cloudfoundry/cf-smoke-tests) topic:cff-wg-app-runtime-deployments pushed_at:2026-11 star:0.0k fork:0.0k Smoke tests for CloudFoundry that are safe to run in a production environment
 - [cloudfoundry/cf-tcp-router](https://github.com/cloudfoundry/cf-tcp-router) topic:cff-wg-app-runtime-platform pushed_at:2025-02 star:0.0k fork:0.0k TCP Router repository for Cloud Foundry
@@ -147,18 +147,18 @@
 - [cloudfoundry/cpu-entitlement-admin-plugin](https://github.com/cloudfoundry/cpu-entitlement-admin-plugin) topic:cff-wg-app-runtime-platform pushed_at:2024-09 star:0.0k fork:0.0k 
 - [cloudfoundry/cpu-entitlement-plugin](https://github.com/cloudfoundry/cpu-entitlement-plugin) topic:cff-wg-app-runtime-platform pushed_at:2024-09 star:0.0k fork:0.0k 
 - [cloudfoundry/credhub-acceptance-tests](https://github.com/cloudfoundry/credhub-acceptance-tests) topic:bosh,cloudfoundry,credential-manager,credhub pushed_at:2026-11 star:0.0k fork:0.0k This repo provides acceptance tests for CredHub
-- [cloudfoundry/credhub-cli](https://github.com/cloudfoundry/credhub-cli) topic:bosh,cf-extensions,cloudfoundry,credential-manager,credhub pushed_at:2026-11 star:0.0k fork:0.0k CredHub CLI provides a command line interface to interact with CredHub servers
+- [cloudfoundry/credhub-cli](https://github.com/cloudfoundry/credhub-cli) topic:bosh,cf-extensions,cloudfoundry,credential-manager,credhub pushed_at:2026-11 star:0.0k fork:0.1k CredHub CLI provides a command line interface to interact with CredHub servers
 - [cloudfoundry/credhub-perf-release](https://github.com/cloudfoundry/credhub-perf-release) topic: pushed_at:2017-09 star:0.0k fork:0.0k 
 - [cloudfoundry/csb-brokerpak-aws](https://github.com/cloudfoundry/csb-brokerpak-aws) topic:cff-wg-service-management pushed_at:2026-11 star:0.0k fork:0.0k 
 - [cloudfoundry/csb-brokerpak-azure](https://github.com/cloudfoundry/csb-brokerpak-azure) topic:cff-wg-service-management pushed_at:2026-11 star:0.0k fork:0.0k 
 - [cloudfoundry/csb-brokerpak-gcp](https://github.com/cloudfoundry/csb-brokerpak-gcp) topic:cff-wg-service-management pushed_at:2026-11 star:0.0k fork:0.0k 
 - [cloudfoundry/dagger](https://github.com/cloudfoundry/dagger) topic: pushed_at:2023-07 star:0.0k fork:0.0k 
 - [cloudfoundry/debug-cnb](https://github.com/cloudfoundry/debug-cnb) topic: pushed_at:2020-02 star:0.0k fork:0.0k 
-- [cloudfoundry/debugserver](https://github.com/cloudfoundry/debugserver) topic:cff-wg-app-runtime-platform pushed_at:2026-11 star:0.0k fork:0.0k 
+- [cloudfoundry/debugserver](https://github.com/cloudfoundry/debugserver) topic:cff-wg-app-runtime-platform pushed_at:2026-12 star:0.0k fork:0.0k 
 - [cloudfoundry/dependachore](https://github.com/cloudfoundry/dependachore) topic: pushed_at:2023-06 star:0.0k fork:0.0k 
-- [cloudfoundry/diego-db-helpers](https://github.com/cloudfoundry/diego-db-helpers) topic: pushed_at:2026-11 star:0.0k fork:0.0k DB Helpers Shared by BBS + Locket
-- [cloudfoundry/diego-logging-client](https://github.com/cloudfoundry/diego-logging-client) topic:cff-wg-app-runtime-platform pushed_at:2026-11 star:0.0k fork:0.0k 
-- [cloudfoundry/diego-release](https://github.com/cloudfoundry/diego-release) topic:cff-wg-app-runtime-platform pushed_at:2026-11 star:0.2k fork:0.2k BOSH Release for Diego
+- [cloudfoundry/diego-db-helpers](https://github.com/cloudfoundry/diego-db-helpers) topic: pushed_at:2026-12 star:0.0k fork:0.0k DB Helpers Shared by BBS + Locket
+- [cloudfoundry/diego-logging-client](https://github.com/cloudfoundry/diego-logging-client) topic:cff-wg-app-runtime-platform pushed_at:2026-12 star:0.0k fork:0.0k 
+- [cloudfoundry/diego-release](https://github.com/cloudfoundry/diego-release) topic:cff-wg-app-runtime-platform pushed_at:2026-12 star:0.2k fork:0.2k BOSH Release for Diego
 - [cloudfoundry/diego-ssh](https://github.com/cloudfoundry/diego-ssh) topic: pushed_at:2025-09 star:0.0k fork:0.0k Access Diego containers with ssh
 - [cloudfoundry/diego-stress-tests](https://github.com/cloudfoundry/diego-stress-tests) topic: pushed_at:2023-06 star:0.0k fork:0.0k Diego Stress Tests
 - [cloudfoundry/diego-upgrade-stability-tests](https://github.com/cloudfoundry/diego-upgrade-stability-tests) topic: pushed_at:2021-08 star:0.0k fork:0.0k 
@@ -168,9 +168,9 @@
 - [cloudfoundry/dist-zip-cnb](https://github.com/cloudfoundry/dist-zip-cnb) topic: pushed_at:2020-02 star:0.0k fork:0.0k 
 - [cloudfoundry/docker_driver_integration_tests](https://github.com/cloudfoundry/docker_driver_integration_tests) topic: pushed_at:2024-08 star:0.0k fork:0.0k 
 - [cloudfoundry/dockerapplifecycle](https://github.com/cloudfoundry/dockerapplifecycle) topic: pushed_at:2025-09 star:0.0k fork:0.0k Code that runs inside of containers, for docker-based apps
-- [cloudfoundry/dockerdriver](https://github.com/cloudfoundry/dockerdriver) topic:cff-wg-app-runtime-platform pushed_at:2026-11 star:0.0k fork:0.0k 
+- [cloudfoundry/dockerdriver](https://github.com/cloudfoundry/dockerdriver) topic:cff-wg-app-runtime-platform pushed_at:2026-12 star:0.0k fork:0.0k 
 - [cloudfoundry/dontpanic](https://github.com/cloudfoundry/dontpanic) topic:cff-wg-app-runtime-platform pushed_at:2026-09 star:0.0k fork:0.0k system data collector for disaster-struck garden vms
-- [cloudfoundry/dotnet-core-buildpack](https://github.com/cloudfoundry/dotnet-core-buildpack) topic:v2b pushed_at:2026-11 star:0.1k fork:0.1k Cloud Foundry buildpack for .NET Core on Linux
+- [cloudfoundry/dotnet-core-buildpack](https://github.com/cloudfoundry/dotnet-core-buildpack) topic:v2b pushed_at:2026-12 star:0.1k fork:0.1k Cloud Foundry buildpack for .NET Core on Linux
 - [cloudfoundry/dropsonde](https://github.com/cloudfoundry/dropsonde) topic: pushed_at:2023-05 star:0.0k fork:0.0k Go library to collect and emit metric and logging data from CF components.
 - [cloudfoundry/durationjson](https://github.com/cloudfoundry/durationjson) topic:cff-wg-app-runtime-platform pushed_at:2026-11 star:0.0k fork:0.0k 
 - [cloudfoundry/ecrhelper](https://github.com/cloudfoundry/ecrhelper) topic:cff-wg-app-runtime-platform pushed_at:2025-09 star:0.0k fork:0.0k 
@@ -228,7 +228,7 @@
 - [cloudfoundry/istio-scaling](https://github.com/cloudfoundry/istio-scaling) topic: pushed_at:2020-09 star:0.0k fork:0.0k 
 - [cloudfoundry/java-buildpack](https://github.com/cloudfoundry/java-buildpack) topic:buildpack,cloud-foundry,java,java-buildpack pushed_at:2026-11 star:0.5k fork:2.5k Cloud Foundry buildpack for running Java applications
 - [cloudfoundry/java-buildpack-dependency-builder](https://github.com/cloudfoundry/java-buildpack-dependency-builder) topic:cloud-foundry,java-buildpack pushed_at:2026-01 star:0.0k fork:0.0k Automated building and publication of Java Buildpack dependency artifacts
-- [cloudfoundry/java-buildpack-memory-calculator](https://github.com/cloudfoundry/java-buildpack-memory-calculator) topic: pushed_at:2024-02 star:0.7k fork:0.1k Cloud Foundry JVM Memory Calculator
+- [cloudfoundry/java-buildpack-memory-calculator](https://github.com/cloudfoundry/java-buildpack-memory-calculator) topic: pushed_at:2026-11 star:0.7k fork:0.1k Cloud Foundry JVM Memory Calculator
 - [cloudfoundry/jdbc-cnb](https://github.com/cloudfoundry/jdbc-cnb) topic: pushed_at:2020-03 star:0.0k fork:0.0k 
 - [cloudfoundry/jmx-cnb](https://github.com/cloudfoundry/jmx-cnb) topic: pushed_at:2020-02 star:0.0k fork:0.0k 
 - [cloudfoundry/jsonry](https://github.com/cloudfoundry/jsonry) topic: pushed_at:2026-11 star:0.0k fork:0.0k A Go library and notation for converting between a Go struct and JSON
@@ -244,7 +244,7 @@
 - [cloudfoundry/libcfbuildpack](https://github.com/cloudfoundry/libcfbuildpack) topic: pushed_at:2020-04 star:0.0k fork:0.0k 
 - [cloudfoundry/localdriver](https://github.com/cloudfoundry/localdriver) topic:cff-wg-app-runtime-platform pushed_at:2025-09 star:0.0k fork:0.0k 
 - [cloudfoundry/localip](https://github.com/cloudfoundry/localip) topic:cff-wg-app-runtime-platform pushed_at:2026-11 star:0.0k fork:0.0k 
-- [cloudfoundry/locket](https://github.com/cloudfoundry/locket) topic:cff-wg-app-runtime-platform pushed_at:2026-11 star:0.0k fork:0.0k 
+- [cloudfoundry/locket](https://github.com/cloudfoundry/locket) topic:cff-wg-app-runtime-platform pushed_at:2026-12 star:0.0k fork:0.0k 
 - [cloudfoundry/log-cache](https://github.com/cloudfoundry/log-cache) topic:cloud-foundry,golang pushed_at:2020-07 star:0.0k fork:0.0k Archived: Now bundled in https://github.com/cloudfoundry/log-cache-release
 - [cloudfoundry/log-cache-acceptance-tests](https://github.com/cloudfoundry/log-cache-acceptance-tests) topic: pushed_at:2019-07 star:0.0k fork:0.0k 
 - [cloudfoundry/log-cache-acceptance-tests-release](https://github.com/cloudfoundry/log-cache-acceptance-tests-release) topic: pushed_at:2020-10 star:0.0k fork:0.0k 
@@ -256,7 +256,7 @@
 - [cloudfoundry/loggregator](https://github.com/cloudfoundry/loggregator) topic:cloudfoundry,grpc,logging,real-time pushed_at:2019-12 star:0.1k fork:0.0k Archived: Now bundled in https://github.com/cloudfoundry/loggregator-release
 - [cloudfoundry/loggregator-agent](https://github.com/cloudfoundry/loggregator-agent) topic: pushed_at:2020-02 star:0.0k fork:0.0k Archived: Now bundled in https://github.com/cloudfoundry/loggregator-agent-release
 - [cloudfoundry/loggregator-agent-release](https://github.com/cloudfoundry/loggregator-agent-release) topic:cff-wg-app-runtime-platform pushed_at:2026-11 star:0.0k fork:0.0k 
-- [cloudfoundry/loggregator-release](https://github.com/cloudfoundry/loggregator-release) topic:cff-wg-app-runtime-platform pushed_at:2026-11 star:0.2k fork:0.1k Cloud Native Logging
+- [cloudfoundry/loggregator-release](https://github.com/cloudfoundry/loggregator-release) topic:cff-wg-app-runtime-platform pushed_at:2026-11 star:0.2k fork:0.2k Cloud Native Logging
 - [cloudfoundry/loggregator-tools](https://github.com/cloudfoundry/loggregator-tools) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [cloudfoundry/mapfs](https://github.com/cloudfoundry/mapfs) topic:cff-wg-service-management pushed_at:2024-09 star:0.0k fork:0.0k 
 - [cloudfoundry/mapfs-release](https://github.com/cloudfoundry/mapfs-release) topic:cff-wg-service-management pushed_at:2026-07 star:0.0k fork:0.0k BOSH release with mapfs, allows uid/gid mapping at the path
@@ -267,14 +267,14 @@
 - [cloudfoundry/multiapps-cli-plugin](https://github.com/cloudfoundry/multiapps-cli-plugin) topic: pushed_at:2026-11 star:0.1k fork:0.0k A CLI plugin for Multi-Target Application (MTA) operations in Cloud Foundry
 - [cloudfoundry/multierror](https://github.com/cloudfoundry/multierror) topic: pushed_at:2025-02 star:0.0k fork:0.0k 
 - [cloudfoundry/mysql-backup-release](https://github.com/cloudfoundry/mysql-backup-release) topic: pushed_at:2024-04 star:0.0k fork:0.0k 
-- [cloudfoundry/mysql-monitoring-release](https://github.com/cloudfoundry/mysql-monitoring-release) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
+- [cloudfoundry/mysql-monitoring-release](https://github.com/cloudfoundry/mysql-monitoring-release) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
 - [cloudfoundry/netplugin-shim](https://github.com/cloudfoundry/netplugin-shim) topic:cff-wg-app-runtime-platform pushed_at:2024-04 star:0.0k fork:0.0k 
 - [cloudfoundry/nfs-volume-release](https://github.com/cloudfoundry/nfs-volume-release) topic:bosh,cff-wg-service-management,cloudfoundry,diego,nfs-server,nfs-service pushed_at:2026-11 star:0.0k fork:0.0k 
 - [cloudfoundry/nfsbroker](https://github.com/cloudfoundry/nfsbroker) topic:cff-wg-service-management pushed_at:2024-09 star:0.0k fork:0.0k 
 - [cloudfoundry/nfsv3driver](https://github.com/cloudfoundry/nfsv3driver) topic:cff-wg-service-management pushed_at:2024-09 star:0.0k fork:0.0k 
-- [cloudfoundry/nginx-buildpack](https://github.com/cloudfoundry/nginx-buildpack) topic:v2b pushed_at:2026-10 star:0.0k fork:0.1k Cloud Foundry buildpack that provides NGINX
+- [cloudfoundry/nginx-buildpack](https://github.com/cloudfoundry/nginx-buildpack) topic:v2b pushed_at:2026-11 star:0.0k fork:0.1k Cloud Foundry buildpack that provides NGINX
 - [cloudfoundry/noaa](https://github.com/cloudfoundry/noaa) topic: pushed_at:2026-11 star:0.0k fork:0.0k NOAA is a client library to consume metric and log messages from Doppler.
-- [cloudfoundry/nodejs-buildpack](https://github.com/cloudfoundry/nodejs-buildpack) topic:v2b pushed_at:2026-11 star:0.2k fork:0.4k Cloud Foundry buildpack for Node.js
+- [cloudfoundry/nodejs-buildpack](https://github.com/cloudfoundry/nodejs-buildpack) topic:v2b pushed_at:2026-12 star:0.2k fork:0.4k Cloud Foundry buildpack for Node.js
 - [cloudfoundry/nodejs-compat-cnb](https://github.com/cloudfoundry/nodejs-compat-cnb) topic: pushed_at:2020-11 star:0.0k fork:0.0k 
 - [cloudfoundry/noisy-neighbor-nozzle](https://github.com/cloudfoundry/noisy-neighbor-nozzle) topic: pushed_at:2020-01 star:0.0k fork:0.0k A nozzle and CLI tool for identifying high volume log producing applications
 - [cloudfoundry/notifications](https://github.com/cloudfoundry/notifications) topic: pushed_at:2024-12 star:0.0k fork:0.0k The notifications service component of Cloud Foundry
@@ -298,10 +298,10 @@
 - [cloudfoundry/routing-acceptance-tests](https://github.com/cloudfoundry/routing-acceptance-tests) topic:cff-wg-app-runtime-platform pushed_at:2025-02 star:0.0k fork:0.0k 
 - [cloudfoundry/routing-api](https://github.com/cloudfoundry/routing-api) topic:cff-wg-app-runtime-platform pushed_at:2026-11 star:0.0k fork:0.0k 
 - [cloudfoundry/routing-api-cli](https://github.com/cloudfoundry/routing-api-cli) topic:cff-wg-app-runtime-platform pushed_at:2025-02 star:0.0k fork:0.0k 
-- [cloudfoundry/routing-info](https://github.com/cloudfoundry/routing-info) topic:cff-wg-app-runtime-platform pushed_at:2026-11 star:0.0k fork:0.0k Routing information helpers for CF / Diego
+- [cloudfoundry/routing-info](https://github.com/cloudfoundry/routing-info) topic:cff-wg-app-runtime-platform pushed_at:2026-12 star:0.0k fork:0.0k Routing information helpers for CF / Diego
 - [cloudfoundry/routing-release](https://github.com/cloudfoundry/routing-release) topic:bosh-release,cff-wg-app-runtime-platform,cloudfoundry,routing-release pushed_at:2026-11 star:0.2k fork:0.1k This is the BOSH release for cloud foundry routers
 - [cloudfoundry/routing-sample-apps](https://github.com/cloudfoundry/routing-sample-apps) topic: pushed_at:2018-08 star:0.0k fork:0.0k 
-- [cloudfoundry/ruby-buildpack](https://github.com/cloudfoundry/ruby-buildpack) topic:v2b pushed_at:2026-11 star:0.1k fork:0.2k Cloud Foundry buildpack for Ruby, Sinatra and Rails
+- [cloudfoundry/ruby-buildpack](https://github.com/cloudfoundry/ruby-buildpack) topic:v2b pushed_at:2026-12 star:0.1k fork:0.2k Cloud Foundry buildpack for Ruby, Sinatra and Rails
 - [cloudfoundry/runtime-ci](https://github.com/cloudfoundry/runtime-ci) topic:cff-wg-app-runtime-deployments pushed_at:2026-11 star:0.0k fork:0.0k 
 - [cloudfoundry/runtimeschema](https://github.com/cloudfoundry/runtimeschema) topic: pushed_at:2024-05 star:0.0k fork:0.0k Shared golang schema for runtime
 - [cloudfoundry/sample-http-app](https://github.com/cloudfoundry/sample-http-app) topic: pushed_at:2023-12 star:0.0k fork:0.0k 
@@ -365,11 +365,11 @@
 
 ## Go Template
 
-- [cloudfoundry/kind-deployment](https://github.com/cloudfoundry/kind-deployment) topic: pushed_at:2026-11 star:0.0k fork:0.0k Deploying Cloud Foundry on a local kind cluster
+- [cloudfoundry/k8s-deployment](https://github.com/cloudfoundry/k8s-deployment) topic: pushed_at:2026-11 star:0.0k fork:0.0k Deploying Cloud Foundry on a local kind cluster
 
 ## HCL
 
-- [cloudfoundry/app-runtime-deployments-infrastructure](https://github.com/cloudfoundry/app-runtime-deployments-infrastructure) topic:cff-wg-app-runtime-deployments pushed_at:2026-05 star:0.0k fork:0.0k Infrastructure as Code for the App Runtime Deployments Working Group
+- [cloudfoundry/app-runtime-deployments-infrastructure](https://github.com/cloudfoundry/app-runtime-deployments-infrastructure) topic:cff-wg-app-runtime-deployments pushed_at:2026-11 star:0.0k fork:0.0k Infrastructure as Code for the App Runtime Deployments Working Group
 - [cloudfoundry/app-runtime-interfaces-infrastructure](https://github.com/cloudfoundry/app-runtime-interfaces-infrastructure) topic: pushed_at:2026-11 star:0.0k fork:0.0k Infrastructure as Code for the App Runtime Interfaces Working Group
 - [cloudfoundry/bosh-cpi-certification](https://github.com/cloudfoundry/bosh-cpi-certification) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [cloudfoundry/routing-concourse](https://github.com/cloudfoundry/routing-concourse) topic: pushed_at:2026-05 star:0.0k fork:0.0k Concourse CI for CF Routing Components
@@ -379,7 +379,7 @@
 - [cloudfoundry/agentic-runtime-notes](https://github.com/cloudfoundry/agentic-runtime-notes) topic: pushed_at:2026-11 star:0.0k fork:0.0k Research notes, design documents, and RFCs for the Agentic Runtime Working Group
 - [cloudfoundry/bosh-backup-and-restore-test-releases](https://github.com/cloudfoundry/bosh-backup-and-restore-test-releases) topic: pushed_at:2026-11 star:0.0k fork:0.0k Test Releases for bosh-backup-and-restore
 - [cloudfoundry/cf-networking-onboarding](https://github.com/cloudfoundry/cf-networking-onboarding) topic: pushed_at:2025-05 star:0.0k fork:0.0k Onboarding materials for new contributors in the routing/networking area of CF
-- [cloudfoundry/cf-performance-tests-release](https://github.com/cloudfoundry/cf-performance-tests-release) topic: pushed_at:2026-09 star:0.0k fork:0.0k BOSH errand for running cf-performance-tests
+- [cloudfoundry/cf-performance-tests-release](https://github.com/cloudfoundry/cf-performance-tests-release) topic: pushed_at:2026-11 star:0.0k fork:0.0k BOSH errand for running cf-performance-tests
 - [cloudfoundry/cf-smoke-tests-release](https://github.com/cloudfoundry/cf-smoke-tests-release) topic:cff-wg-app-runtime-deployments pushed_at:2026-11 star:0.0k fork:0.0k 
 - [cloudfoundry/cli-docs-scripts](https://github.com/cloudfoundry/cli-docs-scripts) topic: pushed_at:2021-10 star:0.0k fork:0.0k 
 - [cloudfoundry/developer-training-class-site](https://github.com/cloudfoundry/developer-training-class-site) topic: pushed_at:2018-11 star:0.0k fork:0.0k 
@@ -387,7 +387,7 @@
 - [cloudfoundry/docs-bbr](https://github.com/cloudfoundry/docs-bbr) topic: pushed_at:2026-07 star:0.0k fork:0.0k 
 - [cloudfoundry/docs-book-cloudfoundry](https://github.com/cloudfoundry/docs-book-cloudfoundry) topic: pushed_at:2026-11 star:0.1k fork:0.1k The bookbinder repository for open source Cloud Foundry documentation
 - [cloudfoundry/docs-bosh](https://github.com/cloudfoundry/docs-bosh) topic: pushed_at:2026-11 star:0.0k fork:0.3k The docs repo for BOSH
-- [cloudfoundry/docs-buildpacks](https://github.com/cloudfoundry/docs-buildpacks) topic: pushed_at:2026-10 star:0.0k fork:0.1k 
+- [cloudfoundry/docs-buildpacks](https://github.com/cloudfoundry/docs-buildpacks) topic: pushed_at:2026-11 star:0.0k fork:0.1k 
 - [cloudfoundry/docs-cf-admin](https://github.com/cloudfoundry/docs-cf-admin) topic: pushed_at:2026-11 star:0.0k fork:0.1k A place to put documentation about how to operate your Cloud Foundry deployment using the command line tools bosh and cf
 - [cloudfoundry/docs-cf-cli](https://github.com/cloudfoundry/docs-cf-cli) topic: pushed_at:2026-10 star:0.0k fork:0.1k 
 - [cloudfoundry/docs-cfcr](https://github.com/cloudfoundry/docs-cfcr) topic: pushed_at:2021-02 star:0.0k fork:0.0k This repo contains the content for the CFCR documentation.
@@ -424,9 +424,9 @@
 - [cloudfoundry/java-buildpack-support](https://github.com/cloudfoundry/java-buildpack-support) topic: pushed_at:2023-01 star:0.0k fork:0.0k Supporting functionality for the Java Buildpack
 - [cloudfoundry/java-buildpack-system-test](https://github.com/cloudfoundry/java-buildpack-system-test) topic: pushed_at:2025-08 star:0.0k fork:0.0k System tests for the Java Buildpack
 - [cloudfoundry/java-test-applications](https://github.com/cloudfoundry/java-test-applications) topic: pushed_at:2026-11 star:0.0k fork:0.1k Applications used for testing the Java buildpack
-- [cloudfoundry/multiapps](https://github.com/cloudfoundry/multiapps) topic: pushed_at:2026-11 star:0.0k fork:0.0k Parsers, validators, persistence and utilities for Multi-Target Application (MTA) models.
-- [cloudfoundry/multiapps-controller](https://github.com/cloudfoundry/multiapps-controller) topic: pushed_at:2026-11 star:0.1k fork:0.0k The server side component (controller) for Multi-Target Application (MTA) for Cloud Foundry
-- [cloudfoundry/uaa](https://github.com/cloudfoundry/uaa) topic:java,oauth,oauth2,oauth2-server,oidc,oidc-proxy,oidc-server,openid-connect pushed_at:2026-11 star:1.6k fork:0.8k CloudFoundry User Account and Authentication (UAA) Server
+- [cloudfoundry/multiapps](https://github.com/cloudfoundry/multiapps) topic: pushed_at:2026-12 star:0.0k fork:0.0k Parsers, validators, persistence and utilities for Multi-Target Application (MTA) models.
+- [cloudfoundry/multiapps-controller](https://github.com/cloudfoundry/multiapps-controller) topic: pushed_at:2026-12 star:0.1k fork:0.0k The server side component (controller) for Multi-Target Application (MTA) for Cloud Foundry
+- [cloudfoundry/uaa](https://github.com/cloudfoundry/uaa) topic:java,oauth,oauth2,oauth2-server,oidc,oidc-proxy,oidc-server,openid-connect pushed_at:2026-12 star:1.6k fork:0.8k CloudFoundry User Account and Authentication (UAA) Server
 
 ## JavaScript
 
@@ -463,7 +463,7 @@
 - [cloudfoundry/bosh-compiled-releases-index](https://github.com/cloudfoundry/bosh-compiled-releases-index) topic: pushed_at:2023-12 star:0.0k fork:0.0k 
 - [cloudfoundry/bosh-io-releases-index](https://github.com/cloudfoundry/bosh-io-releases-index) topic: pushed_at:2026-11 star:0.0k fork:0.0k Index of all release assets
 - [cloudfoundry/bosh-io-stemcells-core-index](https://github.com/cloudfoundry/bosh-io-stemcells-core-index) topic: pushed_at:2026-11 star:0.0k fork:0.0k Stemcell index produced by BOSH core team
-- [cloudfoundry/bosh-io-stemcells-cpi-index](https://github.com/cloudfoundry/bosh-io-stemcells-cpi-index) topic: pushed_at:2026-11 star:0.0k fork:0.0k Stemcell index for light stemcells (AWS, GCP, Oracle, ...)
+- [cloudfoundry/bosh-io-stemcells-cpi-index](https://github.com/cloudfoundry/bosh-io-stemcells-cpi-index) topic: pushed_at:2026-12 star:0.0k fork:0.0k Stemcell index for light stemcells (AWS, GCP, Oracle, ...)
 - [cloudfoundry/bosh-io-stemcells-softlayer-index](https://github.com/cloudfoundry/bosh-io-stemcells-softlayer-index) topic: pushed_at:2023-07 star:0.0k fork:0.0k Stemcell index produced by Softlayer CPI team
 - [cloudfoundry/bosh-io-stemcells-windows-index](https://github.com/cloudfoundry/bosh-io-stemcells-windows-index) topic: pushed_at:2026-11 star:0.0k fork:0.0k Stemcell index produced by BOSH Windows team
 - [cloudfoundry/branchprotection-test](https://github.com/cloudfoundry/branchprotection-test) topic: pushed_at:2023-04 star:0.0k fork:0.0k 
@@ -488,13 +488,13 @@
 - [cloudfoundry/java-buildpack-release](https://github.com/cloudfoundry/java-buildpack-release) topic: pushed_at:2026-11 star:0.0k fork:0.0k BOSH release for Java Buildpack
 - [cloudfoundry/loggregator-api](https://github.com/cloudfoundry/loggregator-api) topic: pushed_at:2024-06 star:0.0k fork:0.0k 
 - [cloudfoundry/logos](https://github.com/cloudfoundry/logos) topic: pushed_at:2017-02 star:0.0k fork:0.0k stores CF logos
-- [cloudfoundry/nginx-buildpack-release](https://github.com/cloudfoundry/nginx-buildpack-release) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
+- [cloudfoundry/nginx-buildpack-release](https://github.com/cloudfoundry/nginx-buildpack-release) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [cloudfoundry/nodejs-buildpack-release](https://github.com/cloudfoundry/nodejs-buildpack-release) topic: pushed_at:2026-11 star:0.0k fork:0.0k BOSH release for Node.js Buildpack
 - [cloudfoundry/oss-summit-class](https://github.com/cloudfoundry/oss-summit-class) topic: pushed_at:2018-08 star:0.0k fork:0.0k Lab assets for Cloud Foundry class at Open Source Summit '18 in Vancouver 
-- [cloudfoundry/php-buildpack-release](https://github.com/cloudfoundry/php-buildpack-release) topic: pushed_at:2026-10 star:0.0k fork:0.0k BOSH release for PHP Buildpack
+- [cloudfoundry/php-buildpack-release](https://github.com/cloudfoundry/php-buildpack-release) topic: pushed_at:2026-11 star:0.0k fork:0.0k BOSH release for PHP Buildpack
 - [cloudfoundry/pip-pop](https://github.com/cloudfoundry/pip-pop) topic: pushed_at:2023-05 star:0.0k fork:0.0k 
 - [cloudfoundry/pmc-notes](https://github.com/cloudfoundry/pmc-notes) topic: pushed_at:2021-07 star:0.0k fork:0.1k Agendas and Notes for Cloud Foundry Project Management Committee Meetings
-- [cloudfoundry/public-buildpacks-ci-robots](https://github.com/cloudfoundry/public-buildpacks-ci-robots) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
+- [cloudfoundry/public-buildpacks-ci-robots](https://github.com/cloudfoundry/public-buildpacks-ci-robots) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
 - [cloudfoundry/python-buildpack-release](https://github.com/cloudfoundry/python-buildpack-release) topic: pushed_at:2026-10 star:0.0k fork:0.0k BOSH release for Python Buildpack
 - [cloudfoundry/r-buildpack-release](https://github.com/cloudfoundry/r-buildpack-release) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [cloudfoundry/relint-ci-pools](https://github.com/cloudfoundry/relint-ci-pools) topic:cff-wg-app-runtime-deployments pushed_at:2026-11 star:0.0k fork:0.0k 
@@ -522,7 +522,7 @@
 
 ## Python
 
-- [cloudfoundry/cf-performance-tests-pipeline](https://github.com/cloudfoundry/cf-performance-tests-pipeline) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
+- [cloudfoundry/cf-performance-tests-pipeline](https://github.com/cloudfoundry/cf-performance-tests-pipeline) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
 - [cloudfoundry/community](https://github.com/cloudfoundry/community) topic: pushed_at:2026-11 star:0.1k fork:0.3k Governance and contact information for Cloud Foundry
 - [cloudfoundry/service-fabrik-backup-restore](https://github.com/cloudfoundry/service-fabrik-backup-restore) topic:cff-wg-service-management pushed_at:2024-11 star:0.0k fork:0.0k Service fabrik's library for backup and restore of service instances
 
@@ -553,7 +553,7 @@
 - [cloudfoundry/cfar-logging-acceptance-tests](https://github.com/cloudfoundry/cfar-logging-acceptance-tests) topic: pushed_at:2020-06 star:0.0k fork:0.0k 
 - [cloudfoundry/cflinuxfs2](https://github.com/cloudfoundry/cflinuxfs2) topic: pushed_at:2019-06 star:0.0k fork:0.0k The official Cloud Foundry app container rootfs
 - [cloudfoundry/CLAW](https://github.com/cloudfoundry/CLAW) topic: pushed_at:2026-09 star:0.0k fork:0.0k The CF CLI download redirection web application
-- [cloudfoundry/cloud_controller_ng](https://github.com/cloudfoundry/cloud_controller_ng) topic:cloudfoundry,ruby pushed_at:2026-11 star:0.2k fork:0.4k Cloud Foundry Cloud Controller
+- [cloudfoundry/cloud_controller_ng](https://github.com/cloudfoundry/cloud_controller_ng) topic:cloudfoundry,ruby pushed_at:2026-12 star:0.2k fork:0.4k Cloud Foundry Cloud Controller
 - [cloudfoundry/communitydashboard](https://github.com/cloudfoundry/communitydashboard) topic: pushed_at:2015-03 star:0.0k fork:0.0k 
 - [cloudfoundry/compile-extensions](https://github.com/cloudfoundry/compile-extensions) topic: pushed_at:2021-09 star:0.0k fork:0.0k Bash library which provides extra functions and overrides for Cloud Foundry Buildpack compile scripts.
 - [cloudfoundry/delayed_job_sequel](https://github.com/cloudfoundry/delayed_job_sequel) topic: pushed_at:2017-08 star:0.0k fork:0.0k Sequel backend for Delayed Job
@@ -595,7 +595,7 @@
 - [cloudfoundry/bosh-package-cf-cli-release](https://github.com/cloudfoundry/bosh-package-cf-cli-release) topic:bosh-release,cf-cli,cloud-foundry,cloud-foundry-cli pushed_at:2026-11 star:0.0k fork:0.0k BOSH release of Cloud Foundry CLI
 - [cloudfoundry/bosh-package-golang-release](https://github.com/cloudfoundry/bosh-package-golang-release) topic: pushed_at:2026-11 star:0.0k fork:0.0k Golang release for use with `bosh vendor-package`
 - [cloudfoundry/bosh-package-java-release](https://github.com/cloudfoundry/bosh-package-java-release) topic: pushed_at:2023-08 star:0.0k fork:0.0k Java release for OpenJDK for use with `bosh vendor-package`
-- [cloudfoundry/bosh-package-nginx-release](https://github.com/cloudfoundry/bosh-package-nginx-release) topic: pushed_at:2026-10 star:0.0k fork:0.0k Nginx release for use with `bosh vendor-package`
+- [cloudfoundry/bosh-package-nginx-release](https://github.com/cloudfoundry/bosh-package-nginx-release) topic: pushed_at:2026-11 star:0.0k fork:0.0k Nginx release for use with `bosh vendor-package`
 - [cloudfoundry/bosh-package-python-release](https://github.com/cloudfoundry/bosh-package-python-release) topic: pushed_at:2026-10 star:0.0k fork:0.0k Python release for use with `bosh vendor-package`
 - [cloudfoundry/bosh-package-ruby-release](https://github.com/cloudfoundry/bosh-package-ruby-release) topic: pushed_at:2026-11 star:0.0k fork:0.0k Ruby release for use with `bosh vendor-package`
 - [cloudfoundry/bosh-package-rust-release](https://github.com/cloudfoundry/bosh-package-rust-release) topic: pushed_at:2026-11 star:0.0k fork:0.0k Rust release for use with `bosh vendor-package`
@@ -603,7 +603,7 @@
 - [cloudfoundry/bosh-stemcells-ci](https://github.com/cloudfoundry/bosh-stemcells-ci) topic: pushed_at:2026-04 star:0.0k fork:0.0k 
 - [cloudfoundry/buildpacks-github-config](https://github.com/cloudfoundry/buildpacks-github-config) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
 - [cloudfoundry/capi-ci](https://github.com/cloudfoundry/capi-ci) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
-- [cloudfoundry/capi-dockerfiles](https://github.com/cloudfoundry/capi-dockerfiles) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
+- [cloudfoundry/capi-dockerfiles](https://github.com/cloudfoundry/capi-dockerfiles) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
 - [cloudfoundry/capi-workspace](https://github.com/cloudfoundry/capi-workspace) topic:brewfile,capi,dotfiles,setup,team,workspace,workstation pushed_at:2025-07 star:0.0k fork:0.0k Machine setup for CAPI developers
 - [cloudfoundry/cf-deployment-concourse-tasks](https://github.com/cloudfoundry/cf-deployment-concourse-tasks) topic:cff-wg-app-runtime-deployments pushed_at:2026-11 star:0.0k fork:0.1k 
 - [cloudfoundry/cf-for-k8s](https://github.com/cloudfoundry/cf-for-k8s) topic: pushed_at:2022-08 star:0.3k fork:0.1k The open source deployment manifest for Cloud Foundry on Kubernetes
@@ -649,7 +649,7 @@
 - [cloudfoundry/python-cnb](https://github.com/cloudfoundry/python-cnb) topic: pushed_at:2020-11 star:0.0k fork:0.0k 
 - [cloudfoundry/python-compat-cnb](https://github.com/cloudfoundry/python-compat-cnb) topic: pushed_at:2020-10 star:0.0k fork:0.0k 
 - [cloudfoundry/routing-ci](https://github.com/cloudfoundry/routing-ci) topic: pushed_at:2020-01 star:0.0k fork:0.0k 
-- [cloudfoundry/runtime-ci-pools](https://github.com/cloudfoundry/runtime-ci-pools) topic: pushed_at:2026-11 star:0.0k fork:0.0k Lock pools for the runtime CI
+- [cloudfoundry/runtime-ci-pools](https://github.com/cloudfoundry/runtime-ci-pools) topic: pushed_at:2026-12 star:0.0k fork:0.0k Lock pools for the runtime CI
 - [cloudfoundry/runtime-og-ci](https://github.com/cloudfoundry/runtime-og-ci) topic: pushed_at:2017-03 star:0.0k fork:0.0k 
 - [cloudfoundry/sample-app](https://github.com/cloudfoundry/sample-app) topic: pushed_at:2023-05 star:0.0k fork:0.0k A sample application written in Go used for training purposes
 - [cloudfoundry/service-fabrik-blueprint-boshrelease](https://github.com/cloudfoundry/service-fabrik-blueprint-boshrelease) topic:cff-wg-service-management pushed_at:2024-11 star:0.0k fork:0.0k A boshrelease for service fabrik's blueprint service that is used to try out service-fabrik broker
