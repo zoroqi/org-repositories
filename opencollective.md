@@ -37,16 +37,16 @@
 ## JavaScript
 
 - [opencollective/babel-preset-opencollective](https://github.com/opencollective/babel-preset-opencollective) topic: pushed_at:2021-02 star:0.0k fork:0.0k 
-- [opencollective/contributors-svg](https://github.com/opencollective/contributors-svg) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
+- [opencollective/contributors-svg](https://github.com/opencollective/contributors-svg) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
 - [opencollective/country-currency-emoji-flags](https://github.com/opencollective/country-currency-emoji-flags) topic: pushed_at:2023-12 star:0.0k fork:0.0k Returns Country Flag Emojis Given the Country or Currency Codes
-- [opencollective/documentation](https://github.com/opencollective/documentation) topic: pushed_at:2026-11 star:0.0k fork:0.0k Open Collective documentation
+- [opencollective/documentation](https://github.com/opencollective/documentation) topic: pushed_at:2026-12 star:0.0k fork:0.0k Open Collective documentation
 - [opencollective/encrypt_dir](https://github.com/opencollective/encrypt_dir) topic: pushed_at:2025-01 star:0.0k fork:0.0k Scripts for encrypting and decrypting a dir of folders
-- [opencollective/engineering-reports](https://github.com/opencollective/engineering-reports) topic: pushed_at:2026-11 star:0.0k fork:0.0k Generating reports from the engineering board for Ofico members.
+- [opencollective/engineering-reports](https://github.com/opencollective/engineering-reports) topic: pushed_at:2026-12 star:0.0k fork:0.0k Generating reports from the engineering board for Ofico members.
 - [opencollective/eslint-config-opencollective](https://github.com/opencollective/eslint-config-opencollective) topic: pushed_at:2026-12 star:0.0k fork:0.0k https://www.npmjs.com/package/eslint-config-opencollective
 - [opencollective/express-server-status](https://github.com/opencollective/express-server-status) topic: pushed_at:2018-05 star:0.0k fork:0.0k Get a quick overview of the status of an express server (uptime, version, git sha, stats)
-- [opencollective/graphql-docs-v2](https://github.com/opencollective/graphql-docs-v2) topic: pushed_at:2026-10 star:0.0k fork:0.0k 
+- [opencollective/graphql-docs-v2](https://github.com/opencollective/graphql-docs-v2) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
 - [opencollective/intelligence](https://github.com/opencollective/intelligence) topic: pushed_at:2018-06 star:0.0k fork:0.0k 
-- [opencollective/monorepo](https://github.com/opencollective/monorepo) topic: pushed_at:2026-11 star:0.0k fork:0.0k A monorepository with dev containers & tooling for the entire opencollective stack
+- [opencollective/monorepo](https://github.com/opencollective/monorepo) topic: pushed_at:2026-12 star:0.0k fork:0.0k A monorepository with dev containers & tooling for the entire opencollective stack
 - [opencollective/native](https://github.com/opencollective/native) topic: pushed_at:2018-05 star:0.0k fork:0.0k native app
 - [opencollective/next-issues](https://github.com/opencollective/next-issues) topic: pushed_at:2018-08 star:0.0k fork:0.0k Minimal Next.js applications to highlight bugs or issues.
 - [opencollective/npm-postinstall](https://github.com/opencollective/npm-postinstall) topic: pushed_at:2018-05 star:0.0k fork:0.0k Lightweight npm postinstall message to invite people to donate to your collective
@@ -60,7 +60,7 @@
 - [opencollective/opencollective-postinstall](https://github.com/opencollective/opencollective-postinstall) topic: pushed_at:2023-03 star:0.1k fork:0.0k Prompt your users to donate to your collective after `npm install`
 - [opencollective/opencollective-setup](https://github.com/opencollective/opencollective-setup) topic: pushed_at:2021-08 star:0.0k fork:0.0k CLI tool to setup Open Collective in repositories
 - [opencollective/opencollective-site](https://github.com/opencollective/opencollective-site) topic: pushed_at:2018-05 star:0.0k fork:0.0k New frontend for Opencollective
-- [opencollective/opencollective-watch](https://github.com/opencollective/opencollective-watch) topic: pushed_at:2026-11 star:0.0k fork:0.0k Monitoring HTTP traffic at Open Collective
+- [opencollective/opencollective-watch](https://github.com/opencollective/opencollective-watch) topic: pushed_at:2026-12 star:0.0k fork:0.0k Monitoring HTTP traffic at Open Collective
 - [opencollective/opencollective-website](https://github.com/opencollective/opencollective-website) topic:opencollective,reactjs pushed_at:2018-07 star:0.1k fork:0.0k OpenCollective frontend
 - [opencollective/opencollective-zapier](https://github.com/opencollective/opencollective-zapier) topic:opencollective,zapier pushed_at:2021-02 star:0.0k fork:0.0k ⚠️ DEPRECATED ⚠️ Open Collective legacy Zapier integration
 - [opencollective/presentations](https://github.com/opencollective/presentations) topic: pushed_at:2018-10 star:0.0k fork:0.0k A collection of presentations for internal or external usage.
@@ -77,7 +77,7 @@
 
 ## Kotlin
 
-- [opencollective/belfry-android](https://github.com/opencollective/belfry-android) topic: pushed_at:2026-11 star:0.0k fork:0.0k Belfry for Android: native chat client for a community's belfry (Kotlin, Jetpack Compose)
+- [opencollective/belfry-android](https://github.com/opencollective/belfry-android) topic: pushed_at:2026-12 star:0.0k fork:0.0k Belfry for Android: native chat client for a community's belfry (Kotlin, Jetpack Compose)
 
 ## Less
 
@@ -106,7 +106,7 @@
 - [opencollective/opencollective-lib](https://github.com/opencollective/opencollective-lib) topic: pushed_at:2016-06 star:0.0k fork:0.0k Libraries in common in our repos
 - [opencollective/opensource](https://github.com/opencollective/opensource) topic: pushed_at:2016-07 star:0.0k fork:0.0k This is the Open Source Collective repo. Submit here issues related on how to spend the money and projects/ideas to get funded. 
 - [opencollective/react-currency-input-field](https://github.com/opencollective/react-currency-input-field) topic: pushed_at:2025-04 star:0.0k fork:0.0k React component for an input field
-- [opencollective/renovate-config](https://github.com/opencollective/renovate-config) topic: pushed_at:2026-10 star:0.0k fork:0.0k A shareable config preset for Renovate used in Open Collective. 
+- [opencollective/renovate-config](https://github.com/opencollective/renovate-config) topic: pushed_at:2026-12 star:0.0k fork:0.0k A shareable config preset for Renovate used in Open Collective. 
 - [opencollective/saferouter](https://github.com/opencollective/saferouter) topic: pushed_at:2025-07 star:0.0k fork:0.0k A SAFE module to route transactions to other address based on predefined rules
 - [opencollective/sustainer-resources](https://github.com/opencollective/sustainer-resources) topic: pushed_at:2019-03 star:0.0k fork:0.0k Useful resources for Open Source Sustainers
 - [opencollective/web3](https://github.com/opencollective/web3) topic: pushed_at:2024-11 star:0.0k fork:0.0k open collective, web3 edition
@@ -132,21 +132,21 @@
 - [opencollective/lumatv](https://github.com/opencollective/lumatv) topic: pushed_at:2025-10 star:0.0k fork:0.0k Show on a big screen a slide show of your upcoming events
 - [opencollective/marketing-pages](https://github.com/opencollective/marketing-pages) topic: pushed_at:2025-05 star:0.0k fork:0.0k 
 - [opencollective/monerium-bot](https://github.com/opencollective/monerium-bot) topic: pushed_at:2026-11 star:0.0k fork:0.0k Fetch transactions from Monerium account, post in Discord
-- [opencollective/odoo-web3](https://github.com/opencollective/odoo-web3) topic: pushed_at:2026-11 star:0.0k fork:0.0k sync token transfers to an Odoo Bank Journal
+- [opencollective/odoo-web3](https://github.com/opencollective/odoo-web3) topic: pushed_at:2026-12 star:0.0k fork:0.0k sync token transfers to an Odoo Bank Journal
 - [opencollective/openbunker](https://github.com/opencollective/openbunker) topic: pushed_at:2026-01 star:0.0k fork:0.0k Bunker to onboard members of your community to Nostr
 - [opencollective/opencollective-api](https://github.com/opencollective/opencollective-api) topic:graphql,nodejs,opencollective,postgres pushed_at:2026-12 star:0.5k fork:0.3k Open Collective's API. A GraphQL API powered by Sequelize and PostgreSQL.
-- [opencollective/opencollective-aws-functions](https://github.com/opencollective/opencollective-aws-functions) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
+- [opencollective/opencollective-aws-functions](https://github.com/opencollective/opencollective-aws-functions) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
 - [opencollective/opencollective-bot](https://github.com/opencollective/opencollective-bot) topic:bot,opencollective,probot pushed_at:2021-08 star:0.1k fork:0.0k 🤖 A perfect companion for your Open Collective
 - [opencollective/opencollective-coda](https://github.com/opencollective/opencollective-coda) topic: pushed_at:2023-11 star:0.0k fork:0.0k A pack to access the Open Collective API through Coda.io
 - [opencollective/opencollective-frontend](https://github.com/opencollective/opencollective-frontend) topic:graphql,nextjs,opencollective,react,webpack pushed_at:2026-12 star:0.9k fork:0.5k Open Collective's Frontend. A React app powered by Next.js.
 - [opencollective/opencollective-frontend-template](https://github.com/opencollective/opencollective-frontend-template) topic: pushed_at:2025-10 star:0.0k fork:0.0k Kickstart a new frontend project at Open Collective.
 - [opencollective/opencollective-github-helpers](https://github.com/opencollective/opencollective-github-helpers) topic: pushed_at:2023-01 star:0.0k fork:0.0k An app to help with the maintainance and development tasks of Open Collective internal repositories
-- [opencollective/opencollective-images](https://github.com/opencollective/opencollective-images) topic: pushed_at:2026-11 star:0.1k fork:0.0k Open Collective's Image Server. For badges, banners, avatar, etc ...
+- [opencollective/opencollective-images](https://github.com/opencollective/opencollective-images) topic: pushed_at:2026-12 star:0.1k fork:0.0k Open Collective's Image Server. For badges, banners, avatar, etc ...
 - [opencollective/opencollective-pdf](https://github.com/opencollective/opencollective-pdf) topic:graphql,graphql-js,invoices-pdf,nodejs,opencollective,pdf,pdf-generation pushed_at:2026-12 star:0.1k fork:0.1k Open Collective's PDF Server
 - [opencollective/opencollective-rest](https://github.com/opencollective/opencollective-rest) topic: pushed_at:2026-12 star:0.1k fork:0.0k Open Collective's REST API legacy, v1, and v2!
-- [opencollective/opencollective-rss](https://github.com/opencollective/opencollective-rss) topic: pushed_at:2026-11 star:0.0k fork:0.0k GraphQL-to-RSS bridge for the Open Collective API
-- [opencollective/opencollective-taxes](https://github.com/opencollective/opencollective-taxes) topic: pushed_at:2026-10 star:0.0k fork:0.0k Shared code to calculate taxes for events, products and services (VAT)
-- [opencollective/opencollective-tools](https://github.com/opencollective/opencollective-tools) topic: pushed_at:2026-11 star:0.0k fork:0.0k 
+- [opencollective/opencollective-rss](https://github.com/opencollective/opencollective-rss) topic: pushed_at:2026-12 star:0.0k fork:0.0k GraphQL-to-RSS bridge for the Open Collective API
+- [opencollective/opencollective-taxes](https://github.com/opencollective/opencollective-taxes) topic: pushed_at:2026-12 star:0.0k fork:0.0k Shared code to calculate taxes for events, products and services (VAT)
+- [opencollective/opencollective-tools](https://github.com/opencollective/opencollective-tools) topic: pushed_at:2026-12 star:0.0k fork:0.0k 
 - [opencollective/opencollective.xyz](https://github.com/opencollective/opencollective.xyz) topic: pushed_at:2026-03 star:0.0k fork:0.0k New web3 native version of Open Collective
 - [opencollective/opendocs](https://github.com/opencollective/opendocs) topic: pushed_at:2025-10 star:0.0k fork:0.0k share your docs foryour collective
 - [opencollective/pricing](https://github.com/opencollective/pricing) topic: pushed_at:2025-12 star:0.0k fork:0.0k Research project to test an updated pricing model

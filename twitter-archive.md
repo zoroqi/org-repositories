@@ -138,7 +138,7 @@
 - [twitter-archive/haplocheirus](https://github.com/twitter-archive/haplocheirus) topic: pushed_at:2017-03 star:0.1k fork:0.0k A Redis-backed storage engine for timelines
 - [twitter-archive/iago](https://github.com/twitter-archive/iago) topic: pushed_at:2020-02 star:1.3k fork:0.1k A load generator, built for engineers
 - [twitter-archive/jaqen](https://github.com/twitter-archive/jaqen) topic: pushed_at:2014-11 star:0.0k fork:0.0k A type-safe heterogenous Map or a Named field Tuple
-- [twitter-archive/kestrel](https://github.com/twitter-archive/kestrel) topic: pushed_at:2016-01 star:2.8k fork:0.3k simple, distributed message queue system (inactive)
+- [twitter-archive/kestrel](https://github.com/twitter-archive/kestrel) topic: pushed_at:2016-01 star:2.7k fork:0.3k simple, distributed message queue system (inactive)
 - [twitter-archive/killdeer](https://github.com/twitter-archive/killdeer) topic: pushed_at:2011-12 star:0.0k fork:0.0k Killdeer is a simple server for replaying a sample of responses to sythentically recreate production response characteristics.
 - [twitter-archive/libkestrel](https://github.com/twitter-archive/libkestrel) topic: pushed_at:2013-05 star:0.0k fork:0.0k libkestrel
 - [twitter-archive/naggati2](https://github.com/twitter-archive/naggati2) topic: pushed_at:2013-04 star:0.1k fork:0.0k Protocol builder for netty using scala (DEPRECATED)
@@ -150,7 +150,7 @@
 - [twitter-archive/scala-csp-config](https://github.com/twitter-archive/scala-csp-config) topic: pushed_at:2015-10 star:0.0k fork:0.0k A Scala library for configuring Content Security Policy headers for HTTP responses.
 - [twitter-archive/scala-json](https://github.com/twitter-archive/scala-json) topic: pushed_at:2019-12 star:0.0k fork:0.0k JSON in Scala (deprecated)
 - [twitter-archive/scala-zookeeper-client](https://github.com/twitter-archive/scala-zookeeper-client) topic: pushed_at:2013-11 star:0.1k fork:0.0k A Scala client library for ZooKeeper (DEPRECATED)
-- [twitter-archive/snowflake](https://github.com/twitter-archive/snowflake) topic: pushed_at:2020-07 star:7.8k fork:1.1k Snowflake is a network service for generating unique ID numbers at high scale with some simple guarantees.
+- [twitter-archive/snowflake](https://github.com/twitter-archive/snowflake) topic: pushed_at:2020-07 star:7.7k fork:1.1k Snowflake is a network service for generating unique ID numbers at high scale with some simple guarantees.
 - [twitter-archive/standard-project](https://github.com/twitter-archive/standard-project) topic: pushed_at:2013-05 star:0.1k fork:0.0k A slightly more standard sbt project plugin library 
 - [twitter-archive/twitterActors](https://github.com/twitter-archive/twitterActors) topic: pushed_at:2010-10 star:0.0k fork:0.0k Improved Scala actors library; used internally at Twitter
 
